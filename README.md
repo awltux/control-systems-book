@@ -11,9 +11,21 @@ This is the authoring repository for *Control Systems: From Beginner to Expert*.
 
 ## Current state
 
-The foundation documents and five reference summaries are in place. Manuscript chapters, exercises, and answer keys are not yet written.
+The foundation documents and five reference summaries are in place. The first chapter pilot, [Chapter 12 — First-Order Dynamics](chapters/12-first-order-dynamics/chapter.md), is drafted with a brief, exercises, worked answers, and an original figure. It is not reader-tested or independently approved.
 
 The first learner-facing practice application is maintained separately. The shared outer workspace README explains how to reach it and which `AGENTS.md` applies.
+
+## Chapter package layout
+
+Chapter pilots live under `chapters/NN-slug/`:
+
+- `brief.md` — plan, outcomes, sources, risks, and evidence needs.
+- `chapter.md` — the manuscript draft.
+- `answers.md` — draft answers that will move to the answer appendix at final assembly.
+- `review.md` — review status, findings, and open actions.
+- `figures/` — original figures for the chapter.
+
+The current pilot is [Chapter 12](chapters/12-first-order-dynamics/).
 
 ## Reference material
 

@@ -308,6 +308,18 @@ A chapter passes only when all applicable gates pass. The book-level release dec
 - Simulation-first labs need a stated model, inputs, quantities to record, and checks.
 - Hardware labs must state safe operating limits and a stop condition. AI must not be allowed to recommend unsafe experimentation.
 
+### Chapter package layout
+
+A pilot chapter is a package under `chapters/NN-slug/`. It contains:
+
+- `brief.md` — the plan and evidence needs;
+- `chapter.md` — the manuscript draft;
+- `answers.md` — worked answers kept separate until final assembly;
+- `review.md` — the PDSA record, gate evidence, and open actions;
+- `figures/` — original figures or an asset record.
+
+Do not move answers into the chapter body unless the final book layout deliberately does so. The package layout is a working convention, not a substitute for keeping the brief and review record current.
+
 ### Sources and rights
 
 - Cite the reference summary and the specific source chapter for substantive facts or methods.

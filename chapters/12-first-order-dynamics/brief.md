@@ -1,0 +1,63 @@
+# Chapter Brief — 12 First-Order Dynamics
+
+| Field | Value |
+|---|---|
+| Status | Pilot draft in progress; reader testing not yet conducted |
+| Chapter type | Core |
+| Prerequisites | Chapters 5 and 8 |
+| Companion app | App 12.1 — First-Order Time Constant |
+| Source map | N 4.3; O 5.2; D 5.2–5.3; B 3.5; S 7.1 |
+
+## Reader and prerequisites
+
+The reader can already:
+
+- write and read a transfer function;
+- use a Laplace transform to move between time and frequency descriptions;
+- interpret a linear first-order differential equation and a step input;
+- distinguish a model from the system it represents.
+
+The chapter does not assume a calculus course beyond the working ideas introduced in Chapters 4–5. The exponential function is used as a known shape, with a short on-ramp.
+
+## Purpose and outcomes
+
+The reader meets a tank whose level rises quickly at first and then more slowly. It is modelled by one balance equation. The aim is to make the time constant a usable idea rather than a formula to memorise.
+
+By the end, the reader can:
+
+1. explain the shape of a first-order step response using the balance between drive and remaining gap;
+2. identify the steady-state gain `K`, the time constant `τ`, and the final change `K u`;
+3. predict an output at multiples of `τ`, including the 63.2% and 95% landmarks;
+4. estimate `K` and `τ` from step-response data, including mildly noisy data; and
+5. explain the pole’s effect on speed, the response to a ramp, and why a slow sensor changes what is observed.
+
+The central task is a design check: a tank has a required settling tolerance and a deadline. The reader must determine whether the current time constant meets the requirement and propose a sensor filter that does not distort the conclusion.
+
+## Teaching plan
+
+- **Driving problem:** a tank fills quickly at first and then creeps toward its final level. Why does the rate fall even though the pump stays on?
+- **Concept sequence:** a one-storage balance; `K` and `τ`; transfer function and pole; step response; initial tangent; 63.2% and 95% landmarks; worked tank example and design check; ramp lag; reading data and noise; sensor/filter lag; common errors.
+- **Mathematical on-ramp:** `e^{-t/τ}` as the remaining part of the change; reading a negative real pole; no new calculus technique is required.
+- **Worked example:** the opening tank with `K = 0.4 m` per flow unit, `u = 2.0` flow units, `τ = 180 s`, and initial level 1.00 m. Final level, 63.2% point, 95% point, initial slope, and the 10-minute design check are computed.
+- **Visual explanation:** an original normalised response figure showing the asymptote, the 63.2% point, the 95% point, and the initial tangent.
+- **Practical work:** estimating `K` and `τ` from a synthetic noisy tank data set; App 12.1 exploration and prediction tasks.
+- **Companion app:** App 12.1 uses the same `K`, `u`, and `τ`. Its Explore mode shows the final value and the markers; Practice mode freezes four variants.
+- **Mentor activity:** ask for everyday systems that might be first-order and identify features that would expose a second time constant or delay. A constructed “Audit the AI” item tests the claim that a first-order response is finished at `3τ`.
+
+## Practice and evidence
+
+- **Exercise ladder:** concept explanation; calculation; diagnosis of a 100%-at-3τ claim; design of a maximum `τ`; estimation from a single response value; ramp prediction; App 12.1 exploration; and a sensor-filter judgment.
+- **Answers:** concise worked solutions in [`answers.md`](answers.md). Design and diagnostic items include the reasoning, not only a number.
+- **Success evidence:** a target reader can predict the response at `τ` and `3τ`, estimate `τ` from data, and defend a design decision about a quoted requirement. The target is for at least five pilot readers to attempt the central design task and explain their result; this test has not yet been run.
+- **Likely misconceptions:** `τ` is the time to settle; `3τ` means exactly finished; `K` controls speed; the final value is `K` rather than `K u`; and a sensor can be treated as ideal regardless of its lag.
+- **Accessibility:** every symbol is defined at first use; the plot has an alt text and a caption; the table gives the values needed without relying on colour.
+
+## Sources and risks
+
+- **Primary sources:** Nise, *Control Systems Engineering*, chapter 4 section 3; Ogata, *Modern Control Engineering*, chapter 5 section 2; Dorf and Bishop, *Modern Control Systems*, chapter 5 sections 2–3; Burns, *Advanced Control Engineering*, chapter 3 section 5; Sundaram, ECE 380 notes, chapter 7 section 1.
+- **Supplementary sources:** none needed for this draft.
+- **Originality:** the figure, tank example, synthetic data, exercises, and explanations are original. No source figure or exercise is copied.
+- **Technical risk:** the rule of thumb for a negligible sensor lag needs reader testing and should not be presented as a theorem. The text labels it as a starting rule.
+- **Pedagogical risk:** a tank derivation with area and resistance may feel heavy before the main landmarks; the derivation can be compressed if the pilot readers struggle while keeping the balance idea.
+- **Scope risk:** ramp response and pole location may overload Chapter 12. They are retained because the outline promises them, but they are kept concise and do not replace the step-response core.
+- **Rights:** no permissions are needed for the original material.
