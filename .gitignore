@@ -1,0 +1,7 @@
+# The five supplied reference books are third-party, copyrighted material.
+# They remain in this working copy for study but are not tracked in the book repo.
+references/*.pdf
+
+# Local operating-system noise.
+.DS_Store
+Thumbs.db
