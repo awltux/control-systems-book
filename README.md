@@ -11,7 +11,7 @@ This is the authoring repository for *Control Systems: From Beginner to Expert*.
 
 ## Current state
 
-The foundation documents and five reference summaries are in place. The first chapter pilot, [Chapter 12 — First-Order Dynamics](chapters/12-first-order-dynamics/chapter.md), is drafted with a brief, exercises, worked answers, and an original figure. It is not reader-tested or independently approved.
+The foundation documents and five reference summaries are in place. The first chapter pilot, [Chapter 12 — First-Order Dynamics](chapters/12-first-order-dynamics/chapter.md), is drafted with a brief, exercises, worked answers, and an original figure. An independent technical review has been completed and its findings addressed. The chapter is still not reader-tested or approved for release.
 
 The first learner-facing practice application is maintained separately. The shared outer workspace README explains how to reach it and which `AGENTS.md` applies.
 
