@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | Pilot draft; independent technical review completed and findings addressed; reader testing not yet conducted |
+| Status | Pilot draft; independent technical review confirmed; reader testing not yet conducted |
 | Chapter type | Core |
 | Prerequisites | Chapters 5 and 8 |
 | Companion app | App 12.1 v0.1.0 — First-Order Time Constant |

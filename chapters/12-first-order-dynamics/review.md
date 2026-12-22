@@ -4,9 +4,9 @@
 |---|---|
 | Chapter | 12 First-Order Dynamics |
 | Draft | 0.1 pilot, revised after independent review |
-| Status | Draft; not release-ready |
+| Status | Draft; G1 technical review confirmed; reader testing pending |
 | Companion app | App 12.1 v0.1.0 — First-Order Time Constant |
-| Review gate | G0 self-checked; G1 technical review round 1 completed (findings addressed; confirmation pending); G2–G4 incomplete |
+| Review gate | G0 self-checked; G1 independent technical review confirmed (round 2); G2–G4 incomplete |
 
 ## Plan
 
@@ -74,9 +74,11 @@ Minor findings were: ramp-lag wording relative to the gain-scaled command; the m
 
 All major and minor findings were addressed in this revision. The review was based on draft 0.1 and did not supply target-reader evidence; it is not a human sign-off.
 
-**Target-reader study.** Not yet conducted. The planned pilot uses five readers, a central design task, a simulation/interpretation task, and a short explanation task; the protocol and reader results must be recorded before the chapter can pass G2.
+**Confirmatory technical review — round 2.** A second fresh AI reviewer independently recomputed the two-lag table, the worked-example and exercise values, the Euler simulation, and the App 12.1 values. It found **no critical, major, or minor technical findings** and no new mathematical or conceptual error. It confirmed that the sensor/filter guidance is correctly framed as a screening rule, that the final-change/level bridge and the new exercises are sound, and that the revised chapter satisfies the technical focus of the outline. It did not rerun the browser, mentor, or target-reader studies and did not approve publication.
 
-**Mentor/app test.** App 12.1's deterministic and browser checks are complete. A real learner-mentor session with the read-only DSH launcher has not yet been run; the launcher and overlay configuration have been composed and documented.
+**Target-reader study.** Not yet conducted. The protocol is in [`reader-test.md`](reader-test.md): five readers, a central design task, a simulation/interpretation task, and a short explanation task. Results must be recorded there and summarized here before the chapter can pass G2.
+
+**Mentor/app test.** App 12.1's deterministic and browser checks are complete. On 22 December 2026 the dedicated clean `mentor` DSH web profile was exercised: it started from `control-systems-lab`, bound to `127.0.0.1:3088` (not the LAN), and served its tokenised UI with HTTP 200. An earlier trial using the authoring `web` profile was rejected because it inherited author-specific plugins and the LAN host. In a live headless DSH session using the same read-only overlay, the mentor read `AGENTS.md`, the mentor pack, and the prompt cards, then asked one question for the learner's next step without giving the answer. A write-tool attempt and a PowerShell write attempt were both denied with `[sandbox: file access denied under read-only mode]`; the agent did not escalate. The headless profile needed a test-only credential mount; the clean reader Web profile mounts the credential store itself. A browser-driven learner conversation and the unhelpful/wrong-assistant test remain outstanding.
 
 ## Act
 
@@ -85,8 +87,7 @@ All major and minor findings were addressed in this revision. The review was bas
 **Open actions before the next cycle:**
 
 1. record target-reader results, including any confusion between final change and final level;
-2. exercise a live read-only mentor session, including a prompt card and an incorrect or unhelpful mentor answer;
+2. run a browser-driven read-only mentor conversation and record how the activity behaves with an unhelpful or wrong assistant;
 3. test the filter-accuracy guidance on readers and decide whether the `τ_f ≤ τ/20` recommendation is usable;
-4. inspect the figure labels at final page size;
-5. confirm the corrected draft in a fresh technical review before G1 sign-off; and
-6. decide whether the ramp and filter sections remain in Chapter 12 after reader evidence.
+4. inspect the figure labels at final page size; and
+5. decide whether the ramp and filter sections remain in Chapter 12 after reader evidence.

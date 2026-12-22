@@ -316,6 +316,7 @@ A pilot chapter is a package under `chapters/NN-slug/`. It contains:
 - `chapter.md` — the manuscript draft;
 - `answers.md` — worked answers kept separate until final assembly;
 - `review.md` — the PDSA record, gate evidence, and open actions;
+- `reader-test.md` — the target-reader protocol and, once run, its recorded evidence;
 - `figures/` — original figures or an asset record.
 
 Do not move answers into the chapter body unless the final book layout deliberately does so. The package layout is a working convention, not a substitute for keeping the brief and review record current.

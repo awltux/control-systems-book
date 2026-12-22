@@ -1,6 +1,6 @@
 # 12. First-Order Dynamics
 
-*Pilot draft — independent technical review completed and findings addressed; reader testing pending.*
+*Pilot draft — independent technical review confirmed; reader testing pending.*
 
 **Core · Prerequisites:** Chapters 5 and 8.
 
