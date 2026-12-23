@@ -129,7 +129,7 @@ Label the loop using the roles above: goal, controlled variable, reference, sens
 
 Feedback is valuable because it uses information about the actual result. An open-loop schedule must rely on a prediction; a feedback loop can correct a predicted or unpredicted disturbance once the output shows its effect. That is why the inexpensive thermostat can outperform a careful timetable on a day the timetable did not anticipate.
 
-A preplanned schedule is not useless. It can act **before** a disturbance arrives, whereas feedback acts after an error has developed. If a greenhouse is too cold in the morning, a schedule can start heating before opening time; a thermostat waits until the sensor reads low. A good schedule can also be more efficient when the weather and the building match the forecast.
+A preplanned schedule isn't useless. It can act **before** a disturbance arrives, whereas feedback acts after an error has developed. If a greenhouse is too cold in the morning, a schedule can start heating before opening time; a thermostat waits until the sensor reads low. A good schedule can also be more efficient when the weather and the building match the forecast.
 
 The choice depends on the goal. A control system may be asked to keep a crop within a band, minimize energy, avoid rapid switching, protect equipment, or respond quickly to a changing command. “Better” has no meaning until the success measure and the constraints are stated.
 

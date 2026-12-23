@@ -204,7 +204,9 @@ by what leaves. In words, for the tank:
 
 > rate of change of stored volume = inflow − leak flow.
 
-The stored volume is $Ah$. The inflow is $q_{in}$. The leak flow is $q_{out}=kh$.
+The stored volume at a point in time is $Ah$. The rate of change of stored volume is $A\frac{dh}{dt}$
+The inflow is $q_{in}$. 
+The leak flow is $q_{out}=kh$.
 Therefore
 
 $$
@@ -241,16 +243,16 @@ the leak were written with a plus sign, the model would say that a larger leak
 increases the tank faster. That is not a convention to be chosen for convenience;
 it follows from the word balance.
 
-The choice $q_{out}=kh$ is itself a model. A real hole or valve often has a flow
-that grows roughly with the square root of level rather than linearly with it. The
-linear relation is a local approximation over a limited range. It is useful for
-this first balance because it is simple, has honest units, and permits a
-checkable equilibrium. Its limited range is part of the model's scope, not a
-detail to forget.
+> ** Model Simplification ** The choice $q_{out}=kh$ is itself a model. A real hole 
+> or valve often has a flow that grows roughly with the square root of level rather 
+> than linearly with it. The linear relation is a local approximation over a limited
+> range. It is useful for this first balance because it is simple, has honest units, and permits a
+> checkable equilibrium. Its limited range is part of the model's scope, not a
+> detail to forget.
 
 ## Equilibrium and initial condition
 
-The **equilibrium** is the state at which the net rate would be zero. For the tank,
+The **equilibrium** is the state at which the net rate $(A\frac{dh}{dt})$ would be zero. For the tank,
 
 $$
 q_{in}=k h^*,
