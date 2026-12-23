@@ -40,8 +40,8 @@ element is replaced by its Laplace impedance.
 *Figure 7.1. A two-branch resistive network. The source current divides at node
 A; the cards compare the nonzero current and voltage sides, and the residuals are
 zero. The default is
-$V_s=12\ \text{V}$, $R_1=2\ \Omega$, and $R_2=R_3=4\ \Omega$; the node is at 6 V
-and the currents are 3 A, 1.5 A, and 1.5 A. This is an illustrative circuit, not
+$V_s=12\ \text{V}$, $R_1=2\ \Omega$, $R_2=3\ \Omega$, and $R_3=5\ \Omega$; the node is at 5.806 V
+and the currents are 3.097 A, 1.935 A, and 1.161 A. This is an illustrative circuit, not
 a measurement.*
 
 **Experiment 7.1:** [Open the KVL and KCL experiment](../../../control-systems-lab/figure-labs/07.1-kvl-kcl/index.html) and vary the source and three resistances. Watch the junction current balance and both loop-voltage balances remain zero.

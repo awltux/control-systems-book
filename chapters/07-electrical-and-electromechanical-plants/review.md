@@ -95,6 +95,13 @@ The SVG subscript implementation was then changed from accumulated `dy` offsets 
 `baseline-shift`, so each subscript returns to the baseline and later variables no
 longer drift downward. The static figure was regenerated after that correction.
 
+**Post-review default — unequal branches.** Figure 7.1 and Experiment 7.1 now use
+$R_2=3\ \Omega$ and $R_3=5\ \Omega$ with $R_1=2\ \Omega$ and $V_s=12\ \text{V}$.
+The default node voltage is $5.806\ \text{V}$ and the currents are
+$3.097\ \text{A}$, $1.935\ \text{A}$, and $1.161\ \text{A}$, so the two branches
+carry visibly different currents while the KCL and KVL residuals remain zero. The
+deliberately named balanced-branches preset keeps $R_2=R_3$ as a comparison case.
+
 ## Findings
 
 ### Critical
