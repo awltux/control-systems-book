@@ -60,10 +60,10 @@ table, wording, or exercise was copied.
 - New lab tests: **27 passed** (9 for Experiment 07.1, 8 for Experiment 07.2, and
   10 for Experiment 07.3).
 - Full learner suite: **230 tests passed**, **0 failed**.
-- Book build: `python tools/build.py` passed with **205 pages** and **10 outline
+- Book build: `python tools/build.py` passed with **206 pages** and **10 outline
   entries**. Chapter 7 starts at page 114, Figure 7.1 is on page 115, Table 7.1 is
-  on page 117, Figure 7.2 is on page 119, and Figure 7.3 is on page 121. Chapter 12
-  starts at page 129, and Appendix G starts at page 158.
+  on page 117, Figure 7.2 is on page 119, and Figure 7.3 is on page 122. Chapter 12
+  starts at page 130, and Appendix G starts at page 159.
 - Figure registry: **14 entries**; generated HTML contains **29 figure-experiment
   links** (two per numbered figure plus the Chapter 3 opening-sketch link).
 - Browser checks: all three experiments opened from `file://`; no console exceptions;
@@ -87,6 +87,12 @@ explains that $s$ acts as differentiation and $1/s$ as integration under zero
 initial conditions, states the DC and large-$|s|$ limits, and records that nonzero
 stored energy adds source terms rather than fitting the simple impedance relation.
 
+**Post-review explanation — admittance.** The first definition of admittance now
+has a box explaining $Y(s)=1/Z(s)=I(s)/V(s)$, its siemens unit, the three element
+admittances, parallel addition versus series impedance addition, and the difference
+between an element relation and a material conductivity. It also records the
+$s=0$ open/short limits. This box appears on page 116.
+
 **Post-review display improvement — KVL/KCL balances.** The Experiment 7.1 balance
 cards now show the nonzero left and right sides of each balance—for example
 $3.000\ \text{A}=1.500\ \text{A}+1.500\ \text{A}$ and
@@ -102,6 +108,13 @@ source. The static figure and the lab controls/readouts use the same notation.
 The SVG subscript implementation was then changed from accumulated `dy` offsets to
 `baseline-shift`, so each subscript returns to the baseline and later variables no
 longer drift downward. The static figure was regenerated after that correction.
+
+**Post-review notation — Figure 7.2.** The source and output labels now typeset
+$v_{in}$ and $v_C$ as baseline subscripts rather than literal `v_in` and `v_C`
+strings. The live lab, static figure, and visible details text use the same
+notation. The renumbered 07.2 and 07.3 labs also had inherited mojibake in their
+Unicode units and punctuation from the earlier directory rename; those files were
+repaired and their figure titles renumbered correctly.
 
 **Post-review default — unequal branches.** Figure 7.1 and Experiment 7.1 now use
 $R_2=3\ \Omega$ and $R_3=5\ \Omega$ with $R_1=2\ \Omega$ and $V_s=12\ \text{V}$.
