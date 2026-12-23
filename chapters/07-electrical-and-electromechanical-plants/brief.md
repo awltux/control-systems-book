@@ -155,6 +155,7 @@ finite-step simulation comparison, assumptions, and one failure condition.
 | Figure 7.1 — KVL and KCL | Original drawing for this project; no source tracing, crop, or restyling. |
 | Figure 7.2 — series RLC network | Original drawing for this project; no source tracing, crop, or restyling. |
 | Figure 7.3 — DC motor | Original drawing for this project; no source tracing, crop, or restyling. |
+| Table 7.1 — element laws and impedances | Original table compiled for this project from standard element laws; no source table copied. |
 | RLC and motor derivations, exercises, and constructed AI audit | Original wording and organization; source concepts cited in the chapter. |
 | Labs 07.1, 07.2, and 07.3 | Original deterministic models, SVG diagrams, interfaces, and tests. |
 

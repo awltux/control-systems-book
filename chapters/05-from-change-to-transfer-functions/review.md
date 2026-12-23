@@ -133,9 +133,9 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 26 links for the thirteen numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **203 pages**, a
+- **Build check.** `python tools/build.py` passed with **205 pages**, a
   432 × 648 pt page box (6 × 9 in), ten outline entries, Chapter 5 starting at
-  page 92, Chapter 12 at page 127, and Appendix G at page 156. Figure 5.1 is on
+  page 92, Chapter 12 at page 129, and Appendix G at page 158. Figure 5.1 is on
   page 93 and Figure 5.2 on page 106. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package

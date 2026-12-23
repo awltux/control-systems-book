@@ -56,14 +56,70 @@ Z_L=Ls,
 Z_C=\frac{1}{Cs}.
 $$
 
-These **impedances** play the role that resistance plays in a purely resistive
-network. Series impedances add; the current through them is the same. A voltage
-divider gives the fraction of the input that appears across one element. The
-result is a transfer function in $s$.
+An **impedance** is a ratio of a voltage transform to a current transform:
+$Z(s)=V(s)/I(s)$. It has the unit of ohms, but it is not a fixed physical
+resistance; it is an algebraic element law in the complex-frequency variable $s$.
+The reciprocal $Y(s)=1/Z(s)$ is the **admittance**. The value of an impedance may
+depend on $s$, and it can be complex.
 
-For the capacitor, $i=C\,dv_C/dt$ becomes $I(s)=CsV_C(s)$ under zero initial
-conditions. For the inductor, $v_L=L\,di/dt$ becomes $V_L(s)=LsI(s)$. These
-relations turn the circuit's differential equations into algebraic ones.
+The resistor is unchanged: $v_R=Ri_R$ becomes $V_R=RI_R$, so $Z_R=R$. The storage
+elements are different because their time-domain laws contain a derivative. For
+the inductor,
+
+$$
+v_L=L\frac{di_L}{dt}
+\quad\Longrightarrow\quad
+V_L(s)=LsI_L(s)
+\quad\Longrightarrow\quad
+Z_L=Ls.
+$$
+
+For the capacitor,
+
+$$
+i_C=C\frac{dv_C}{dt}
+\quad\Longrightarrow\quad
+I_C(s)=CsV_C(s)
+\quad\Longrightarrow\quad
+Z_C=\frac{1}{Cs}.
+$$
+
+The factor $s$ is the derivative operator in the zero-initial-condition transform:
+multiplying by $s$ represents differentiation in time, while dividing by $s$
+represents integration. The inductor voltage is proportional to the rate of change
+of current, so its impedance contains $Ls$. The capacitor voltage is the
+accumulated current, so its impedance contains $1/(Cs)$. In admittance form,
+$Y_C=Cs$ and $Y_L=1/(Ls)$.
+
+| Element | Time-domain law | Zero-initial $s$-domain law | Impedance |
+|---|---|---|---|
+| Resistor | $v_R=Ri_R$ | $V_R=RI_R$ | $R$ |
+| Inductor | $v_L=L\,di_L/dt$ | $V_L=LsI_L$ | $Ls$ |
+| Capacitor | $i_C=C\,dv_C/dt$ | $I_C=CsV_C$ | $1/(Cs)$ |
+
+*Table 7.1 — Element laws and their Laplace impedances.*
+
+These expressions give useful limiting checks. At $s=0$, the inductor impedance
+$Ls$ is zero and the capacitor impedance $1/(Cs)$ becomes infinite; this is the
+DC limit in which the inductor acts as a short and the capacitor as an open. For
+large $|s|$, the inductor impedance grows and the capacitor impedance falls. The
+limits describe the model, not every physical component at unlimited frequency.
+
+The impedance relation assumes zero initial stored energy. If an inductor has a
+nonzero initial current or a capacitor has a nonzero initial voltage, the
+zero-initial element law is incomplete: the initial conditions contribute extra
+source terms in the transformed network. This chapter derives transfer functions
+under zero initial conditions and uses nonzero initial conditions only where
+they are stated.
+
+With those conditions, KVL and KCL apply to the transformed voltages and currents:
+the signed loop voltages still sum to zero and the signed node currents still
+sum to zero. Impedances combine like resistances—series impedances add, parallel
+impedances combine by the reciprocal rule, and a voltage divider gives the
+fraction of the input across one element. The circuit equations therefore become
+algebraic equations in $s$, which is the preparation for the series-RLC transfer
+function and the motor model. The resistive Figure 7.1 is the special case in
+which every impedance is a real constant.
 
 ## A series RLC network
 

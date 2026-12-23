@@ -60,24 +60,32 @@ table, wording, or exercise was copied.
 - New lab tests: **27 passed** (9 for Experiment 07.1, 8 for Experiment 07.2, and
   10 for Experiment 07.3).
 - Full learner suite: **230 tests passed**, **0 failed**.
-- Book build: `python tools/build.py` passed with **203 pages** and **10 outline
-  entries**. Chapter 7 starts at page 114, Figure 7.1 is on page 115, Figure 7.2
-  is on page 117, and Figure 7.3 is on page 119. Chapter 12 starts at page 127,
-  and Appendix G starts at page 156.
+- Book build: `python tools/build.py` passed with **205 pages** and **10 outline
+  entries**. Chapter 7 starts at page 114, Figure 7.1 is on page 115, Table 7.1 is
+  on page 117, Figure 7.2 is on page 119, and Figure 7.3 is on page 121. Chapter 12
+  starts at page 129, and Appendix G starts at page 158.
 - Figure registry: **14 entries**; generated HTML contains **29 figure-experiment
   links** (two per numbered figure plus the Chapter 3 opening-sketch link).
 - Browser checks: all three experiments opened from `file://`; no console exceptions;
   no horizontal overflow at 320, 360, or 390 CSS px; readouts and pin controls
   present; the pinned-panel layout is present.
-- Visual checks: all three figures and lab panels were rendered and inspected. The
-  KVL/KCL network, node, current directions, balance cards, and paired bars were
-  checked. The RLC plot initially clipped its overshoot and overlapped the y-axis
+- Visual checks: all three figures, the impedance table, and lab panels were
+  rendered and inspected. The KVL/KCL network, node, current directions, balance
+  cards, and paired bars were checked. The RLC plot initially clipped its overshoot and overlapped the y-axis
   label; the plot range and axis title were corrected before the final build. The
   motor figure was checked for the electrical/mechanical coupling, load and
   back-emf arrows, tachometer, time-scale labels, and steady-speed line.
 - Book records: scope, pilot note, README, learner READMEs, figure-lab README,
   shared-UI comment, manifest, appendix, and figure registry updated for Chapter 7.
   No obsolete chapter or experiment count remains in the checked files.
+
+**Post-review explanation — impedance and s-domain elements.** The circuit-laws
+section now defines impedance as $Z(s)=V(s)/I(s)$, gives the admittance
+$Y(s)=1/Z(s)$, and derives $Z_L=Ls$ and $Z_C=1/(Cs)$ from the element laws. Table
+7.1 lists the resistor, inductor, and capacitor laws and impedances. The new text
+explains that $s$ acts as differentiation and $1/s$ as integration under zero
+initial conditions, states the DC and large-$|s|$ limits, and records that nonzero
+stored energy adds source terms rather than fitting the simple impedance relation.
 
 **Post-review display improvement — KVL/KCL balances.** The Experiment 7.1 balance
 cards now show the nonzero left and right sides of each balance—for example
