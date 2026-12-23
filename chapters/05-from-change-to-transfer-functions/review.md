@@ -199,6 +199,15 @@ rotation roles of the real and imaginary parts, states the unit convention, and
 distinguishes a real pole from an oscillatory pole pair. The chapter brief's
 concept sequence was updated. No quality gate is marked passed.
 
+**Post-review explanation — complex-frequency map.** At the owner's request, an
+unnumbered two-panel complex-frequency map was added at the end of the section.
+The left panel places an illustrative $s=-0.2+j2.0$ on the $s$-plane with its
+$\sigma$ and $\omega$ projections and decay/growth half-planes; the right panel
+shows $\operatorname{Re}(e^{st})$ and $\operatorname{Im}(e^{st})$ with the
+envelope $\pm e^{\sigma t}$. The caption relates $s$, $\sigma$, $\omega$, $t$,
+$e^{st}$, $e^{\sigma t}$, $\cos\omega t$, and $j\sin\omega t$. The brief records
+the map as an unnumbered asset. No quality gate is marked passed.
+
 **Findings still open.**
 
 - No independent human technical or learning review.

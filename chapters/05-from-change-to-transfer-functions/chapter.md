@@ -150,6 +150,13 @@ responses are decaying exponentials.
 The letter $s$ is a variable, not a physical quantity to be measured directly.
 When time is in seconds, $\sigma$ and $\omega$ have units of reciprocal seconds.
 
+![A complex-frequency map. The left s-plane shows the point s = -0.2 + j2.0 with its sigma and omega projections and decay and growth half-planes. The right time plot shows the real and imaginary parts of the mode e to the st, with the decaying envelope e to the sigma t. The formula below relates e to the st, e to the sigma t, cosine omega t, j sine omega t, and time t.](figures/complex-frequency-map.svg)
+
+*Complex-frequency map.* The real part $\sigma$ of $s$ sets the envelope
+$e^{\sigma t}$; the imaginary part $\omega$ sets the rotation in
+$\cos\omega t$ and $j\sin\omega t$. The right panel shows the two parts for the
+illustrative $s=-0.2+j2.0$.
+
 ## The Laplace transform as a table
 
 The Laplace transform maps a function of time $f(t)$ to a function of the

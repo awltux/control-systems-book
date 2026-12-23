@@ -76,6 +76,13 @@ first-order time-constant treatment.
   two-panel figure showing the pole-zero map for $G(s)=1/(s+1)$ and the step
   response with inverse-Laplace and direct-simulation curves. It links to
   optional Experiment 5.2.
+- **Complex-frequency map (unnumbered):** an original two-panel diagram for
+  $s=\sigma+j\omega$. The left panel shows the $s$-plane point, its $\sigma$ and
+  $\omega$ projections, and the decay/growth half-planes; the right panel shows
+  the real and imaginary parts of $e^{st}$ with the envelope $\pm e^{\sigma t}$.
+  The figure relates $s$, $\sigma$, $\omega$, $t$, $e^{st}$, $e^{\sigma t}$,
+  $\cos\omega t$, and $j\sin\omega t$. It is a static mathematical illustration,
+  not a measured or designed system.
 - **Figure experiments:** 05.1 varies the real and imaginary parts of a complex
   number and shows the projections, magnitude, phase, quadrant, polar form, $jz$,
   and conjugate $\bar z$; 05.2 switches
@@ -125,8 +132,8 @@ first-order time-constant treatment.
   root of the denominator; improper means unstable; DC gain is the same as final
   value for every input; a transfer function applies to any initial condition or
   nonlinear plant; and $j$ changes a real number without changing magnitude.
-- **Accessibility:** complex-plane, formula-map, and response figures use text
-  labels and colour plus distinct styles; the labs use keyboard controls, visible readouts,
+- **Accessibility:** complex-plane, formula-map, complex-frequency, and response
+  figures use text labels and colour plus distinct styles; the labs use keyboard controls, visible readouts,
   accessible titles/descriptions, and pin/unpin buttons. Equations are paired
   with word descriptions and units.
 
@@ -139,7 +146,7 @@ first-order time-constant treatment.
   complex-number, Laplace, and transfer-function notation and the properness and
   pole/zero vocabulary.
 - **Supplementary sources:** none needed for this draft.
-- **Originality:** the complex-plane figure, RC/tank examples, response figure,
+- **Originality:** the complex-plane figure, complex-frequency map, RC/tank examples, response figure,
   labs, exercises, AI audit, and explanations are original. No source figure,
   table, wording, or exercise is copied.
 - **Technical risk:** the chapter uses ideal LTI first-order models with zero
@@ -159,6 +166,7 @@ first-order time-constant treatment.
 |---|---|
 | Figure 5.1 — complex number as magnitude and phase | Original drawing for this project; no source tracing, crop, or restyling. |
 | Figure 5.2 — pole-zero map and first-order response | Original drawing for this project; no source tracing, crop, or restyling. |
+| Complex-frequency map (unnumbered) | Original drawing for this project; no source tracing, crop, or restyling. |
 | Laplace table, transfer-function derivations, exercises, and constructed AI audit | Original wording and organization; source concepts cited in the chapter. |
 | Labs 05.1 and 05.2 | Original deterministic models, SVG diagrams, interfaces, and tests. |
 
