@@ -16,9 +16,11 @@ On the test day the forecast is mild. At 14:00 a gusty wind starts, and a ventil
 
 The timetable was made with care. Why did the simpler, inexpensive device do better? The thermostat had no weather forecast and no clever prediction. It had information the timetable did not use: a measurement of the thing being controlled.
 
-![Constructed comparison of a fixed heating schedule and a thermostat. The fixed schedule falls below the 18–22 °C target band after a door is left open; the thermostat stays near the band.](figures/schedule-vs-thermostat.svg)
+[![Constructed comparison of a fixed heating schedule and a thermostat. The fixed schedule falls below the 18–22 °C target band after a door is left open; the thermostat stays near the band.](figures/schedule-vs-thermostat.svg)](../../../control-systems-lab/figure-labs/01.1-schedule-vs-thermostat/index.html)
 
 *Figure 1.1. A constructed illustration, not measured data. It was produced with a simple heat-loss model for this example. The fixed schedule does not use the temperature reading; the thermostat uses the measured temperature. Both greenhouses use the same heater.*
+
+**Experiment 1.1:** [Open the schedule-versus-thermostat model](../../../control-systems-lab/figure-labs/01.1-schedule-vs-thermostat/index.html) and try the “Door stays closed”, “Heater too small”, and “Severe door loss” presets.
 
 This chapter is not an argument that feedback always wins. A carefully planned schedule may use less energy when conditions are stable, and a feedback loop can fail if its sensor is poor or its heater too small. What matters is finding the right relationship between measurement, action, and the thing being controlled.
 
@@ -61,9 +63,11 @@ An **open-loop** system chooses its action from a plan, a clock, or a model. It 
 
 A **closed-loop** system, also called a **feedback** system, measures the controlled variable, compares it with a reference, and changes its action because of the difference. The return path from measurement to controller is the **feedback path**. If the room is too cool, the controller calls for heat; if it is too warm, it reduces or stops the heat. Because the action opposes the difference, this is **negative feedback**.
 
-![Block diagrams comparing an open-loop timer-heater-greenhouse loop with a feedback loop that compares a setpoint with a measured temperature.](figures/open-vs-feedback.svg)
+[![Block diagrams comparing an open-loop timer-heater-greenhouse loop with a feedback loop that compares a setpoint with a measured temperature.](figures/open-vs-feedback.svg)](../../../control-systems-lab/figure-labs/01.2-open-vs-feedback/index.html)
 
 *Figure 1.2. Open-loop and feedback block diagrams. The upper loop has no connection from the measured temperature to the controller. The lower loop returns the measurement to the comparison. A physical thermostat may combine the sensor and controller blocks, and a physical heater may include its own switching components.*
+
+**Experiment 1.2:** [Open the open-loop/feedback model](../../../control-systems-lab/figure-labs/01.2-open-vs-feedback/index.html), switch the lower controller to “Timer”, and remove the thermometer. Check the three-question list each time.
 
 The diagrams show information and action, not necessarily electrical wiring. A controller can be a person, a mechanical linkage, or an electronic unit. A sensor can be a thermometer, a tachometer, an encoder, or a human eye. A manual action is still feedback if a person measures the result and corrects it.
 
@@ -155,7 +159,7 @@ The Part I project, **The first loop**, asks you to compare a timed open-loop sc
 
 ## Working with an AI mentor
 
-No companion app is needed for this chapter. The activities below can be done on paper or with any AI assistant you are using under the book's AI rules.
+The core chapter needs no companion app. The two optional experiments linked from Figures 1.1 and 1.2 run offline and need no AI. The activities below can be done on paper or with any AI assistant you are using under the book's AI rules.
 
 A useful example of feedback must have all three of these features:
 
@@ -208,4 +212,4 @@ Work through these before using [`answers.md`](answers.md). For each classificat
 
 ## Sources
 
-The introduction follows the opening orientation of Nise, *Control Systems Engineering*, chapter 1; Ogata, *Modern Control Engineering*, chapter 1; Dorf and Bishop, *Modern Control Systems*, chapter 1, sections 1.1–1.3; Burns, *Advanced Control Engineering*, chapter 1; and Sundaram's ECE 380 notes, chapter 1. The two-greenhouse comparison, figures, conveyor example, exercises, and explanations are original to this project. No source figure or exercise is copied.
+The introduction follows the opening orientation of Nise, *Control Systems Engineering*, chapter 1; Ogata, *Modern Control Engineering*, chapter 1; Dorf and Bishop, *Modern Control Systems*, chapter 1, sections 1.1–1.3; Burns, *Advanced Control Engineering*, chapter 1; and Sundaram's ECE 380 notes, chapter 1. The two-greenhouse comparison, figures, experiments, conveyor example, exercises, and explanations are original to this project. No source figure or exercise is copied.

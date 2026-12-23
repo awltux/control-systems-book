@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "publicBaseUrl": null,
+  "figures": [
+    {
+      "chapter": 1,
+      "figure": "1.1",
+      "modelId": "fig-1.1",
+      "modelPath": "figure-labs/01.1-schedule-vs-thermostat/index.html",
+      "title": "Schedule versus thermostat",
+      "defaultState": "figure",
+      "image": "chapters/01-why-control-matters/figures/schedule-vs-thermostat.svg"
+    },
+    {
+      "chapter": 1,
+      "figure": "1.2",
+      "modelId": "fig-1.2",
+      "modelPath": "figure-labs/01.2-open-vs-feedback/index.html",
+      "title": "Open loop versus feedback",
+      "defaultState": "figure",
+      "image": "chapters/01-why-control-matters/figures/open-vs-feedback.svg"
+    }
+  ]
+}
