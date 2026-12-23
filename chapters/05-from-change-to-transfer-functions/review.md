@@ -236,12 +236,13 @@ new transform rule: it writes one rational function as a sum of simpler table
 entries, solves for the coefficients by matching the constant and $s$ terms, and
 then uses linearity to invert the sum. No quality gate is marked passed.
 
-**Post-review definition — pole.** The first concrete first-order transfer
-function now has a boxed definition of a pole: for $G(s)=N(s)/D(s)$, a pole is
-a value of $s$ with $D(s)=0$. The box identifies the pole at $-a$ for
-$G(s)=b/(s+a)$, links it to the time-domain mode $e^{-at}$, and explains why this
-single real mode gives no oscillation or overshoot. The later derivation now
-refers back to that definition instead of defining the term for the first time.
+**Post-review definition — poles and zeros.** The first concrete first-order
+transfer function now has a boxed definition of both terms: for
+$G(s)=N(s)/D(s)$, a pole is a value of $s$ with $D(s)=0$ and a zero is a value
+with $N(s)=0$. The box identifies the pole at $-a$ for $G(s)=b/(s+a)$, links it
+to the mode $e^{-at}$, explains that a zero weights modes rather than creating a
+new one, and notes that this numerator is a nonzero constant, so the transfer
+function has no finite zero. The later derivation refers back to the definition.
 No quality gate is marked passed.
 
 **Findings still open.**

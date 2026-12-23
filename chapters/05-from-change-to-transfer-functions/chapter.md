@@ -253,18 +253,23 @@ $$
 G(s)=\frac{b}{s+a},
 $$
 
-> **What is a pole?** A transfer function can be written as a ratio of
+> **What are poles and zeros?** A transfer function can be written as a ratio of
 > polynomials,
 >
 > $$ G(s)=\frac{N(s)}{D(s)}. $$
 >
 > A **pole** is a value of $s$ where $D(s)=0$; it is a root of the denominator.
-> It is a location in the complex-frequency plane, not a physical point on the
-> system. For $G(s)=b/(s+a)$, the denominator vanishes at $s=-a$, so this system
-> has one real pole, at $-a$. That pole corresponds to the time-domain mode
-> $e^{-at}$. For this transfer function the numerator is a nonzero constant, so
-> the step response has only that one real decaying mode and no oscillation or
-> overshoot.
+> A **zero** is a value of $s$ where $N(s)=0$; it is a root of the numerator. Both
+> are locations in the complex-frequency plane, not physical points on the
+> system. A pole's location sets the decay or oscillation rate of a natural mode.
+> A zero changes how the modes are weighted in the response; it does not by
+> itself create a new time-domain mode.
+>
+> For $G(s)=b/(s+a)$, the denominator vanishes at $s=-a$, so this system has one
+> real pole, at $-a$. That pole corresponds to the time-domain mode $e^{-at}$.
+> The numerator, $N(s)=b$, is a nonzero constant, so this transfer function has no
+> finite zero. With no finite zero and only that one real pole, the step response
+> has a single real decaying mode and no oscillation or overshoot.
 
 the table gives
 
