@@ -321,6 +321,20 @@ A pilot chapter is a package under `chapters/NN-slug/`. It contains:
 
 Do not move answers into the chapter body unless the final book layout deliberately does so. The package layout is a working convention, not a substitute for keeping the brief and review record current.
 
+### Book build stage
+
+The build is configured by `book/book.json`. It must include only the chapters and appendices named there; do not add stub chapters to make a pilot edition look complete.
+
+The entry point is `python tools/build.py`. It needs the Python dependencies in `tools/requirements.txt`, Node.js, and Chrome, Edge, or Chromium. The stage works as follows:
+
+1. compile the named chapter and answer sources into `book.md`;
+2. replace the LaTeX math with static MathML from the vendored KaTeX runtime;
+3. render `book.html` and print the raw A4 PDF;
+4. add contents page numbers, page folios, and a chapter-level PDF outline;
+5. validate the HTML and PDF against the manifest.
+
+A failed build or validation is a failed production check; do not hand-edit generated HTML or PDF files to bypass it. Generated build artifacts are not source records and are ignored by Git. The pilot edition must keep saying that it is incomplete, must omit authoring records, and must identify the chapters it contains. A release candidate requires the complete intended chapter and appendix set, not just the pilot manifest.
+
 ### Sources and rights
 
 - Cite the reference summary and the specific source chapter for substantive facts or methods.

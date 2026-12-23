@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "title": "Control Systems: From Beginner to Expert",
+  "subtitle": "Pilot Edition",
+  "edition": "Pilot draft 0.1",
+  "year": 2026,
+  "author": "",
+  "publisher": "",
+  "scope": "Chapters 1 and 12 only",
+  "status": "Internal pilot build — not for distribution",
+  "rights": "No public licence has been chosen for this project. Do not redistribute this draft until the book owner sets the licence.",
+  "isbn": "To be assigned at print",
+  "trim": "A4",
+  "output": "book",
+  "preface": {
+    "heading": "About this pilot build",
+    "toc": "About this pilot build",
+    "file": "front/pilot-note.md"
+  },
+  "parts": [
+    {
+      "title": "Part I — Foundations: from real problems to a control language",
+      "chapters": [
+        {
+          "number": "1",
+          "title": "Why Control Matters",
+          "heading": "1. Why Control Matters",
+          "toc": "1. Why Control Matters",
+          "file": "../chapters/01-why-control-matters/chapter.md"
+        }
+      ]
+    },
+    {
+      "title": "Part III — Dynamics, Stability, and Feedback",
+      "chapters": [
+        {
+          "number": "12",
+          "title": "First-Order Dynamics",
+          "heading": "12. First-Order Dynamics",
+          "toc": "12. First-Order Dynamics",
+          "file": "../chapters/12-first-order-dynamics/chapter.md"
+        }
+      ]
+    }
+  ],
+  "appendices": [
+    {
+      "letter": "G",
+      "title": "Answers to the pilot chapters",
+      "heading": "Appendix G. Answers to the pilot chapters",
+      "toc": "G. Answers to the pilot chapters (draft)",
+      "sources": [
+        {
+          "file": "../chapters/01-why-control-matters/answers.md",
+          "heading": "Answers — Chapter 1 Why Control Matters"
+        },
+        {
+          "file": "../chapters/12-first-order-dynamics/answers.md",
+          "heading": "Answers — Chapter 12 First-Order Dynamics"
+        }
+      ]
+    }
+  ]
+}

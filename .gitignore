@@ -5,3 +5,14 @@ references/*.pdf
 # Local operating-system noise.
 .DS_Store
 Thumbs.db
+
+# Python build tools and generated book artifacts.
+__pycache__/
+*.pyc
+/book.md
+/book.html
+/book.pdf
+/book.raw.pdf
+/book.math.md
+/book.math.json
+.book-pdf-*/

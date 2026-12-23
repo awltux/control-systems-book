@@ -1,0 +1,186 @@
+/* Control Systems — pilot edition overrides for tools/build_book.py. */
+
+.title-page {
+  display: flex;
+  min-height: 80vh;
+  flex-direction: column;
+  justify-content: center;
+  padding: 24px 0;
+  text-align: center;
+}
+
+.title-page .title-kicker {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.title-page h1 {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 600;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.title-page .title-scope {
+  margin: 1.6rem 0 0.4rem;
+  color: var(--ink);
+  font-size: 1.18rem;
+  font-weight: 650;
+}
+
+.title-page .title-status {
+  margin: 0.2rem 0 0;
+  color: var(--muted);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.title-page .title-year {
+  margin: 3rem 0 0;
+  color: var(--muted);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.edition-note {
+  padding: 8px 0;
+}
+
+.edition-note h1 {
+  font-size: 1.65rem;
+}
+
+.edition-note .edition-title {
+  margin-bottom: 1.2rem;
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+
+.edition-note .edition-meta {
+  color: var(--muted);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.toc {
+  padding-top: 2px;
+}
+
+.toc h1 {
+  border-bottom: 2px solid var(--rule);
+}
+
+.toc .toc-part {
+  margin: 1.5rem 0 0.35rem;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.toc .toc-list {
+  margin: 0.2rem 0 0;
+  padding-left: 1.1rem;
+  list-style: none;
+}
+
+.toc .toc-list li {
+  margin: 0.35rem 0;
+}
+
+.toc a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+main.book img {
+  max-height: 80vh;
+  height: auto;
+}
+
+.math-inline {
+  display: inline;
+}
+
+.math-display {
+  display: block;
+  margin: 1.1em 0;
+  text-align: center;
+}
+
+.math-display .katex {
+  display: block;
+}
+
+.math-display math {
+  display: block;
+  margin: 0 auto;
+}
+
+math {
+  font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", serif;
+  font-size: 1.02em;
+}
+
+@media print {
+  .title-page {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .edition-note {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .toc h1 {
+    break-before: avoid;
+    page-break-before: avoid;
+  }
+
+  main.book > h1 {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  main.book .toc a {
+    color: var(--ink);
+  }
+
+  main.book img {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  main.book p:has(img) {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  main.book p:has(img) + p {
+    margin-top: 0;
+    break-before: avoid;
+    page-break-before: avoid;
+  }
+
+  .math-display {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

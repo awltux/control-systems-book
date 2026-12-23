@@ -22,6 +22,33 @@ The first learner-facing practice application is maintained separately. The shar
 
 Chapter 1's two figures link to optional offline **figure experiments** in the learner workspace. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. Their stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
 
+## Build stage
+
+The pilot edition can be built as one HTML file and one PDF from the chapter packages. The build is configured by [book/book.json](book/book.json) and the pilot note in [book/front/pilot-note.md](book/front/pilot-note.md). It contains only Chapter 1 and Chapter 12; it is not the complete 37-chapter book.
+
+Requirements:
+
+- Python 3.10 or newer, with the packages in [`tools/requirements.txt`](tools/requirements.txt);
+- Node.js 18 or newer (the build uses the vendored KaTeX runtime to render mathematics as static MathML);
+- Chrome, Edge, or Chromium for the PDF print.
+
+Install the Python dependencies once, then run the stage:
+
+```powershell
+python -m pip install -r tools/requirements.txt
+python tools/build.py
+```
+
+The stage writes:
+
+- `book.md` — the compiled single-file Markdown, with LaTeX math preserved;
+- `book.html` — the static HTML edition with rendered MathML, contents, and reading links;
+- `book.pdf` — an A4 PDF with contents page numbers, page folios from the Contents onward, and a chapter-level outline.
+
+The build reads `chapter.md` and the configured answers appendix from the chapter packages. It deliberately excludes chapter briefs, reviews, reader-test records, source PDFs, and source summaries. The generated files are build artifacts and are ignored by Git. The final KDP no-links interior and index pass is not part of this pilot build.
+
+The manifest records no author or publisher because none has been supplied; those fields are omitted rather than invented. The ISBN is “To be assigned at print” and the draft page size is A4.
+
 ## Chapter package layout
 
 Chapter pilots live under `chapters/NN-slug/`:
