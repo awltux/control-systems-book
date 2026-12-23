@@ -68,6 +68,8 @@ The current pilots are [Chapter 1](chapters/01-why-control-matters/) and [Chapte
 
 The five source PDFs remain in [`references/`](references/) for local study, but they are excluded from Git by `.gitignore` because they are third-party copyrighted books. The tracked chapter-level summaries record their structure, mathematical/visual character, limitations, and provenance. Do not publish or redistribute the PDFs without permission.
 
+For concept lookup, start with [`references/index.json`](references/index.json); [`references/index.csv`](references/index.csv) is a flat export of the same records. The JSON index links 55 concepts to 1-based PDF page ranges, marks primary versus supporting sources, and records the back-of-book index locations where the supplied PDFs have them. The schema, page offsets, and limits are documented in [`references/README.md`](references/README.md).
+
 ## Working rules
 
 Follow [AGENTS.md](AGENTS.md). It defines how chapters are planned, built, tested, and released, including the companion-app and AI-mentor gates. The public success bar is reader learning, technical correctness, and explicit limits—not page count.

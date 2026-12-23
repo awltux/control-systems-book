@@ -1,0 +1,3247 @@
+{
+  "schema_version": 1,
+  "title": "Reference concept index — Control Systems: From Beginner to Expert",
+  "description": "Concept-and-principle locator for the five supplied reference PDFs. Use it to find a small page range before opening a PDF, then verify the source passage. It is a finding aid, not a substitute for the reference texts.",
+  "generated": "2026-12-23",
+  "canonical_file": "index.json",
+  "flat_export": "index.csv",
+  "page_numbering": "All page ranges are 1-based physical PDF page positions, inclusive. They are not printed folio numbers. Source-specific offsets and locator evidence are recorded under sources.",
+  "locator_policy": "Page ranges were seeded from each PDF's own contents or embedded bookmarks, not from scanning the full text. Nise, Ogata, and Dorf & Bishop also have back-of-book subject indexes; their PDF page ranges and printed-page offsets are recorded below for lookup. Burns and the ECE notes have no back-of-book subject index.",
+  "how_to_use": [
+    "Filter concepts by id, topic_group, concept, keywords, or outline_chapters.",
+    "Prefer the role=primary reference for orientation; use supporting references for comparison or verification.",
+    "Open only the listed PDF pages, using the exact pdf_file and 1-based page range.",
+    "Use the companion summary file for prose orientation, then verify the PDF page when a fact or derivation matters."
+  ],
+  "coverage_gaps": [
+    "No supplied source gives a full adaptive-control treatment; Burns has related intelligent-control material only.",
+    "The supplied sources do not give a dedicated networked or hierarchical-control treatment.",
+    "Safety certification, professional practice, and embedded hardware implementation need synthesis beyond these references.",
+    "The back-of-book indexes list topics and printed pages; they do not provide the principle summaries in this file."
+  ],
+  "rights": "The PDFs are excluded from Git because they are third-party copyrighted works. This file contains original finding-aid summaries and page locators; it does not license reuse of source text, figures, or exercises.",
+  "sources": {
+    "N": {
+      "short_name": "Nise",
+      "source_book": "Nise — Control Systems Engineering (7th ed.)",
+      "pdf_file": "ControlSystemsEngineering.pdf",
+      "summary_file": "control-systems-engineering.md",
+      "pdf_pages": 943,
+      "printed_to_pdf_offset": 20,
+      "locator_basis": "Embedded PDF table of contents and bookmarks.",
+      "back_index": {
+        "pdf_pages": [
+          915,
+          939
+        ],
+        "entries_use_printed_pages": true,
+        "printed_to_pdf_offset": 20
+      },
+      "source_note": "1-based PDF page positions from the embedded contents; text-searchable. The book's own subject index uses printed page numbers."
+    },
+    "O": {
+      "short_name": "Ogata",
+      "source_book": "Ogata — Modern Control Engineering (5th ed.)",
+      "pdf_file": "ModernControlEngineering.pdf",
+      "summary_file": "modern-control-engineering.md",
+      "pdf_pages": 905,
+      "printed_to_pdf_offset": 11,
+      "locator_basis": "Embedded PDF table of contents and bookmarks.",
+      "back_index": {
+        "pdf_pages": [
+          897,
+          905
+        ],
+        "entries_use_printed_pages": true,
+        "printed_to_pdf_offset": 11
+      },
+      "source_note": "1-based PDF page positions from the embedded contents; OCR may distort symbols. The book's own subject index uses printed page numbers."
+    },
+    "D": {
+      "short_name": "Dorf & Bishop",
+      "source_book": "Dorf & Bishop — Modern Control Systems (12th ed.)",
+      "pdf_file": "Modran control System_904.pdf",
+      "summary_file": "modern-control-systems.md",
+      "pdf_pages": 1112,
+      "printed_to_pdf_offset": 26,
+      "locator_basis": "Printed table of contents; PDF page = printed page + 26.",
+      "back_index": {
+        "pdf_pages": [
+          1097,
+          1108
+        ],
+        "entries_use_printed_pages": true,
+        "printed_to_pdf_offset": 26
+      },
+      "source_note": "1-based PDF page = printed page + 26; page-image scan with OCR text. The book's own subject index uses printed page numbers."
+    },
+    "B": {
+      "short_name": "Burns",
+      "source_book": "Burns — Advanced Control Engineering (1st ed.)",
+      "pdf_file": "Advanced Control Engineering.pdf",
+      "summary_file": "advanced-control-engineering.md",
+      "pdf_pages": 465,
+      "printed_to_pdf_offset": null,
+      "locator_basis": "Embedded PDF table of contents and bookmarks.",
+      "back_index": null,
+      "source_note": "1-based PDF page positions from the embedded contents; legacy text encoding; verify rendered pages. No back-of-book subject index was used."
+    },
+    "S": {
+      "short_name": "Sundaram ECE 380",
+      "source_book": "Sundaram — ECE 380 Control Systems course notes (2014)",
+      "pdf_file": "ece380_ControlSystems_notes.pdf",
+      "summary_file": "ece380-control-systems-notes.md",
+      "pdf_pages": 171,
+      "printed_to_pdf_offset": 8,
+      "locator_basis": "Printed table of contents; PDF page = printed page + 8.",
+      "back_index": null,
+      "source_note": "1-based PDF page = printed page + 8; no embedded bookmarks. The notes have no back-of-book subject index."
+    }
+  },
+  "concepts": [
+    {
+      "id": "control-system-definition",
+      "topic_group": "Foundations",
+      "concept": "Control system and plant definition",
+      "principle": "A control system interconnects components that steer a plant output toward a desired reference; the controlled variable, system boundary, inputs, outputs, and disturbances must be named before analysis.",
+      "keywords": [
+        "control system",
+        "plant",
+        "process",
+        "input",
+        "output",
+        "controlled variable",
+        "system boundary"
+      ],
+      "outline_chapters": [
+        1,
+        3
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.1 Introduction",
+          "pdf_pages": [
+            22,
+            23
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1-1 Introduction",
+          "pdf_pages": [
+            12,
+            14
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1.1 Introduction",
+          "pdf_pages": [
+            28,
+            30
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 1 — Introduction to control engineering",
+          "section": "1.1 Historical review",
+          "pdf_pages": [
+            16,
+            17
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.1 Dynamical Systems",
+          "pdf_pages": [
+            9,
+            9
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "open-loop-vs-feedback",
+      "topic_group": "Foundations",
+      "concept": "Open-loop versus closed-loop control",
+      "principle": "Open-loop control acts from a preplanned input without measuring the output; closed-loop feedback compares a measured output with a reference and adjusts the input to reduce the error.",
+      "keywords": [
+        "open loop",
+        "closed loop",
+        "feedback",
+        "feedforward",
+        "measurement",
+        "correction"
+      ],
+      "outline_chapters": [
+        1,
+        3,
+        16
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.3 System Configurations",
+          "pdf_pages": [
+            26,
+            28
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1-3 Closed-Loop Control Versus Open-Loop Control",
+          "pdf_pages": [
+            18,
+            19
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1.3 Examples of Control Systems",
+          "pdf_pages": [
+            36,
+            42
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 1 — Introduction to control engineering",
+          "section": "1.2 Control system fundamentals",
+          "pdf_pages": [
+            18,
+            20
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.2 What is Control Theory?",
+          "pdf_pages": [
+            10,
+            11
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "feedback-loop-components",
+      "topic_group": "Foundations",
+      "concept": "Feedback loop components and signals",
+      "principle": "A feedback loop contains a reference, a comparison, a controller, an actuator, a plant, a sensor, and disturbance paths; the controller acts on the difference between the reference and the measured output.",
+      "keywords": [
+        "feedback",
+        "reference",
+        "setpoint",
+        "error",
+        "controller",
+        "actuator",
+        "plant",
+        "sensor",
+        "disturbance"
+      ],
+      "outline_chapters": [
+        1,
+        3,
+        16
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.3 System Configurations",
+          "pdf_pages": [
+            26,
+            28
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1-2 Examples of Control Systems",
+          "pdf_pages": [
+            15,
+            17
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 4 — Feedback Control System Characteristics",
+          "section": "4.2 Error Signal Analysis",
+          "pdf_pages": [
+            263,
+            264
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 1 — Introduction to control engineering",
+          "section": "1.2 Control system fundamentals",
+          "pdf_pages": [
+            18,
+            20
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.2 What is Control Theory?",
+          "pdf_pages": [
+            10,
+            11
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "design-process",
+      "topic_group": "Foundations",
+      "concept": "Control design process and requirements",
+      "principle": "Control design starts from measurable requirements, models the plant and constraints, chooses a controller, tests performance and failure modes, and iterates; assumptions, units, and evidence must be explicit.",
+      "keywords": [
+        "design process",
+        "requirements",
+        "specification",
+        "modelling",
+        "testing",
+        "iteration",
+        "trade-off"
+      ],
+      "outline_chapters": [
+        2,
+        37
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "1.5 The Design Process",
+          "pdf_pages": [
+            34,
+            38
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1-4 Design and Compensation of Control Systems",
+          "pdf_pages": [
+            20,
+            20
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1.4–1.5 Engineering and control-system design",
+          "pdf_pages": [
+            43,
+            46
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 4 — Closed-loop control systems",
+          "section": "4.6 Case study examples",
+          "pdf_pages": [
+            107,
+            118
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "closed-loop-transfer-function",
+      "topic_group": "Foundations",
+      "concept": "Closed-loop transfer function and loop gain",
+      "principle": "Closing a negative-feedback loop changes the input-output transfer function; loop gain governs error, sensitivity, and complementary sensitivity, so gain and phase choices affect both accuracy and robustness.",
+      "keywords": [
+        "closed-loop transfer function",
+        "loop gain",
+        "sensitivity",
+        "complementary sensitivity",
+        "negative feedback"
+      ],
+      "outline_chapters": [
+        3,
+        5,
+        16
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 5 — Reduction of Multiple Subsystems",
+          "section": "5.3 Analysis and Design of Feedback Systems",
+          "pdf_pages": [
+            265,
+            267
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 2 — Mathematical Modeling of Control Systems",
+          "section": "2-3 Automatic Control Systems",
+          "pdf_pages": [
+            28,
+            39
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 4 — Feedback Control System Characteristics",
+          "section": "4.2 Error Signal Analysis",
+          "pdf_pages": [
+            263,
+            264
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 4 — Closed-loop control systems",
+          "section": "4.1 Closed-loop transfer function",
+          "pdf_pages": [
+            78,
+            78
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 10 — Properties of Feedback",
+          "section": "10.2 Feedback Control",
+          "pdf_pages": [
+            85,
+            88
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "laplace-transform",
+      "topic_group": "Mathematical tools",
+      "concept": "Laplace transform and inverse transform",
+      "principle": "The Laplace transform converts linear time-invariant differential equations into algebraic expressions including initial conditions; inverse transforms recover time behavior, and tables plus partial fractions are the standard hand tools.",
+      "keywords": [
+        "Laplace transform",
+        "inverse Laplace",
+        "partial fractions",
+        "initial conditions",
+        "s-domain"
+      ],
+      "outline_chapters": [
+        4,
+        5,
+        17
+      ],
+      "references": [
+        {
+          "source": "S",
+          "chapter": "Ch. 3 — Review of Laplace Transforms",
+          "section": "3.1–3.2 Laplace and inverse transforms",
+          "pdf_pages": [
+            17,
+            22
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.2 Laplace Transform Review",
+          "pdf_pages": [
+            55,
+            63
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "O",
+          "chapter": "Appendix A — Laplace Transform Tables",
+          "section": "Laplace Transform Tables",
+          "pdf_pages": [
+            870,
+            877
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.4 The Laplace Transform",
+          "pdf_pages": [
+            84,
+            90
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 3 — Time domain analysis",
+          "section": "3.2 Laplace transforms",
+          "pdf_pages": [
+            51,
+            53
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "transfer-function",
+      "topic_group": "Mathematical tools",
+      "concept": "Transfer function, poles, and zeros",
+      "principle": "A transfer function is the Laplace-domain ratio of output to input for a linear time-invariant system with zero initial conditions; its poles and zeros determine stability, natural modes, and frequency response.",
+      "keywords": [
+        "transfer function",
+        "poles",
+        "zeros",
+        "characteristic equation",
+        "zero initial conditions",
+        "LTI"
+      ],
+      "outline_chapters": [
+        4,
+        5
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.3 The Transfer Function",
+          "pdf_pages": [
+            64,
+            66
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 2 — Mathematical Modeling of Control Systems",
+          "section": "2-2 Transfer Function and Impulse-Response Function",
+          "pdf_pages": [
+            26,
+            27
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.5 The Transfer Function of Linear Systems",
+          "pdf_pages": [
+            91,
+            104
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 3 — Time domain analysis",
+          "section": "3.3 Transfer functions",
+          "pdf_pages": [
+            54,
+            55
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 4 — Linear Time-Invariant Systems",
+          "section": "4.2 Transfer Functions",
+          "pdf_pages": [
+            26,
+            28
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "final-value-theorem",
+      "topic_group": "Mathematical tools",
+      "concept": "Final value theorem",
+      "principle": "For a stable response, the final value theorem obtains the steady-state value from the limit of sY(s) as s approaches zero; it is invalid when unstable or marginally stable modes remain.",
+      "keywords": [
+        "final value theorem",
+        "steady-state limit",
+        "Laplace",
+        "sY(s)"
+      ],
+      "outline_chapters": [
+        4,
+        5,
+        17
+      ],
+      "references": [
+        {
+          "source": "S",
+          "chapter": "Ch. 3 — Review of Laplace Transforms",
+          "section": "3.3 The Final Value Theorem",
+          "pdf_pages": [
+            23,
+            24
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.2 Laplace Transform Review",
+          "pdf_pages": [
+            55,
+            63
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "O",
+          "chapter": "Appendix A — Laplace Transform Tables",
+          "section": "Laplace Transform Tables",
+          "pdf_pages": [
+            870,
+            877
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "mechanical-modelling",
+      "topic_group": "Modelling",
+      "concept": "Mechanical system modelling",
+      "principle": "Mechanical plants are modelled by balancing inertia, damping, and stiffness forces or torques; free-body diagrams and Newton/Euler laws produce differential equations that convert to transfer functions.",
+      "keywords": [
+        "mechanical model",
+        "mass",
+        "inertia",
+        "spring",
+        "damper",
+        "free-body diagram",
+        "Newton",
+        "Euler"
+      ],
+      "outline_chapters": [
+        6,
+        10
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.5–2.8 Translational, rotational, gear, and electromechanical models",
+          "pdf_pages": [
+            81,
+            102
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 3 — Mathematical Modeling of Mechanical Systems and Electrical Systems",
+          "section": "3-2 Mathematical Modeling of Mechanical Systems",
+          "pdf_pages": [
+            74,
+            82
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.2 Differential Equations of Physical Systems",
+          "pdf_pages": [
+            76,
+            80
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 2 — System modelling",
+          "section": "2.4 Mathematical models of mechanical systems",
+          "pdf_pages": [
+            30,
+            35
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 6 — Modeling and Block Diagram Manipulation",
+          "section": "6.1.1–6.1.3 Mechanical, electrical, and rotational models",
+          "pdf_pages": [
+            45,
+            48
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "electrical-modelling",
+      "topic_group": "Modelling",
+      "concept": "Electrical network modelling",
+      "principle": "Electrical networks are modelled with Kirchhoff's current and voltage laws together with element relations; impedance methods convert the network equations into a transfer function.",
+      "keywords": [
+        "electrical network",
+        "resistor",
+        "capacitor",
+        "inductor",
+        "Kirchhoff",
+        "impedance",
+        "nodes",
+        "mesh"
+      ],
+      "outline_chapters": [
+        7,
+        10
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.4 Electrical Network Transfer Functions",
+          "pdf_pages": [
+            67,
+            80
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 3 — Mathematical Modeling of Mechanical Systems and Electrical Systems",
+          "section": "3-3 Mathematical Modeling of Electrical Systems",
+          "pdf_pages": [
+            83,
+            96
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.2 Differential Equations of Physical Systems",
+          "pdf_pages": [
+            76,
+            80
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 2 — System modelling",
+          "section": "2.5 Mathematical models of electrical systems",
+          "pdf_pages": [
+            36,
+            39
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 6 — Modeling and Block Diagram Manipulation",
+          "section": "6.1.2 Electrical Systems",
+          "pdf_pages": [
+            45,
+            48
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "thermal-fluid-modelling",
+      "topic_group": "Modelling",
+      "concept": "Thermal and fluid process modelling",
+      "principle": "Thermal and fluid plants are modelled by conservation of energy and mass plus constitutive flow and heat-transfer relations; nonlinear behaviour is common, so local linearization is usually required around an operating point.",
+      "keywords": [
+        "thermal model",
+        "fluid model",
+        "tank",
+        "hydraulic",
+        "pneumatic",
+        "liquid level",
+        "conservation",
+        "heat transfer"
+      ],
+      "outline_chapters": [
+        8,
+        10
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 4 — Mathematical Modeling of Fluid Systems and Thermal Systems",
+          "section": "4-2–4-5 Liquid-level, pneumatic, hydraulic, and thermal systems",
+          "pdf_pages": [
+            112,
+            150
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 2 — System modelling",
+          "section": "2.6–2.7 Thermal and fluid system models",
+          "pdf_pages": [
+            40,
+            45
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "linearization",
+      "topic_group": "Modelling",
+      "concept": "Linearization about an operating point",
+      "principle": "Linearization replaces a nonlinear model by its first-order Taylor approximation around an operating point; the result is local and must be checked against the range of signals expected in operation.",
+      "keywords": [
+        "linearization",
+        "Taylor series",
+        "operating point",
+        "small signal",
+        "nonlinear model"
+      ],
+      "outline_chapters": [
+        10,
+        33
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.10–2.11 Nonlinearities and Linearization",
+          "pdf_pages": [
+            106,
+            111
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 2 — Mathematical Modeling of Control Systems",
+          "section": "2-7 Linearization of Nonlinear Mathematical Models",
+          "pdf_pages": [
+            54,
+            56
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.3 Linear Approximations of Physical Systems",
+          "pdf_pages": [
+            81,
+            83
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 17 — Modern Control Theory: State Space Models",
+          "section": "17.2 Nonlinear State-Space Models and Linearization",
+          "pdf_pages": [
+            164,
+            166
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "state-space-model",
+      "topic_group": "Modelling",
+      "concept": "State-space representation",
+      "principle": "A state-space model writes coupled first-order equations as xdot = Ax + Bu and y = Cx + Du; the state contains the memory needed to predict future outputs from current inputs.",
+      "keywords": [
+        "state space",
+        "state vector",
+        "A matrix",
+        "B matrix",
+        "C matrix",
+        "D matrix",
+        "state differential equation"
+      ],
+      "outline_chapters": [
+        10,
+        11,
+        24
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 3 — Modeling in the Time Domain",
+          "section": "3.3–3.4 Applying and using state space",
+          "pdf_pages": [
+            140,
+            149
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 2 — Mathematical Modeling of Control Systems",
+          "section": "2-4 Modeling in State Space",
+          "pdf_pages": [
+            40,
+            45
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 3 — State Variable Models",
+          "section": "3.2–3.3 State variables and state differential equations",
+          "pdf_pages": [
+            188,
+            196
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 8 — State-space methods for control system design",
+          "section": "8.1 The state-space approach",
+          "pdf_pages": [
+            247,
+            253
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 17 — Modern Control Theory: State Space Models",
+          "section": "17.1 State-Space Models",
+          "pdf_pages": [
+            159,
+            163
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "block-diagrams",
+      "topic_group": "Modelling",
+      "concept": "Block diagrams and reduction",
+      "principle": "Block diagrams show signal flow and component roles; series, parallel, and feedback reduction rules combine blocks into an equivalent transfer function, while loop/feedforward paths must be identified correctly.",
+      "keywords": [
+        "block diagram",
+        "reduction",
+        "series",
+        "parallel",
+        "feedback",
+        "summing junction",
+        "takeoff point"
+      ],
+      "outline_chapters": [
+        9
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 5 — Reduction of Multiple Subsystems",
+          "section": "5.2 Block Diagrams",
+          "pdf_pages": [
+            256,
+            264
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 2 — Mathematical Modeling of Control Systems",
+          "section": "2-3 Automatic Control Systems",
+          "pdf_pages": [
+            28,
+            39
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.6 Block Diagram Models",
+          "pdf_pages": [
+            105,
+            109
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 4 — Closed-loop control systems",
+          "section": "4.2 Block diagram reduction",
+          "pdf_pages": [
+            79,
+            83
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 6 — Modeling and Block Diagram Manipulation",
+          "section": "6.2 Block Diagram Manipulation",
+          "pdf_pages": [
+            49,
+            54
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "signal-flow-graphs",
+      "topic_group": "Modelling",
+      "concept": "Signal-flow graphs and Mason's rule",
+      "principle": "Signal-flow graphs represent the same algebraic relationships as block diagrams; Mason's rule gives the overall gain from forward paths, loops, and their products.",
+      "keywords": [
+        "signal-flow graph",
+        "Mason's rule",
+        "forward path",
+        "loop",
+        "loop gain"
+      ],
+      "outline_chapters": [
+        9
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 5 — Reduction of Multiple Subsystems",
+          "section": "5.4–5.5 Signal-Flow Graphs and Mason's Rule",
+          "pdf_pages": [
+            268,
+            273
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 2 — Mathematical Models of Systems",
+          "section": "2.7 Signal-Flow Graph Models",
+          "pdf_pages": [
+            110,
+            115
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "first-order-response",
+      "topic_group": "Time response",
+      "concept": "First-order step response and time constant",
+      "principle": "A first-order LTI step response rises exponentially toward its final value; the time constant tau is the time to reach 63.2% of the change, and the initial tangent reaches the final value at tau.",
+      "keywords": [
+        "first order",
+        "time constant",
+        "tau",
+        "63.2%",
+        "step response",
+        "exponential"
+      ],
+      "outline_chapters": [
+        12
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 4 — Time Response",
+          "section": "4.3 First-Order Systems",
+          "pdf_pages": [
+            182,
+            183
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-2 First-Order Systems",
+          "pdf_pages": [
+            172,
+            174
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 3 — Time domain analysis",
+          "section": "3.5 Time domain response of first-order systems",
+          "pdf_pages": [
+            58,
+            63
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 7 — Step Responses of Linear Systems",
+          "section": "7.1 Step Response of First Order Systems",
+          "pdf_pages": [
+            55,
+            57
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "second-order-response",
+      "topic_group": "Time response",
+      "concept": "Second-order response: damping and natural frequency",
+      "principle": "The standard second-order system is set by natural frequency omega_n and damping ratio zeta; those two parameters determine speed, overshoot, ringing, and settling behavior.",
+      "keywords": [
+        "second order",
+        "damping ratio",
+        "natural frequency",
+        "omega_n",
+        "zeta",
+        "underdamped",
+        "critical damping",
+        "overdamped"
+      ],
+      "outline_chapters": [
+        12,
+        13
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 4 — Time Response",
+          "section": "4.4–4.6 Second-order systems and responses",
+          "pdf_pages": [
+            184,
+            201
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-3 Second-Order Systems",
+          "pdf_pages": [
+            175,
+            189
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 5 — The Performance of Feedback Control Systems",
+          "section": "5.3 Performance of Second-Order Systems",
+          "pdf_pages": [
+            334,
+            339
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 3 — Time domain analysis",
+          "section": "3.6 Time domain response of second-order systems",
+          "pdf_pages": [
+            64,
+            69
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 7 — Step Responses of Linear Systems",
+          "section": "7.2 Step Response of Second Order Systems",
+          "pdf_pages": [
+            58,
+            62
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "time-response-performance",
+      "topic_group": "Time response",
+      "concept": "Step-response performance specifications",
+      "principle": "Common step-response measures include rise time, peak time, percent overshoot, settling time, and steady-state error; each must be defined with the input, tolerance, and time origin used for comparison.",
+      "keywords": [
+        "rise time",
+        "peak time",
+        "overshoot",
+        "settling time",
+        "steady-state value",
+        "performance specification"
+      ],
+      "outline_chapters": [
+        13,
+        14
+      ],
+      "references": [
+        {
+          "source": "S",
+          "chapter": "Ch. 8 — Performance of Second Order Step Responses",
+          "section": "8.1 Performance Measures",
+          "pdf_pages": [
+            63,
+            65
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 4 — Time Response",
+          "section": "4.4–4.6 Second-order systems and responses",
+          "pdf_pages": [
+            184,
+            201
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-3 Second-Order Systems",
+          "pdf_pages": [
+            175,
+            189
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 5 — The Performance of Feedback Control Systems",
+          "section": "5.3 Performance of Second-Order Systems",
+          "pdf_pages": [
+            334,
+            339
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 3 — Time domain analysis",
+          "section": "3.7 Step response analysis and performance specification",
+          "pdf_pages": [
+            70,
+            72
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "higher-order-dominant-poles",
+      "topic_group": "Time response",
+      "concept": "Higher-order systems and dominant poles",
+      "principle": "Higher-order responses are often approximated by dominant poles and zeros nearest the imaginary axis; neglected fast dynamics can be ignored only when their contribution is small at the bandwidth of interest.",
+      "keywords": [
+        "dominant pole",
+        "dominant zero",
+        "higher order",
+        "pole-zero cancellation",
+        "model reduction",
+        "approximation"
+      ],
+      "outline_chapters": [
+        14
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 4 — Time Response",
+          "section": "4.7 System Response with Additional Poles",
+          "pdf_pages": [
+            202,
+            205
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-4 Higher-Order Systems",
+          "pdf_pages": [
+            190,
+            193
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 5 — The Performance of Feedback Control Systems",
+          "section": "5.4 Effects of a Third Pole and a Zero",
+          "pdf_pages": [
+            340,
+            345
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 3 — Time domain analysis",
+          "section": "3.8 Response of higher-order systems",
+          "pdf_pages": [
+            73,
+            74
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 8 — Performance of Second Order Step Responses",
+          "section": "8.3 Effects of Poles and Zeros on the Step Response",
+          "pdf_pages": [
+            68,
+            72
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "state-transition-matrix",
+      "topic_group": "State space",
+      "concept": "State-transition matrix and forced response",
+      "principle": "The state-transition matrix propagates the state from initial conditions; for an LTI system it is the matrix exponential e^(At), and superposition of the forced response gives the complete solution.",
+      "keywords": [
+        "state transition matrix",
+        "matrix exponential",
+        "e^At",
+        "state equation",
+        "forced response",
+        "convolution"
+      ],
+      "outline_chapters": [
+        24
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 9 — Control Systems Analysis in State Space",
+          "section": "9-4 Solving the Time-Invariant State Equation",
+          "pdf_pages": [
+            671,
+            678
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 4 — Time Response",
+          "section": "4.10–4.11 State-equation solutions",
+          "pdf_pages": [
+            214,
+            221
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 3 — State Variable Models",
+          "section": "3.7 Time Response and the State Transition Matrix",
+          "pdf_pages": [
+            215,
+            218
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 8 — State-space methods for control system design",
+          "section": "8.2 Solution of the state vector differential equation",
+          "pdf_pages": [
+            254,
+            258
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "stability",
+      "topic_group": "Stability",
+      "concept": "Stability and pole locations",
+      "principle": "An LTI system is asymptotically stable if every pole of its closed-loop characteristic polynomial lies in the open left half-plane, or inside the unit circle in discrete time; stability is a prerequisite for useful performance.",
+      "keywords": [
+        "stability",
+        "asymptotic stability",
+        "pole",
+        "left half-plane",
+        "characteristic equation",
+        "unit circle"
+      ],
+      "outline_chapters": [
+        15
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 6 — Stability",
+          "section": "6.1 Introduction",
+          "pdf_pages": [
+            320,
+            322
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-6 Routh's Stability Criterion",
+          "pdf_pages": [
+            223,
+            228
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 6 — The Stability of Linear Feedback Systems",
+          "section": "6.1 The Concept of Stability",
+          "pdf_pages": [
+            413,
+            416
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 5 — Classical design in the s-plane",
+          "section": "5.1 Stability of dynamic systems",
+          "pdf_pages": [
+            125,
+            126
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 9 — Stability of Linear Time-Invariant Systems",
+          "section": "9.1 Pole-zero cancellations and stability",
+          "pdf_pages": [
+            73,
+            74
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "routh-hurwitz",
+      "topic_group": "Stability",
+      "concept": "Routh-Hurwitz stability criterion",
+      "principle": "The Routh-Hurwitz test determines whether a polynomial has roots in the right half-plane from signs in the first column of the Routh array; special cases require zero-row handling and auxiliary polynomials.",
+      "keywords": [
+        "Routh-Hurwitz",
+        "Routh array",
+        "stability test",
+        "sign changes",
+        "special cases"
+      ],
+      "outline_chapters": [
+        15
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 6 — Stability",
+          "section": "6.2–6.4 Routh-Hurwitz criterion, special cases, examples",
+          "pdf_pages": [
+            323,
+            337
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-6 Routh's Stability Criterion",
+          "pdf_pages": [
+            223,
+            228
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 6 — The Stability of Linear Feedback Systems",
+          "section": "6.2 The Routh-Hurwitz Stability Criterion",
+          "pdf_pages": [
+            417,
+            424
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 5 — Classical design in the s-plane",
+          "section": "5.2 The Routh-Hurwitz stability criterion",
+          "pdf_pages": [
+            127,
+            132
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 9 — Stability of Linear Time-Invariant Systems",
+          "section": "9.3.2 Routh-Hurwitz Test",
+          "pdf_pages": [
+            78,
+            79
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "relative-stability",
+      "topic_group": "Stability",
+      "concept": "Relative stability and distance from instability",
+      "principle": "Relative stability measures how far a stable system lies from the stability boundary; decay rate, damping, gain margin, and phase margin indicate how robustly stability is retained under parameter variation.",
+      "keywords": [
+        "relative stability",
+        "decay rate",
+        "damping",
+        "stability margin",
+        "parameter variation"
+      ],
+      "outline_chapters": [
+        15
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 6 — The Stability of Linear Feedback Systems",
+          "section": "6.3 The Relative Stability of Feedback Control Systems",
+          "pdf_pages": [
+            425,
+            426
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 9 — Stability of Linear Time-Invariant Systems",
+          "section": "9.3.3 Testing For Degree of Stability",
+          "pdf_pages": [
+            80,
+            80
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "steady-state-error-system-type",
+      "topic_group": "Feedback properties",
+      "concept": "Steady-state error, static error constants, and system type",
+      "principle": "Steady-state error to step, ramp, and parabolic inputs depends on the number of open-loop integrators (system type) and the static error constants; increasing type changes which errors remain finite but also affects stability.",
+      "keywords": [
+        "steady-state error",
+        "system type",
+        "static error constant",
+        "Kp",
+        "Kv",
+        "Ka",
+        "final value theorem"
+      ],
+      "outline_chapters": [
+        16,
+        17
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 7 — Steady-State Errors",
+          "section": "7.2–7.4 Steady-state error, constants, system type",
+          "pdf_pages": [
+            359,
+            370
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 5 — Transient and Steady-State Response Analyses",
+          "section": "5-8 Steady-State Errors in Unity-Feedback Control Systems",
+          "pdf_pages": [
+            236,
+            241
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 5 — The Performance of Feedback Control Systems",
+          "section": "5.6 The Steady-State Error of Feedback Control Systems",
+          "pdf_pages": [
+            348,
+            355
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 11 — Tracking of Reference Signals",
+          "section": "11.1 Tracking and Steady State Error",
+          "pdf_pages": [
+            90,
+            96
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "sensitivity-parameter-variation",
+      "topic_group": "Feedback properties",
+      "concept": "Sensitivity to parameter variations",
+      "principle": "Feedback reduces the output sensitivity to plant parameter variations roughly by 1/(1 + GH) over the loop bandwidth, but high loop gain can amplify noise and reduce stability margins.",
+      "keywords": [
+        "sensitivity",
+        "parameter variation",
+        "robustness",
+        "loop gain",
+        "disturbance",
+        "1+GH"
+      ],
+      "outline_chapters": [
+        16,
+        23
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 4 — Feedback Control System Characteristics",
+          "section": "4.3 Sensitivity of Control Systems to Parameter Variations",
+          "pdf_pages": [
+            265,
+            267
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 7 — Steady-State Errors",
+          "section": "7.7 Sensitivity",
+          "pdf_pages": [
+            376,
+            378
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 10 — Properties of Feedback",
+          "section": "10.2 Feedback Control",
+          "pdf_pages": [
+            85,
+            88
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "disturbance-rejection",
+      "topic_group": "Feedback properties",
+      "concept": "Disturbance rejection",
+      "principle": "Feedback suppresses disturbances that enter the loop and can be observed at the sensor; rejection is frequency-dependent and limited by available bandwidth, actuator authority, and unmeasured disturbance paths.",
+      "keywords": [
+        "disturbance rejection",
+        "disturbance",
+        "load torque",
+        "input disturbance",
+        "sensor",
+        "loop gain"
+      ],
+      "outline_chapters": [
+        16
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 4 — Feedback Control System Characteristics",
+          "section": "4.4 Disturbance Signals in a Feedback Control System",
+          "pdf_pages": [
+            268,
+            272
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 7 — Steady-State Errors",
+          "section": "7.5 Steady-State Error for Disturbances",
+          "pdf_pages": [
+            371,
+            372
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 10 — Properties of Feedback",
+          "section": "10.2 Feedback Control",
+          "pdf_pages": [
+            85,
+            88
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "cost-of-feedback",
+      "topic_group": "Feedback properties",
+      "concept": "Costs of feedback",
+      "principle": "Feedback costs extra sensors and actuators, injects measurement noise, can reduce reliability, and may destabilize the loop; gains must be weighed against bandwidth, noise, saturation, and actuator limits.",
+      "keywords": [
+        "cost of feedback",
+        "noise",
+        "sensor cost",
+        "bandwidth",
+        "reliability",
+        "instability"
+      ],
+      "outline_chapters": [
+        16,
+        23
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 4 — Feedback Control System Characteristics",
+          "section": "4.7 The Cost of Feedback",
+          "pdf_pages": [
+            279,
+            279
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 10 — Properties of Feedback",
+          "section": "10.2 Feedback Control",
+          "pdf_pages": [
+            85,
+            88
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "root-locus",
+      "topic_group": "Classical design",
+      "concept": "Root locus and closed-loop pole paths",
+      "principle": "The root locus is the locus of closed-loop poles as one open-loop parameter varies; angle and magnitude conditions, branch rules, and sketching guidance reveal stability and transient-design options.",
+      "keywords": [
+        "root locus",
+        "branches",
+        "asymptotes",
+        "breakaway",
+        "angle condition",
+        "magnitude condition"
+      ],
+      "outline_chapters": [
+        18
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 8 — Root Locus Techniques",
+          "section": "8.2–8.5 Root-locus principles and sketching",
+          "pdf_pages": [
+            406,
+            423
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 6 — Control Systems Analysis and Design by the Root-Locus Method",
+          "section": "6-2 Root-Locus Plots",
+          "pdf_pages": [
+            281,
+            300
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 7 — The Root Locus Method",
+          "section": "7.2–7.3 The Root Locus Concept and Procedure",
+          "pdf_pages": [
+            470,
+            492
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 5 — Classical design in the s-plane",
+          "section": "5.3 Root-locus analysis",
+          "pdf_pages": [
+            133,
+            146
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 13 — Root Locus",
+          "section": "13.1–13.2 Root-locus equations and rules",
+          "pdf_pages": [
+            105,
+            118
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "root-locus-compensation",
+      "topic_group": "Classical design",
+      "concept": "Root-locus compensation and design",
+      "principle": "Root-locus compensation adds or moves poles and zeros so the closed-loop locus meets damping, settling, and steady-state requirements; gain tuning alone may not satisfy all competing specifications.",
+      "keywords": [
+        "root-locus design",
+        "compensation",
+        "lead",
+        "lag",
+        "pole placement",
+        "gain selection"
+      ],
+      "outline_chapters": [
+        18,
+        22
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 6 — Control Systems Analysis and Design by the Root-Locus Method",
+          "section": "6-5 to 6-9 Root-locus design and compensation",
+          "pdf_pages": [
+            319,
+            357
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 9 — Design via Root Locus",
+          "section": "9.2–9.3 Cascade compensation via root locus",
+          "pdf_pages": [
+            473,
+            493
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 10 — The Design of Feedback Control Systems",
+          "section": "10.5–10.7 Phase-lead, integration, and phase-lag design",
+          "pdf_pages": [
+            783,
+            797
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 5 — Classical design in the s-plane",
+          "section": "5.4 Design in the s-plane",
+          "pdf_pages": [
+            147,
+            155
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "pid-control",
+      "topic_group": "Classical design",
+      "concept": "PID control and tuning",
+      "principle": "PID control combines proportional, integral, and derivative action: proportional action speeds response, integral action removes bias, and derivative action adds damping; tuning trades speed, overshoot, noise sensitivity, and actuator demand.",
+      "keywords": [
+        "PID",
+        "proportional",
+        "integral",
+        "derivative",
+        "Ziegler-Nichols",
+        "tuning",
+        "three-term controller"
+      ],
+      "outline_chapters": [
+        19
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 8 — PID Controllers and Modified PID Controllers",
+          "section": "8-2–8-4 PID structure, Ziegler-Nichols, and frequency design",
+          "pdf_pages": [
+            579,
+            600
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 7 — The Root Locus Method",
+          "section": "7.6 PID Controllers",
+          "pdf_pages": [
+            506,
+            517
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 4 — Closed-loop control systems",
+          "section": "4.5 Controllers for closed-loop systems",
+          "pdf_pages": [
+            96,
+            106
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 12 — PID Control",
+          "section": "12.1–12.3 P, PI, and PID control",
+          "pdf_pages": [
+            97,
+            100
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "pid-practical-modifications",
+      "topic_group": "Classical design",
+      "concept": "Practical PID modifications and implementation",
+      "principle": "Practical PID controllers add derivative filtering, anti-windup, setpoint weighting, bumpless transfer, and two-degree-of-freedom structures to handle noise, saturation, and mode changes.",
+      "keywords": [
+        "PID implementation",
+        "anti-windup",
+        "derivative filter",
+        "two degrees of freedom",
+        "bumpless transfer"
+      ],
+      "outline_chapters": [
+        19,
+        31
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 8 — PID Controllers and Modified PID Controllers",
+          "section": "8-5–8-7 Modified PID schemes and two-degree-of-freedom control",
+          "pdf_pages": [
+            601,
+            624
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 12 — PID Control",
+          "section": "12.4 Implementation Issues",
+          "pdf_pages": [
+            101,
+            102
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "bode-plots",
+      "topic_group": "Frequency response",
+      "concept": "Bode plots and frequency-response construction",
+      "principle": "Bode plots display logarithmic magnitude and phase against frequency; pole/zero factor rules build them by inspection and expose bandwidth, slope, gain margin, and phase margin.",
+      "keywords": [
+        "Bode plot",
+        "magnitude",
+        "phase",
+        "frequency response",
+        "asymptote",
+        "corner frequency",
+        "bandwidth"
+      ],
+      "outline_chapters": [
+        20
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 10 — Frequency Response Techniques",
+          "section": "10.2 Asymptotic Approximations: Bode Plots",
+          "pdf_pages": [
+            551,
+            569
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-2 Bode Diagrams",
+          "pdf_pages": [
+            414,
+            437
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 8 — Frequency Response Methods",
+          "section": "8.2 Frequency Response Plots",
+          "pdf_pages": [
+            582,
+            602
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.3 The Bode diagram",
+          "pdf_pages": [
+            166,
+            175
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 5 — Bode Plots",
+          "section": "5.1 Rules for Drawing Bode Plots",
+          "pdf_pages": [
+            34,
+            40
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "nyquist-stability",
+      "topic_group": "Frequency response",
+      "concept": "Nyquist criterion and encirclement",
+      "principle": "The Nyquist criterion relates closed-loop stability to encirclements of -1 in the open-loop frequency-response plane, including open-loop right-half-plane poles and the phase lag of time delay.",
+      "keywords": [
+        "Nyquist",
+        "encirclement",
+        "Nyquist contour",
+        "right-half-plane pole",
+        "stability criterion"
+      ],
+      "outline_chapters": [
+        21
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 10 — Frequency Response Techniques",
+          "section": "10.3–10.5 Nyquist criterion, sketches, and stability",
+          "pdf_pages": [
+            570,
+            583
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-5–7-6 Nyquist stability criterion and analysis",
+          "pdf_pages": [
+            456,
+            472
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 9 — Stability in the Frequency Domain",
+          "section": "9.3–9.4 The Nyquist criterion and relative stability",
+          "pdf_pages": [
+            668,
+            686
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.4 Stability in the frequency domain",
+          "pdf_pages": [
+            176,
+            186
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 16 — Nyquist Plots",
+          "section": "16.1–16.3 Nyquist plots and stability margins",
+          "pdf_pages": [
+            146,
+            158
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "gain-phase-margins",
+      "topic_group": "Frequency response",
+      "concept": "Gain margin and phase margin",
+      "principle": "Gain margin and phase margin measure proximity to instability at the crossover frequencies; they are read from Bode or Nyquist plots and relate to robustness, overshoot, and allowed modelling/parameter error.",
+      "keywords": [
+        "gain margin",
+        "phase margin",
+        "crossover frequency",
+        "stability margin",
+        "robustness"
+      ],
+      "outline_chapters": [
+        21
+      ],
+      "references": [
+        {
+          "source": "S",
+          "chapter": "Ch. 14 — Stability Margins from Bode Plots",
+          "section": "Stability margins from Bode plots",
+          "pdf_pages": [
+            123,
+            130
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 10 — Frequency Response Techniques",
+          "section": "10.6–10.7 Gain and phase margin",
+          "pdf_pages": [
+            584,
+            589
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-7 Relative Stability Analysis",
+          "pdf_pages": [
+            473,
+            487
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 9 — Stability in the Frequency Domain",
+          "section": "9.4 Relative Stability and the Nyquist Criterion",
+          "pdf_pages": [
+            679,
+            686
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.4 Stability in the frequency domain",
+          "pdf_pages": [
+            176,
+            186
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "frequency-time-response",
+      "topic_group": "Frequency response",
+      "concept": "Closed-loop frequency response and time response",
+      "principle": "Closed-loop bandwidth, resonant peak, and damping connect frequency response to speed, overshoot, and robustness; the mapping is approximate and depends on the loop and input spectrum.",
+      "keywords": [
+        "frequency response",
+        "bandwidth",
+        "resonant peak",
+        "damping",
+        "time response",
+        "relation"
+      ],
+      "outline_chapters": [
+        20,
+        21
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 10 — Frequency Response Techniques",
+          "section": "10.8–10.10 Closed-loop frequency and time-response relations",
+          "pdf_pages": [
+            590,
+            601
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-8 Closed-Loop Frequency Response of Unity-Feedback Systems",
+          "pdf_pages": [
+            488,
+            496
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 9 — Stability in the Frequency Domain",
+          "section": "9.5 Time-Domain Performance Criteria in the Frequency Domain",
+          "pdf_pages": [
+            687,
+            693
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.7 Frequency response and time response for closed-loop systems",
+          "pdf_pages": [
+            206,
+            207
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "time-delay",
+      "topic_group": "Classical design",
+      "concept": "Time delay and loop stability",
+      "principle": "A pure time delay adds phase lag that grows with frequency; it reduces phase margin and can destabilize a loop, with delay margin assessed using frequency-response tools and limited delay compensation.",
+      "keywords": [
+        "time delay",
+        "dead time",
+        "phase lag",
+        "delay margin",
+        "stability"
+      ],
+      "outline_chapters": [
+        23
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 10 — Frequency Response Techniques",
+          "section": "10.12 Systems with Time Delay",
+          "pdf_pages": [
+            606,
+            610
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 9 — Stability in the Frequency Domain",
+          "section": "9.7 The Stability of Control Systems with Time Delays",
+          "pdf_pages": [
+            694,
+            698
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "lead-compensation",
+      "topic_group": "Classical design",
+      "concept": "Lead compensation",
+      "principle": "Lead compensation introduces phase lead over a frequency band to increase damping and bandwidth; it can speed response but also amplifies high-frequency noise and actuator activity.",
+      "keywords": [
+        "lead compensator",
+        "phase lead",
+        "zero",
+        "pole",
+        "damping",
+        "bandwidth"
+      ],
+      "outline_chapters": [
+        22
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-11 Lead Compensation",
+          "pdf_pages": [
+            504,
+            512
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 11 — Design via Frequency Response",
+          "section": "11.4 Lead Compensation",
+          "pdf_pages": [
+            643,
+            648
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 10 — The Design of Feedback Control Systems",
+          "section": "10.4 Phase-Lead Design Using the Bode Diagram",
+          "pdf_pages": [
+            777,
+            782
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.6 Compensator design in the frequency domain",
+          "pdf_pages": [
+            193,
+            205
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 15 — Compensator Design Using Bode Plots",
+          "section": "15.2 Lead Compensator Design",
+          "pdf_pages": [
+            134,
+            137
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "lag-compensation",
+      "topic_group": "Classical design",
+      "concept": "Lag compensation",
+      "principle": "Lag compensation reduces high-frequency loop gain while retaining low-frequency gain; it improves steady-state accuracy and noise rejection but can slow the response and reduce bandwidth.",
+      "keywords": [
+        "lag compensator",
+        "low-frequency gain",
+        "steady-state accuracy",
+        "noise rejection",
+        "bandwidth"
+      ],
+      "outline_chapters": [
+        22
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-12 Lag Compensation",
+          "pdf_pages": [
+            513,
+            521
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 11 — Design via Frequency Response",
+          "section": "11.3 Lag Compensation",
+          "pdf_pages": [
+            638,
+            642
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 10 — The Design of Feedback Control Systems",
+          "section": "10.6–10.8 Integration, phase-lag root-locus and Bode design",
+          "pdf_pages": [
+            790,
+            801
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.6 Compensator design in the frequency domain",
+          "pdf_pages": [
+            193,
+            205
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 15 — Compensator Design Using Bode Plots",
+          "section": "15.3 Lag Compensator Design",
+          "pdf_pages": [
+            138,
+            142
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "lag-lead-compensation",
+      "topic_group": "Classical design",
+      "concept": "Lag-lead compensation",
+      "principle": "Lag-lead compensation combines low-frequency accuracy improvement with mid-frequency phase lead; design must coordinate both effects and recheck stability margins, bandwidth, and noise sensitivity.",
+      "keywords": [
+        "lag-lead compensator",
+        "cascade compensation",
+        "phase lead",
+        "low-frequency gain"
+      ],
+      "outline_chapters": [
+        22
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 11 — Design via Frequency Response",
+          "section": "11.5 Lag-Lead Compensation",
+          "pdf_pages": [
+            649,
+            657
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 7 — Control Systems Analysis and Design by the Frequency-Response Method",
+          "section": "7-13 Lag–Lead Compensation",
+          "pdf_pages": [
+            522,
+            531
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 10 — The Design of Feedback Control Systems",
+          "section": "10.3 Cascade Compensation Networks",
+          "pdf_pages": [
+            773,
+            776
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 6 — Classical design in the frequency domain",
+          "section": "6.6 Compensator design in the frequency domain",
+          "pdf_pages": [
+            193,
+            205
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "state-feedback",
+      "topic_group": "State-space design",
+      "concept": "Full-state feedback and pole placement",
+      "principle": "State feedback u = -Kx places closed-loop eigenvalues when (A,B) is controllable; full-state feedback requires all states to be measured or estimated, and gain choices balance speed, control effort, and noise.",
+      "keywords": [
+        "state feedback",
+        "pole placement",
+        "eigenvalue assignment",
+        "gain K",
+        "controllability"
+      ],
+      "outline_chapters": [
+        26
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 10 — Control Systems Design in State Space",
+          "section": "10-2 Pole Placement",
+          "pdf_pages": [
+            734,
+            745
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 12 — Design via State Space",
+          "section": "12.2 Controller Design",
+          "pdf_pages": [
+            671,
+            677
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 11 — The Design of State Variable Feedback Systems",
+          "section": "11.3 Full-State Feedback Control Design",
+          "pdf_pages": [
+            867,
+            872
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 8 — State-space methods for control system design",
+          "section": "8.4 Control of multivariable systems",
+          "pdf_pages": [
+            263,
+            280
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 17 — Modern Control Theory: State Space Models",
+          "section": "17.5 Overview of State-Space Design Approaches",
+          "pdf_pages": [
+            170,
+            171
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "controllability",
+      "topic_group": "State-space design",
+      "concept": "Controllability",
+      "principle": "A system is controllable if some input sequence can drive the state to any desired state; the controllability matrix must have full rank, and loss of controllability limits pole placement.",
+      "keywords": [
+        "controllability",
+        "controllability matrix",
+        "rank",
+        "poles",
+        "state reachability"
+      ],
+      "outline_chapters": [
+        25,
+        26
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 9 — Control Systems Analysis in State Space",
+          "section": "9-6 Controllability",
+          "pdf_pages": [
+            686,
+            692
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 12 — Design via State Space",
+          "section": "12.3 Controllability",
+          "pdf_pages": [
+            678,
+            680
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 11 — The Design of State Variable Feedback Systems",
+          "section": "11.2 Controllability and Observability",
+          "pdf_pages": [
+            861,
+            866
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 8 — State-space methods for control system design",
+          "section": "8.4 Control of multivariable systems",
+          "pdf_pages": [
+            263,
+            280
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "observability",
+      "topic_group": "State-space design",
+      "concept": "Observability",
+      "principle": "A system is observable if its input-output history determines its initial state; the observability matrix must have full rank, and loss of observability limits observer design.",
+      "keywords": [
+        "observability",
+        "observability matrix",
+        "rank",
+        "initial state",
+        "dual of controllability"
+      ],
+      "outline_chapters": [
+        25,
+        26
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 9 — Control Systems Analysis in State Space",
+          "section": "9-7 Observability",
+          "pdf_pages": [
+            693,
+            698
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 12 — Design via State Space",
+          "section": "12.6 Observability",
+          "pdf_pages": [
+            694,
+            696
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 11 — The Design of State Variable Feedback Systems",
+          "section": "11.2 Controllability and Observability",
+          "pdf_pages": [
+            861,
+            866
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 8 — State-space methods for control system design",
+          "section": "8.4 Control of multivariable systems",
+          "pdf_pages": [
+            263,
+            280
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "state-observers",
+      "topic_group": "State-space design",
+      "concept": "State observers",
+      "principle": "A state observer estimates unmeasured states from inputs and outputs; observer poles can be placed when the system is observable, and combined controller-observer design must check separation, noise, and estimation error.",
+      "keywords": [
+        "observer",
+        "estimator",
+        "separation principle",
+        "observer poles",
+        "output injection"
+      ],
+      "outline_chapters": [
+        26
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 10 — Control Systems Design in State Space",
+          "section": "10-5–10-7 State observers and controller design",
+          "pdf_pages": [
+            762,
+            803
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 12 — Design via State Space",
+          "section": "12.5–12.7 Observer design",
+          "pdf_pages": [
+            687,
+            703
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 11 — The Design of State Variable Feedback Systems",
+          "section": "11.4–11.5 Observer design and integrated design",
+          "pdf_pages": [
+            873,
+            882
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "lqr",
+      "topic_group": "Optimal control",
+      "concept": "Linear quadratic regulator",
+      "principle": "The linear quadratic regulator chooses state feedback to minimize a quadratic cost in state deviations and control effort; for LTI systems it solves an algebraic Riccati equation and requires careful state/control weighting.",
+      "keywords": [
+        "LQR",
+        "optimal control",
+        "quadratic cost",
+        "Riccati equation",
+        "state feedback",
+        "control effort"
+      ],
+      "outline_chapters": [
+        27
+      ],
+      "references": [
+        {
+          "source": "O",
+          "chapter": "Ch. 10 — Control Systems Design in State Space",
+          "section": "10-8 Quadratic Optimal Regulator Systems",
+          "pdf_pages": [
+            804,
+            816
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 11 — The Design of State Variable Feedback Systems",
+          "section": "11.7 Optimal Control Systems",
+          "pdf_pages": [
+            885,
+            894
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 9 — Optimal and robust control system design",
+          "section": "9.2 The Linear Quadratic Regulator",
+          "pdf_pages": [
+            289,
+            294
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "kalman-filter-lqg",
+      "topic_group": "Optimal control",
+      "concept": "Kalman filter and LQG control",
+      "principle": "The Kalman filter estimates states for linear Gaussian noise models, and combining it with LQR yields LQG control; performance and stability depend on the process and measurement noise assumptions.",
+      "keywords": [
+        "Kalman filter",
+        "LQG",
+        "state estimation",
+        "Gaussian noise",
+        "optimal estimation"
+      ],
+      "outline_chapters": [
+        27
+      ],
+      "references": [
+        {
+          "source": "B",
+          "chapter": "Ch. 9 — Optimal and robust control system design",
+          "section": "9.4–9.5 Kalman filter and LQG design",
+          "pdf_pages": [
+            299,
+            313
+          ],
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "robust-control",
+      "topic_group": "Robust control",
+      "concept": "Robustness, uncertainty, and sensitivity",
+      "principle": "Robust control designs for a family of uncertain plants; sensitivity and complementary sensitivity functions, small-gain arguments, and Nyquist reasoning quantify how much model error the loop tolerates.",
+      "keywords": [
+        "robust control",
+        "uncertainty",
+        "sensitivity",
+        "complementary sensitivity",
+        "small gain",
+        "model error"
+      ],
+      "outline_chapters": [
+        28
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 12 — Robust Control Systems",
+          "section": "12.2–12.4 Robustness, sensitivity, and uncertain parameters",
+          "pdf_pages": [
+            938,
+            945
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 9 — Optimal and robust control system design",
+          "section": "9.6 Robust control",
+          "pdf_pages": [
+            314,
+            319
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 10 — Control Systems Design in State Space",
+          "section": "10-9 Robust Control Systems",
+          "pdf_pages": [
+            817,
+            827
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "robust-pid-imc",
+      "topic_group": "Robust control",
+      "concept": "Robust PID and internal-model control",
+      "principle": "Robust PID and internal-model-control methods tune the loop against plant variations and disturbances while preserving stability margins; they require an uncertainty model plus saturation and noise checks.",
+      "keywords": [
+        "robust PID",
+        "internal model control",
+        "IMC",
+        "robust tuning",
+        "uncertainty"
+      ],
+      "outline_chapters": [
+        28
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 12 — Robust Control Systems",
+          "section": "12.6–12.7 Robust PID and robust internal model control",
+          "pdf_pages": [
+            952,
+            960
+          ],
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "h-infinity-control",
+      "topic_group": "Robust control",
+      "concept": "H-infinity and H2 design",
+      "principle": "H-infinity design minimizes worst-case closed-loop gain over frequency, while H2 design minimizes an average/energy measure; weighting functions trade performance, robustness, and control effort.",
+      "keywords": [
+        "H-infinity",
+        "H2",
+        "robust performance",
+        "weighting",
+        "worst-case gain"
+      ],
+      "outline_chapters": [
+        28
+      ],
+      "references": [
+        {
+          "source": "B",
+          "chapter": "Ch. 9 — Optimal and robust control system design",
+          "section": "9.7–9.9 H2, H-infinity, and robust performance",
+          "pdf_pages": [
+            320,
+            335
+          ],
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "sampling",
+      "topic_group": "Digital control",
+      "concept": "Sampling and sampled-data systems",
+      "principle": "Sampled-data control measures and updates at discrete instants; the sampling theorem and hold dynamics relate sample rate to achievable bandwidth, while sampling introduces delay and aliasing risks.",
+      "keywords": [
+        "sampling",
+        "sampler",
+        "sample-and-hold",
+        "sampling theorem",
+        "aliasing",
+        "zero-order hold"
+      ],
+      "outline_chapters": [
+        29
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 13 — Digital Control Systems",
+          "section": "13.2 Modeling the Digital Computer",
+          "pdf_pages": [
+            731,
+            733
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 13 — Digital Control Systems",
+          "section": "13.3 Sampled-Data Systems",
+          "pdf_pages": [
+            1013,
+            1015
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 7 — Digital control system design",
+          "section": "7.2 Shannon's sampling theorem",
+          "pdf_pages": [
+            215,
+            215
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "z-transform",
+      "topic_group": "Digital control",
+      "concept": "z-transform and z-domain models",
+      "principle": "The z-transform maps discrete sequences to the z-domain; poles inside the unit circle indicate stability, delays appear as powers of z(-1), and pulse transfer functions describe sampled loops.",
+      "keywords": [
+        "z-transform",
+        "z-domain",
+        "unit circle",
+        "pulse transfer function",
+        "delay",
+        "discrete stability"
+      ],
+      "outline_chapters": [
+        29,
+        30
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 13 — Digital Control Systems",
+          "section": "13.3–13.4 The z-Transform and transfer functions",
+          "pdf_pages": [
+            734,
+            742
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "D",
+          "chapter": "Ch. 13 — Digital Control Systems",
+          "section": "13.4 The z-Transform",
+          "pdf_pages": [
+            1016,
+            1020
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 7 — Digital control system design",
+          "section": "7.4 The z-transform",
+          "pdf_pages": [
+            217,
+            224
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "digital-control-design",
+      "topic_group": "Digital control",
+      "concept": "Digital controller design and implementation",
+      "principle": "Digital controllers are designed in the z-domain or by discretizing a continuous design; sample rate, quantization, computation delay, actuator saturation, and implementation details affect stability and performance.",
+      "keywords": [
+        "digital control",
+        "discrete controller",
+        "digital filter",
+        "z-domain design",
+        "implementation",
+        "sampling"
+      ],
+      "outline_chapters": [
+        30,
+        31
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 13 — Digital Control Systems",
+          "section": "13.7–13.9 Digital compensation and implementation",
+          "pdf_pages": [
+            1027,
+            1034
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 13 — Digital Control Systems",
+          "section": "13.6–13.11 Digital stability, design, and implementation",
+          "pdf_pages": [
+            746,
+            768
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 7 — Digital control system design",
+          "section": "7.6–7.7 Digital stability and compensator design",
+          "pdf_pages": [
+            228,
+            243
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "nonlinear-effects",
+      "topic_group": "Nonlinear",
+      "concept": "Nonlinearities and limits of linear models",
+      "principle": "Real plants and actuators contain nonlinearities such as saturation, dead zone, friction, and hysteresis; local linearization applies only near an operating point, and large excursions may need nonlinear analysis or simulation.",
+      "keywords": [
+        "nonlinearity",
+        "saturation",
+        "dead zone",
+        "friction",
+        "hysteresis",
+        "limit of linearization"
+      ],
+      "outline_chapters": [
+        33
+      ],
+      "references": [
+        {
+          "source": "N",
+          "chapter": "Ch. 2 — Modeling in the Frequency Domain",
+          "section": "2.10 Nonlinearities",
+          "pdf_pages": [
+            106,
+            106
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 4 — Time Response",
+          "section": "4.9 Effects of Nonlinearities upon Time Response",
+          "pdf_pages": [
+            212,
+            213
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "O",
+          "chapter": "Ch. 2 — Mathematical Modeling of Control Systems",
+          "section": "2-7 Linearization of Nonlinear Mathematical Models",
+          "pdf_pages": [
+            54,
+            56
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 17 — Modern Control Theory: State Space Models",
+          "section": "17.2 Nonlinear State-Space Models and Linearization",
+          "pdf_pages": [
+            164,
+            166
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "intelligent-control",
+      "topic_group": "Emerging control",
+      "concept": "Fuzzy, neural, and genetic control",
+      "principle": "Fuzzy control uses linguistic rules, neural networks learn input-output mappings, and genetic algorithms search controller parameters; these methods can handle uncertainty or nonlinearity but require case-specific verification and stability analysis.",
+      "keywords": [
+        "fuzzy logic",
+        "neural network",
+        "genetic algorithm",
+        "intelligent control",
+        "learning",
+        "heuristic"
+      ],
+      "outline_chapters": [
+        35
+      ],
+      "references": [
+        {
+          "source": "B",
+          "chapter": "Ch. 10 — Intelligent control system design",
+          "section": "10.2–10.4 Fuzzy, neural, and genetic control systems",
+          "pdf_pages": [
+            341,
+            387
+          ],
+          "role": "primary"
+        }
+      ]
+    },
+    {
+      "id": "mimo-systems",
+      "topic_group": "Advanced topics",
+      "concept": "Multivariable (MIMO) systems",
+      "principle": "MIMO systems have multiple coupled inputs and outputs; transfer-matrix or state-space models and interaction analysis are needed because SISO loop-shaping techniques do not automatically generalize.",
+      "keywords": [
+        "MIMO",
+        "multivariable",
+        "multiple inputs",
+        "multiple outputs",
+        "coupling",
+        "state space",
+        "decoupling"
+      ],
+      "outline_chapters": [
+        36
+      ],
+      "references": [
+        {
+          "source": "B",
+          "chapter": "Ch. 8 — State-space methods for control system design",
+          "section": "8.4 Control of multivariable systems",
+          "pdf_pages": [
+            263,
+            280
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 4 — Closed-loop control systems",
+          "section": "4.3 Systems with multiple inputs",
+          "pdf_pages": [
+            84,
+            85
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "S",
+          "chapter": "Ch. 6 — Modeling and Block Diagram Manipulation",
+          "section": "6.2.1 Systems with Multiple Inputs and Outputs",
+          "pdf_pages": [
+            53,
+            54
+          ],
+          "role": "supporting"
+        }
+      ]
+    },
+    {
+      "id": "case-studies",
+      "topic_group": "Practice",
+      "concept": "Design examples and case studies",
+      "principle": "Repeated design examples or case studies show how modelling assumptions, requirements, analysis, and implementation interact across a project; they are useful for checking the whole cycle, not just one technique.",
+      "keywords": [
+        "case study",
+        "design example",
+        "sequential design",
+        "disk drive",
+        "project",
+        "documentation"
+      ],
+      "outline_chapters": [
+        2,
+        37
+      ],
+      "references": [
+        {
+          "source": "D",
+          "chapter": "Ch. 1 — Introduction to Control Systems",
+          "section": "1.10 Sequential Design Example: Disk Drive Read System",
+          "pdf_pages": [
+            58,
+            59
+          ],
+          "role": "primary"
+        },
+        {
+          "source": "N",
+          "chapter": "Ch. 1 — Introduction",
+          "section": "Case Study",
+          "pdf_pages": [
+            31,
+            33
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "B",
+          "chapter": "Ch. 4 — Closed-loop control systems",
+          "section": "4.6 Case study examples",
+          "pdf_pages": [
+            107,
+            118
+          ],
+          "role": "supporting"
+        }
+      ]
+    }
+  ]
+}

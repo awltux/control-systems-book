@@ -15,7 +15,7 @@ In this order:
 1. [GOAL.md](GOAL.md) — audience, promise, scope, and success.
 2. [OUTLINE.md](OUTLINE.md) — sequence, chapter scope, projects, practice-app and mentor touchpoints, and source maps.
 3. This file — workflow, review gates, and conventions.
-4. The relevant source summaries in [references/](references/), especially the chapters cited for the task.
+4. The relevant source summaries in [references/](references/), using [references/index.json](references/index.json) to locate concept and page references before opening a full PDF.
 5. The chapter brief and any existing draft for the chapter being changed.
 
 Before starting, restate in your working notes:
@@ -337,6 +337,7 @@ A failed build or validation is a failed production check; do not hand-edit gene
 
 ### Sources and rights
 
+- Use [`references/index.json`](references/index.json) as the finding aid for concepts and page ranges; [`references/index.csv`](references/index.csv) is the flat export. Open only the indicated PDF pages rather than loading a whole reference. All page ranges are 1-based PDF page positions; the index records source offsets and back-of-book index locations in its `sources` metadata. Verify the cited page when precision matters.
 - Cite the reference summary and the specific source chapter for substantive facts or methods.
 - If the supplied references do not cover a survey or gap chapter, record every supplementary source before relying on it.
 - Do not invent citations, page numbers, experimental results, or qualifications of a source.
