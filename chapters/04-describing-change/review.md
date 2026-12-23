@@ -91,8 +91,8 @@ rather than resolving it.
   transfer function, exponential solution, time constant, or controller/tuning
   method is used. The chapter introduces rate notation as a slope, uses finite
   differences and a 0.5 s Euler step, and forward-links to Chapters 5 and 12. An
-  optional note identifies the accumulation as an integral, but no integration
-  rule is required to use the rectangle, sign, or units.
+  optional boxed aside identifies the accumulation as an integral, but no
+  integration rule is required to use the rectangle, sign, or units.
 - **Arithmetic and unit check.** The tank balance has m³/s on both sides; the
   heater balance has W on both sides. The opening tank numbers give
   $q_{out}=2\ \text{L/s}$, net $6\ \text{L/s}$, rate $3\ \text{mm/s}$, and
@@ -125,9 +125,10 @@ rather than resolving it.
   figures and banners use `<title>`, `<desc>`, and alt text. The rate-sign banner
   shows a positive tangent slope on the left and a negative tangent slope on the
   right. The accumulation banner shows a positive rectangle above the zero line
-  for volume added and a negative rectangle below it for volume removed, with the
-  height $q_{net}$ and width $\Delta t$ labelled. Both are static explanatory
-  graphics, not new numbered figures or measured responses. The tank/heater
+  for volume added and a negative rectangle below it for volume removed. The
+  shaded area is labelled $\Delta V$ with the Greek delta; the height $q_{net}$
+  uses a subscript “net,” and the width is $\Delta t$. Both are static
+  explanatory graphics, not new numbered figures or measured responses. The tank/heater
   graphics and time plots are illustrative model output, not measured data. A
   final print proof remains a production check.
 - **Lab tests.** The two Chapter 4 model test files passed **13 + 14 = 27**
@@ -167,7 +168,7 @@ Chapter 3 opening sketch, the eleven numbered figures, and both unnumbered
 banners remain in place. The rate-sign banner follows the definition of $dh/dt$
 and starts at the top of page 73 after the definition paragraph at the foot of
 page 72. The accumulation banner starts at the top of page 74 beside the area
-explanation and immediately before the optional integral-form note. Neither
+explanation and immediately before the boxed Integration aside. Neither
 banner is a linked figure experiment.
 
 **Post-review enhancement — rate-sign banner.** At the book owner's request after
@@ -186,8 +187,9 @@ request after the rate-sign banner, an unnumbered two-panel SVG banner was added
 beside the rectangle-area explanation. The left panel shows a positive net flow
 as a rectangle above the zero line and labels the volume added; the right shows a
 negative net flow below the line and labels the volume removed. Both panels
-label the rectangle height $q_{net}$ and width $\Delta t$. The adjacent text now
-also states that the accumulation is an integration formula,
+label the rectangle height $q_{net}$ (with “net” as a subscript), the width
+$\Delta t$, and the shaded area $\Delta V$ (Greek delta). The adjacent boxed
+aside now states that the accumulation is an integration formula,
 $dV=q_{net}\,dt$ and $\Delta V=\int q_{net}\,dt$, with the rectangle as the
 small-interval approximation. The chapter brief records the banner as an original
 asset. It is not a numbered figure, does not link to a lab, and does not change

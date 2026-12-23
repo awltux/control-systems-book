@@ -69,9 +69,9 @@ first-order response.
 - **Mathematical on-ramp:** rate notation $dh/dt$ is introduced as “the slope of
   $h$ against time at an instant.” A step uses
   $h_{next}=h+\Delta t(q_{in}-k h)/A$. No symbolic differentiation, exponential
-  solution, Laplace transform, or time constant is required. An optional note
-  identifies the accumulation as the integral of net flow; no integration rule
-  is required to use the rectangle, sign, or units.
+  solution, Laplace transform, or time constant is required. An optional boxed
+  aside identifies the accumulation as the integral of net flow; no integration
+  rule is required to use the rectangle, sign, or units.
 - **Figure 4.1 — Tank balance:** an original two-panel schematic and default
   response, showing the linear leak, initial slope, and equilibrium $0.40\ \text{m}$.
   It links to optional Experiment 4.1.
@@ -86,10 +86,11 @@ first-order response.
   figure or a scored experiment.
 - **Accumulation banner (unnumbered):** an original two-panel q-net-versus-time
   banner inserted beside the rectangle-area explanation. It shows the rectangle
-  height $q_{net}$ and width $\Delta t$ above and below the zero line, with a
-  positive area for volume added and a negative area for volume removed. The
-  adjacent note identifies the same accumulation as an integration formula. It
-  is a static explanatory graphic, not a numbered figure or a scored experiment.
+  height $q_{net}$ and width $\Delta t$ above and below the zero line; the shaded
+  area is labelled $\Delta V$, with a positive area for volume added and a
+  negative area for volume removed. The adjacent boxed aside identifies the same
+  accumulation as an integration formula. It is a static explanatory graphic, not
+  a numbered figure or a scored experiment.
 - **Figure experiments:** 04.1 varies tank area, inflow, leak coefficient, initial
   level, and a time marker; 04.2 varies heater power, loss coefficient, thermal
   mass, initial temperature, and a time marker. Both are deterministic, offline,

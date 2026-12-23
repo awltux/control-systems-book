@@ -173,20 +173,17 @@ $$
 ![Two small q-net-versus-time graphs. On the left a positive net flow is a rectangle above zero, with height q-net and width delta t; on the right a negative net flow is a rectangle below zero, with the same height and width construction.](figures/accumulation-rectangle-banner.svg)
 
 *Accumulation as area.* The net flow is the rectangle height and the time
-interval is its width. The shaded area is approximately the volume added when
-$q_{net}$ is positive (left) or removed when it is negative (right). The
-approximation treats the net flow as nearly constant over the interval.
+interval is its width. The shaded area is labelled $\Delta V$ and is
+approximately the volume added when $q_{net}$ is positive (left) or removed
+when it is negative (right). The approximation treats the net flow as nearly
+constant over the interval.
 
-This is also an integration formula. In calculus notation,
-$dV=q_{net}\,dt$ accumulates to
-
-$$
-\Delta V=\int_{t_1}^{t_2}q_{net}\,dt.
-$$
-
-For a small interval with nearly constant $q_{net}$, the integral is the
-rectangle $q_{net}\Delta t$ shown above. You do not need to evaluate an integral
-to use the rectangle, sign, or units in this chapter.
+> **Integration aside.** This is also an integration formula: in calculus
+> notation, $dV=q_{net}\,dt$ accumulates to
+> $\Delta V=\int_{t_1}^{t_2}q_{net}\,dt$. For a small interval with nearly
+> constant $q_{net}$, the integral is the rectangle $q_{net}\Delta t$ shown
+> above. You do not need to evaluate an integral to use the rectangle, sign, or
+> units in this chapter.
 
 The sign matters. If $q_{in}>q_{out}$, the area is positive and the level rises.
 If $q_{out}>q_{in}$, the area is negative and the level falls. At equilibrium,
