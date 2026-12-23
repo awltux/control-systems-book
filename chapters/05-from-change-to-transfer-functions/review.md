@@ -112,7 +112,7 @@ than resolving it.
 - **Figure check.** Figure 5.1 was rendered from the default complex-plane model
   and inspected at native size and in the 6 × 9 in build; Figure 5.2 was rendered
   from the default RC model and inspected similarly. Fonts were enlarged and
-  checked for overlap. Figure 5.1 is on page 93 and Figure 5.2 on page 104. The
+  checked for overlap. Figure 5.1 is on page 93 and Figure 5.2 on page 105. The
   direct simulation lies close to the inverse-Laplace curve in Figure 5.2, as
   expected; the caption and legend distinguish them. The figures use
   `<title>`, `<desc>`, and alt text. A final print proof remains a production
@@ -133,10 +133,10 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 26 links for the thirteen numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **202 pages**, a
+- **Build check.** `python tools/build.py` passed with **203 pages**, a
   432 × 648 pt page box (6 × 9 in), ten outline entries, Chapter 5 starting at
-  page 92, Chapter 12 at page 126, and Appendix G at page 155. Figure 5.1 is on
-  page 93 and Figure 5.2 on page 104. Generated files are ignored.
+  page 92, Chapter 12 at page 127, and Appendix G at page 156. Figure 5.1 is on
+  page 93 and Figure 5.2 on page 105. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -235,6 +235,14 @@ $b/[s(s+a)]=(b/a)/s-(b/a)/(s+a)$. The box states that the split is algebra, not 
 new transform rule: it writes one rational function as a sum of simpler table
 entries, solves for the coefficients by matching the constant and $s$ terms, and
 then uses linearity to invert the sum. No quality gate is marked passed.
+
+**Post-review definition — pole.** The first concrete first-order transfer
+function now has a boxed definition of a pole: for $G(s)=N(s)/D(s)$, a pole is
+a value of $s$ with $D(s)=0$. The box identifies the pole at $-a$ for
+$G(s)=b/(s+a)$, links it to the time-domain mode $e^{-at}$, and explains why this
+single real mode gives no oscillation or overshoot. The later derivation now
+refers back to that definition instead of defining the term for the first time.
+No quality gate is marked passed.
 
 **Findings still open.**
 

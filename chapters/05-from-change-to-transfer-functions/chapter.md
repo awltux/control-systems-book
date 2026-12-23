@@ -253,6 +253,19 @@ $$
 G(s)=\frac{b}{s+a},
 $$
 
+> **What is a pole?** A transfer function can be written as a ratio of
+> polynomials,
+>
+> $$ G(s)=\frac{N(s)}{D(s)}. $$
+>
+> A **pole** is a value of $s$ where $D(s)=0$; it is a root of the denominator.
+> It is a location in the complex-frequency plane, not a physical point on the
+> system. For $G(s)=b/(s+a)$, the denominator vanishes at $s=-a$, so this system
+> has one real pole, at $-a$. That pole corresponds to the time-domain mode
+> $e^{-at}$. For this transfer function the numerator is a nonzero constant, so
+> the step response has only that one real decaying mode and no oscillation or
+> overshoot.
+
 the table gives
 
 $$
@@ -351,7 +364,8 @@ G(s)=\frac{b}{s+a}.
 $$
 
 For the tank, $a=k/A$ and $b=1/A$; for the RC network, $a=1/(RC)$ and
-$b=1/(RC)$. The **pole** is the value of $s$ that makes the denominator zero:
+$b=1/(RC)$. As introduced above, the **pole** is the value of $s$ that makes the
+denominator zero:
 
 $$
 s=-a.
