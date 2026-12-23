@@ -112,7 +112,7 @@ than resolving it.
 - **Figure check.** Figure 5.1 was rendered from the default complex-plane model
   and inspected at native size and in the 6 × 9 in build; Figure 5.2 was rendered
   from the default RC model and inspected similarly. Fonts were enlarged and
-  checked for overlap. Figure 5.1 is on page 92 and Figure 5.2 on page 100. The
+  checked for overlap. Figure 5.1 is on page 92 and Figure 5.2 on page 101. The
   direct simulation lies close to the inverse-Laplace curve in Figure 5.2, as
   expected; the caption and legend distinguish them. The figures use
   `<title>`, `<desc>`, and alt text. A final print proof remains a production
@@ -133,10 +133,10 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 22 links for the eleven numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **168 pages**, a
+- **Build check.** `python tools/build.py` passed with **169 pages**, a
   432 × 648 pt page box (6 × 9 in), eight outline entries, Chapter 5 starting at
-  page 91, Chapter 12 at page 109, and Appendix G at page 126. Figure 5.1 is on
-  page 92 and Figure 5.2 on page 100. Generated files are ignored.
+  page 91, Chapter 12 at page 110, and Appendix G at page 127. Figure 5.1 is on
+  page 92 and Figure 5.2 on page 101. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -190,6 +190,14 @@ $z=|z|(\cos\phi+j\sin\phi)=|z|e^{j\phi}$. The box states that the exponential is
 compact notation for the same magnitude-and-phase pair, not a new physical
 quantity. The chapter brief now records the boxed on-ramp. No quality gate is
 marked passed.
+
+**Post-review explanation — complex frequency.** At the owner's request, the
+introduction to $s=\sigma+j\omega$ was expanded. It now identifies $s$ as the
+Laplace variable, gives the exponential mode
+$e^{st}=e^{\sigma t}(\cos\omega t+j\sin\omega t)$, explains the envelope and
+rotation roles of the real and imaginary parts, states the unit convention, and
+distinguishes a real pole from an oscillatory pole pair. The chapter brief's
+concept sequence was updated. No quality gate is marked passed.
 
 **Findings still open.**
 

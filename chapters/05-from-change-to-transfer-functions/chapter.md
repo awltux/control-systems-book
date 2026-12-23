@@ -123,16 +123,32 @@ The phase is not unique: adding $360^\circ$ gives the same direction. This
 chapter reports phase in the range $-180^\circ<\phi\le180^\circ$. The origin has
 no direction, so its phase is undefined; the magnitude is zero.
 
-The **complex frequency** used in the next section is
+The next section uses the **complex frequency** $s$, the independent variable of
+the Laplace transform. Like any complex number, it has a real part and an
+imaginary part:
 
 $$
 s=\sigma+j\omega.
 $$
 
-The real part $\sigma$ describes growth or decay, and the imaginary part
-$\omega$ describes oscillation. A real pole has $\omega=0$; an oscillatory pair
-would have nonzero $\omega$, a topic for later chapters. The letter $s$ is a
-variable, not a physical quantity to be measured directly.
+The name “complex frequency” refers to what $s$ describes. A value of $s$ labels
+an exponential mode $e^{st}$. Using Euler's formula,
+
+$$
+e^{st}=e^{\sigma t}(\cos\omega t+j\sin\omega t).
+$$
+
+The real part $\sigma$ sets the exponential growth or decay: negative values
+give a decaying envelope, positive values a growing one, and $\sigma=0$ keeps the
+envelope constant. The imaginary part $\omega$ sets the rotation or oscillation:
+$\omega=0$ gives a non-oscillating exponential, while a nonzero value describes a
+rotating complex mode. A real pole has $\omega=0$; a conjugate pair of poles with
+nonzero $\omega$ would produce an oscillatory contribution, a topic for later
+chapters. In this chapter the tank and RC examples have real poles, so their
+responses are decaying exponentials.
+
+The letter $s$ is a variable, not a physical quantity to be measured directly.
+When time is in seconds, $\sigma$ and $\omega$ have units of reciprocal seconds.
 
 ## The Laplace transform as a table
 

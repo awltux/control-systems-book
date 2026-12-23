@@ -55,8 +55,9 @@ first-order time-constant treatment.
   and still see speed, decay, and pole location?
 - **Opening:** the tank and RC network; both are first-order; their responses
   share a shape; the pole changes the speed.
-- **Concept sequence:** complex numbers and the complex plane; $s=\sigma+j\omega$;
-  Laplace transform as a table; linearity and derivative property; simple
+- **Concept sequence:** complex numbers and the complex plane; complex frequency
+  $s=\sigma+j\omega$ and exponential modes; Laplace transform as a table;
+  linearity and derivative property; simple
   inverse transforms; transfer functions from ODEs; proper/improper systems;
   poles, zeros, DC gain, and units; impulse and step responses; direct
   simulation; limits.
