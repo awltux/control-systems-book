@@ -6,7 +6,7 @@
   "year": 2026,
   "author": "",
   "publisher": "",
-  "scope": "Chapters 1, 2, 3, 4, and 12 only",
+  "scope": "Chapters 1, 2, 3, 4, 5, and 12 only",
   "status": "Internal pilot build — not for distribution",
   "rights": "No public licence has been chosen for this project. Do not redistribute this draft until the book owner sets the licence.",
   "isbn": "To be assigned at print",
@@ -48,6 +48,13 @@
           "heading": "4. Describing Change",
           "toc": "4. Describing Change",
           "file": "../chapters/04-describing-change/chapter.md"
+        },
+        {
+          "number": "5",
+          "title": "From Change to Transfer Functions",
+          "heading": "5. From Change to Transfer Functions",
+          "toc": "5. From Change to Transfer Functions",
+          "file": "../chapters/05-from-change-to-transfer-functions/chapter.md"
         }
       ]
     },
@@ -86,6 +93,10 @@
         {
           "file": "../chapters/04-describing-change/answers.md",
           "heading": "Answers — Chapter 4 Describing Change"
+        },
+        {
+          "file": "../chapters/05-from-change-to-transfer-functions/answers.md",
+          "heading": "Answers — Chapter 5 From Change to Transfer Functions"
         },
         {
           "file": "../chapters/12-first-order-dynamics/answers.md",

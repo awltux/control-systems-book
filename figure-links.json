@@ -75,6 +75,24 @@
       "image": "chapters/04-describing-change/figures/heater-balance.svg"
     },
     {
+      "chapter": 5,
+      "figure": "5.1",
+      "modelId": "fig-5.1",
+      "modelPath": "figure-labs/05.1-complex-plane/index.html",
+      "title": "Complex numbers as magnitude and phase",
+      "defaultState": "figure",
+      "image": "chapters/05-from-change-to-transfer-functions/figures/complex-plane.svg"
+    },
+    {
+      "chapter": 5,
+      "figure": "5.2",
+      "modelId": "fig-5.2",
+      "modelPath": "figure-labs/05.2-first-order-transfer-function/index.html",
+      "title": "First-order transfer functions",
+      "defaultState": "figure",
+      "image": "chapters/05-from-change-to-transfer-functions/figures/first-order-transfer-function.svg"
+    },
+    {
       "chapter": 12,
       "figure": "12.1",
       "modelId": "fig-12.1",
