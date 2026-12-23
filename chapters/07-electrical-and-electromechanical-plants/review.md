@@ -69,14 +69,23 @@ table, wording, or exercise was copied.
 - Browser checks: all three experiments opened from `file://`; no console exceptions;
   no horizontal overflow at 320, 360, or 390 CSS px; readouts and pin controls
   present; the pinned-panel layout is present.
-- Visual checks: both figures and lab panels were rendered and inspected. The
-  RLC plot initially clipped its overshoot and overlapped the y-axis label; the
-  plot range and axis title were corrected before the final build. The motor
-  figure was checked for the electrical/mechanical coupling, load and back-emf
-  arrows, tachometer, time-scale labels, and steady-speed line.
+- Visual checks: all three figures and lab panels were rendered and inspected. The
+  KVL/KCL network, node, current directions, balance cards, and paired bars were
+  checked. The RLC plot initially clipped its overshoot and overlapped the y-axis
+  label; the plot range and axis title were corrected before the final build. The
+  motor figure was checked for the electrical/mechanical coupling, load and
+  back-emf arrows, tachometer, time-scale labels, and steady-speed line.
 - Book records: scope, pilot note, README, learner READMEs, figure-lab README,
   shared-UI comment, manifest, appendix, and figure registry updated for Chapter 7.
-  No obsolete six-chapter or eleven-experiment count remains in the checked files.
+  No obsolete chapter or experiment count remains in the checked files.
+
+**Post-review display improvement — KVL/KCL balances.** The Experiment 7.1 balance
+cards now show the nonzero left and right sides of each balance—for example
+$3.000\ \text{A}=1.500\ \text{A}+1.500\ \text{A}$ and
+$12.000\ \text{V}=6.000\ \text{V}+6.000\ \text{V}$—with paired comparison bars.
+The residual values remain in the readout table so the check is still explicit
+without making the main panel look like a set of zeros. Static Figure 7.1 was
+regenerated, and the caption now describes the nonzero sides.
 
 ## Findings
 

@@ -35,10 +35,11 @@ path and leaves through the two branches; each closed loop has matching voltage
 drops. Figure 7.1 is a DC special case, but the same two laws hold after each
 element is replaced by its Laplace impedance.
 
-[![A DC source feeding a series resistor and two parallel branches, with current directions and KVL/KCL residual cards.](figures/kvl-kcl.svg)](../../../control-systems-lab/figure-labs/07.1-kvl-kcl/index.html)
+[![A DC source feeding a series resistor and two parallel branches, with current directions and KVL/KCL balance bars comparing the nonzero sides.](figures/kvl-kcl.svg)](../../../control-systems-lab/figure-labs/07.1-kvl-kcl/index.html)
 
 *Figure 7.1. A two-branch resistive network. The source current divides at node
-A; the KCL residual and the two loop KVL residuals are zero. The default is
+A; the cards compare the nonzero current and voltage sides, and the residuals are
+zero. The default is
 $V_s=12\ \text{V}$, $R_1=2\ \Omega$, and $R_2=R_3=4\ \Omega$; the node is at 6 V
 and the currents are 3 A, 1.5 A, and 1.5 A. This is an illustrative circuit, not
 a measurement.*
