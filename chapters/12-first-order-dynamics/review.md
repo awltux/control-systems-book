@@ -6,6 +6,7 @@
 | Draft | 0.1 pilot, revised after independent review |
 | Status | Draft; G1 technical review confirmed; reader testing pending |
 | Companion app | App 12.1 v0.1.0 — First-Order Time Constant |
+| Figure experiment | `fig-12.1` v0.1.0 — The first-order step response |
 | Review gate | G0 self-checked; G1 independent technical review confirmed (round 2); G2–G4 incomplete |
 
 ## Plan
@@ -34,7 +35,8 @@ Built:
 - [`brief.md`](brief.md);
 - [`chapter.md`](chapter.md) with opening problem, steady-state balance, step and ramp responses, worked tank example, explicit design-cycle check, two-lag sensor analysis, data reading, misconceptions, mentor activity, and ten exercises;
 - [`answers.md`](answers.md);
-- [`figures/first-order-step-response.svg`](figures/first-order-step-response.svg), an original normalised response figure.
+- [`figures/first-order-step-response.svg`](figures/first-order-step-response.svg), an original normalised response figure;
+- an optional Figure 12.1 experiment in the shared learner workspace, using the App 12.1 analytic model.
 
 Technical checks performed:
 
@@ -91,3 +93,16 @@ All major and minor findings were addressed in this revision. The review was bas
 3. test the filter-accuracy guidance on readers and decide whether the `τ_f ≤ τ/20` recommendation is usable;
 4. inspect the figure labels at final page size; and
 5. decide whether the ramp and filter sections remain in Chapter 12 after reader evidence.
+
+## Figure experiment addendum — 23 December 2026
+
+A Figure 12.1 experiment (`fig-12.1` v0.1.0) was added after the independent technical review. It links from the figure and Experiment 12.1 instruction, uses the same analytic model as App 12.1 v0.1.0, and adds a normalised view, an absolute view, the initial tangent, final-change line, landmarks, a time marker, and presets.
+
+Checks performed:
+
+- the model wrapper tests passed 17/17, including parity with the App 12.1 final value, the 63.2% and 95% landmarks, the exact 95% time, K/u height scaling, τ timing scaling, presets, invalid input, and the normalised/absolute views;
+- the learner-workspace suite passed 81/81 after adding the lab;
+- the page was rendered in headless Chrome in the normalised and absolute views and at 320, 360, and 390 CSS px; there was no horizontal overflow, the pinned state was sticky, and the page reported no network, storage, or AI dependencies;
+- the generated book HTML contains the new experiment link and both image and text links open in a new tab.
+
+This is not a new independent technical review of the chapter. The experiment reuses the App 12.1 model and does not change the chapter's mathematics or design claims. Reader testing and the separate checks in the open actions above remain outstanding.

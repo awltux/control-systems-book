@@ -37,6 +37,15 @@
       "title": "Specification ladder",
       "defaultState": "figure",
       "image": "chapters/02-the-control-design-cycle/figures/requirement-ladder.svg"
+    },
+    {
+      "chapter": 12,
+      "figure": "12.1",
+      "modelId": "fig-12.1",
+      "modelPath": "figure-labs/12.1-first-order-step-response/index.html",
+      "title": "First-order step response",
+      "defaultState": "figure",
+      "image": "chapters/12-first-order-dynamics/figures/first-order-step-response.svg"
     }
   ]
 }

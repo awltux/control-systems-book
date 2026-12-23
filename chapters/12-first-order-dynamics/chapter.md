@@ -80,9 +80,11 @@ The final change is $Ku$. The response starts at 0, rises, and approaches $Ku$ w
 
 The companion app starts from zero output, so its **Final value K·u** readout is this final change. If an output starts at a non-zero level, the final absolute value is the initial value plus $Ku$. The worked tank example below makes that distinction: its final change is 0.80 m, while its final level is 1.80 m.
 
-![Normalised first-order step response showing the initial tangent, the 63.2% point at one time constant, and the 95% point at three time constants.](figures/first-order-step-response.svg)
+[![Normalised first-order step response showing the initial tangent, the 63.2% point at one time constant, and the 95% point at three time constants.](figures/first-order-step-response.svg)](../../../control-systems-lab/figure-labs/12.1-first-order-step-response/index.html)
 
 *Figure 12.1. A normalised first-order step response. The output is shown as a fraction of the final change, so the curve has the same shape whatever the values of $K$ and $u$. The dashed initial tangent meets the final-change line at one time constant.*
+
+**Experiment 12.1 (optional):** [Open the first-order response model](../../../control-systems-lab/figure-labs/12.1-first-order-step-response/index.html). Switch between Normalised and Absolute, change $K$, $u$, and $\tau$, and turn the initial tangent and landmarks on and off. Which changes move the height, and which change the speed? The experiment uses the same model as App 12.1 and is not scored.
 
 The same information is tabulated for quick use:
 

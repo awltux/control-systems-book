@@ -40,6 +40,7 @@ The central task is a design check: a tank has a required settling tolerance and
 - **Mathematical on-ramp:** `e^{-t/τ}` as the remaining part of the change; `ln` as the inverse exponential; reading a negative real pole; no new calculus technique is required.
 - **Worked example:** the opening tank with `K = 0.4 m` per flow unit, `u = 2.0` flow units, `τ = 180 s`, and initial level 1.00 m. Final level, 63.2% point, 95% point, initial slope, and the 10-minute design check are computed.
 - **Visual explanation:** an original normalised response figure showing the asymptote, the 63.2% point, the 95% point, and the initial tangent.
+- **Figure experiment:** Figure 12.1 links to an optional offline model that adds a normalised/absolute view, the initial tangent, landmarks, and a time marker. It uses the App 12.1 analytic model and is not scored.
 - **Practical work:** estimating `K` and `τ` from a synthetic noisy tank data set; an explicit numerical simulation of the tank balance; App 12.1 exploration and prediction tasks.
 - **Companion app:** App 12.1 v0.1.0 uses the same `K`, `u`, and `τ`. Its Explore mode shows the final output and the markers; Practice mode freezes four variants.
 - **Mentor activity:** ask for everyday systems that might be first-order and identify features that would expose a second time constant or delay. A constructed “Audit the AI” item tests the claim that a first-order response is finished at `3τ`.

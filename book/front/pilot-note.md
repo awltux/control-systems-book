@@ -12,6 +12,6 @@ All three drafts are still under review. Chapters 1 and 2 still need independent
 
 Draft answers for the three chapters are included as Appendix G. Authoring records (chapter briefs, reviews, and reader-test protocols), the supplied reference PDFs, and the source summaries are deliberately not part of this edition.
 
-The Chapter 1 and Chapter 2 figure experiments run in the companion learner workspace. In this pilot build their links use a path within that shared workspace; public URLs and QR codes are still pending. The book can be read without them and without AI.
+The Chapter 1, Chapter 2, and Chapter 12 figure experiments run in the companion learner workspace. In this pilot build their links use a path within that shared workspace; public URLs and QR codes are still pending. The book can be read without them and without AI.
 
 The text, figures, and exercises in this build are original project material. No public licence has been chosen for the project.
