@@ -164,7 +164,8 @@ passed by this correction.
 
 **Post-review enhancement — Figure 5.1 formula map.** At the owner's request after
 the axis correction, Figure 5.1 was extended to map the section's formulas onto
-the plane. The graph now marks the dashed projections `a` and `b`, labels the
+the plane. The graph now includes a right-angle square between `z` and `jz` and
+marks the dashed projections `a` and `b`, labels the
 vector length `|z|` and arc `φ`, draws the conjugate vector `z̄`, and includes a
 side **Formula map** for the rectangular, magnitude, phase, polar, rotation,
 conjugate, and product relations. The live page now reports the conjugate in its

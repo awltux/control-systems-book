@@ -36,7 +36,7 @@ function as the ratio of an output transform to an input transform for a linear
 system starting from rest. It then uses the tank and RC network to connect the
 algebra to a direct simulation.
 
-[![A complex-plane formula map: a vector z = a + jb with dashed a and b projections, length |z|, phase phi, rotated jz, and reflected conjugate z-bar; a side key lists the rectangular, magnitude, phase, polar, rotation, conjugate, and product formulas.](figures/complex-plane.svg)](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html)
+[![A complex-plane formula map: a vector z = a + jb with dashed a and b projections, length |z|, phase phi, a right-angle square between z and the rotated jz, and reflected conjugate z-bar; a side key lists the rectangular, magnitude, phase, polar, rotation, conjugate, and product formulas.](figures/complex-plane.svg)](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html)
 
 *Figure 5.1. A complex number as a vector. The horizontal axis is Re and the
 vertical axis is Im. The dashed projections mark the real part $a$ and imaginary
@@ -44,8 +44,9 @@ part $b$; the vector length is $|z|$ and the arc is the phase $\phi$. The
 formula map shows how the rectangular, magnitude, phase, polar, rotation, and
 conjugate expressions use the same symbols. The example $z=3+2j$ has magnitude
 $\sqrt{13}\approx3.61$ and phase about $33.7^\circ$. Multiplying by $j$ rotates
-the vector by $90^\circ$ to $-2+3j$ without changing its magnitude, and the
-conjugate is reflected across the real axis.*
+the vector by $90^\circ$ to $-2+3j$ without changing its magnitude; the small
+square at the origin marks the right angle between $z$ and $jz$. The conjugate
+is reflected across the real axis.*
 
 **Experiment 5.1:** [Open the complex-plane experiment](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html) and vary the real and imaginary parts. Check the projections, magnitude, phase, quadrant, rotation by $j$, and conjugate reflection.
 

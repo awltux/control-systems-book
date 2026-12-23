@@ -67,9 +67,9 @@ first-order time-constant treatment.
 - **Figure 5.1 — Complex numbers: magnitude and phase:** an original complex-plane
   figure with a sample vector $z=3+2j$, dashed real/imaginary projections $a$ and
   $b$, length $|z|$, phase arc $\phi$, rotation $jz=-2+3j$, conjugate
-  $\bar z=3-2j$, and a **Formula map** for the rectangular, magnitude, phase,
-  polar, rotation, conjugate, and product relations. It links to optional
-  Experiment 5.1.
+  $\bar z=3-2j$, a right-angle square between $z$ and $jz$, and a **Formula map**
+  for the rectangular, magnitude, phase, polar, rotation, conjugate, and product
+  relations. It links to optional Experiment 5.1.
 - **Figure 5.2 — First-order transfer function, pole, and response:** an original
   two-panel figure showing the pole-zero map for $G(s)=1/(s+1)$ and the step
   response with inverse-Laplace and direct-simulation curves. It links to
