@@ -159,6 +159,22 @@ illustrative $s=-0.2+j2.0$.
 
 ## The Laplace transform as a table
 
+In the time domain, a model is a differential equation: finding a response means
+differentiating, integrating, and carrying the initial conditions through the
+calculation. For the linear, time-invariant models in this book, the Laplace
+transform offers a simpler route. It changes the model from the time domain into
+the **complex-frequency domain**, often called the $s$-domain. There,
+differentiation becomes multiplication by $s$, integration becomes division by
+$s$, and the balance equations become algebraic. The transformed model can be
+combined and rearranged with ordinary algebra; a second table lookup returns the
+result to time.
+
+This chapter uses a table of standard transform pairs for that work. The table
+supplies the results of the defining integral, so the calculation becomes
+lookup plus algebra rather than a new round of differentiation and integration.
+You do not need to evaluate the integral or know integration rules to use the
+method here.
+
 The Laplace transform maps a function of time $f(t)$ to a function of the
 complex variable $s$:
 
@@ -167,9 +183,8 @@ F(s)=\mathcal{L}\{f(t)\}
 =\int_{0}^{\infty} f(t)e^{-st}\,dt.
 $$
 
-You do not need to evaluate this integral to use the chapter. The integral is
-the definition; the table supplies the results for common signals. The table and
-the rules for combining entries are the working tools.
+The integral is the definition; the table supplies the working results. The
+table and the rules for combining entries are the tools used below.
 
 | Time-domain signal $f(t)$ | Transform $F(s)$ | Meaning |
 |---|---|---|

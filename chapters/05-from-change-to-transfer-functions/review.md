@@ -112,7 +112,7 @@ than resolving it.
 - **Figure check.** Figure 5.1 was rendered from the default complex-plane model
   and inspected at native size and in the 6 × 9 in build; Figure 5.2 was rendered
   from the default RC model and inspected similarly. Fonts were enlarged and
-  checked for overlap. Figure 5.1 is on page 92 and Figure 5.2 on page 101. The
+  checked for overlap. Figure 5.1 is on page 92 and Figure 5.2 on page 102. The
   direct simulation lies close to the inverse-Laplace curve in Figure 5.2, as
   expected; the caption and legend distinguish them. The figures use
   `<title>`, `<desc>`, and alt text. A final print proof remains a production
@@ -133,10 +133,10 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 22 links for the eleven numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **169 pages**, a
+- **Build check.** `python tools/build.py` passed with **170 pages**, a
   432 × 648 pt page box (6 × 9 in), eight outline entries, Chapter 5 starting at
-  page 91, Chapter 12 at page 110, and Appendix G at page 127. Figure 5.1 is on
-  page 92 and Figure 5.2 on page 101. Generated files are ignored.
+  page 91, Chapter 12 at page 111, and Appendix G at page 128. Figure 5.1 is on
+  page 92 and Figure 5.2 on page 102. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -207,6 +207,14 @@ shows $\operatorname{Re}(e^{st})$ and $\operatorname{Im}(e^{st})$ with the
 envelope $\pm e^{\sigma t}$. The caption relates $s$, $\sigma$, $\omega$, $t$,
 $e^{st}$, $e^{\sigma t}$, $\cos\omega t$, and $j\sin\omega t$. The brief records
 the map as an unnumbered asset. No quality gate is marked passed.
+
+**Post-review explanation — why the Laplace table helps.** At the owner's request,
+the start of “The Laplace transform as a table” now contrasts time-domain
+differentiation and integration with the algebraic $s$-domain route. It explains
+that differentiation becomes multiplication by $s$, integration becomes division
+by $s$, initial conditions become separate terms, and a table of standard pairs
+supplies the transform results without evaluating the defining integral. The
+chapter brief records this motivation. No quality gate is marked passed.
 
 **Findings still open.**
 

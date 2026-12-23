@@ -55,6 +55,9 @@ first-order time-constant treatment.
   and still see speed, decay, and pole location?
 - **Opening:** the tank and RC network; both are first-order; their responses
   share a shape; the pole changes the speed.
+- **Why a transform:** time-domain models require differentiation and integration;
+  the Laplace transform moves the model to the complex-frequency domain, where the
+  equations become algebraic and a table of standard pairs replaces the calculus.
 - **Concept sequence:** complex numbers and the complex plane; complex frequency
   $s=\sigma+j\omega$ and exponential modes; Laplace transform as a table;
   linearity and derivative property; simple
