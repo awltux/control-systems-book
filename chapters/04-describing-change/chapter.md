@@ -133,6 +133,13 @@ arithmetic operation. You do not need a rule for differentiating functions to
 read its sign or its units. A positive rate means the level is rising; a
 negative rate means it is falling; zero means it is not changing at that instant.
 
+![Two small h-versus-time graphs. The left graph rises, with a tangent at the marked point showing dh/dt greater than zero; the right graph falls, with a tangent at the marked point showing dh/dt less than zero.](figures/dhdt-sign-banner.svg)
+
+*The sign of dh/dt.* At the marked instant the slope is positive on the left
+(the level is rising) and negative on the right (the level is falling). The
+dashed line is the tangent; its slope is the rate. The same sign reading applies
+to temperature rate and to any state.
+
 The same reading applies to the heater. Its initial rate is the slope of
 $T$ against time at $t=0$. The hardware's power is $P$ in watts, while the
 temperature rate is in degrees Celsius per second. A watt is a joule per second,

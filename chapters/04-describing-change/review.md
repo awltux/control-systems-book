@@ -65,8 +65,9 @@ rather than resolving it.
 
 - `brief.md`, `chapter.md`, `answers.md`, this review record, and
   `reader-test.md`.
-- Two original SVG figures: Figure 4.1 (tank balance and default response) and
-  Figure 4.2 (heater balance and default response).
+- Two original numbered SVG figures: Figure 4.1 (tank balance and default
+  response) and Figure 4.2 (heater balance and default response). An unnumbered
+  rate-sign banner was added later beside the definition of $dh/dt$.
 - `figure-labs/04.1-tank-balance/` and
   `figure-labs/04.2-heater-balance/`: deterministic UMD models, shared-UI
   interfaces, specifications, and Node tests.
@@ -84,7 +85,7 @@ rather than resolving it.
   2.2–2.3, and Sundaram's ECE 380 notes chapter 1 were used for the variable,
   parameter, state, input, output, balance, and linear-system vocabulary. No
   source figure, table, wording, or exercise was copied. The tank and heater
-  examples, figures, labs, exercises, and AI audit are original.
+  examples, figures, banner, labs, exercises, and AI audit are original.
 - **Prerequisite and scope check.** No calculus rule, Laplace transform,
   transfer function, exponential solution, time constant, or controller/tuning
   method is used. The chapter introduces rate notation as a slope, uses finite
@@ -113,15 +114,18 @@ rather than resolving it.
   constructed and tests zero-flow equilibrium, the ambient offset, and
   superposition in absolute temperature. The no-AI route and disclosure note are
   present. No live mentor service was tested.
-- **Figure check.** Both figures were rendered from the default lab models and
-  inspected at native size and in the 6 × 9 in build. Text was enlarged to the
-  book's figure scale, labels were checked for overlaps, and the PDF pages were
-  inspected. Figure 4.1 is on page 69 and Figure 4.2 on page 78. The figures use
-  `<title>`, `<desc>`, and alt text. The tank/heater graphics and time plots are
-  illustrative model output, not measured data. A final print proof remains a
+- **Figure check.** Both numbered figures were rendered from the default lab
+  models and inspected at native size and in the 6 × 9 in build. Text was enlarged
+  to the book's figure scale, labels were checked for overlaps, and the PDF pages
+  were inspected. Figure 4.1 is on page 69, the rate-sign banner on page 73, and
+  Figure 4.2 on page 78. The figures and banner use `<title>`, `<desc>`, and alt
+  text. The banner shows a positive tangent slope on the left and a negative
+  tangent slope on the right; it is a static explanatory graphic, not a new
+  numbered figure or a measured response. The tank/heater graphics and time plots
+  are illustrative model output, not measured data. A final print proof remains a
   production check.
-- **Lab tests.** The two new model test files passed **13 + 14 = 27** checks. The
-  full learner-workspace suite passed **164 tests**. The tests cover model
+- **Lab tests.** The two Chapter 4 model test files passed **13 + 14 = 27**
+  checks. The full learner-workspace suite passed **201 tests**. The tests cover model
   identity/defaults, equilibrium, rate and net-flow signs, area-related initial
   conditions, presets, marker sampling, deterministic/non-mutating behavior,
   invalid-input fallback, offline/no-network/no-AI rules, labelled controls,
@@ -130,17 +134,18 @@ rather than resolving it.
   1280 and at 320, 360, and 390 CSS px. No runtime exceptions or horizontal
   overflow occurred. Defaults, selected presets, reset, and pin/unpin were
   exercised. The model tests cover the time-marker sampling at other times.
-- **HTML link check.** All 19 generated figure-experiment links have
-  `target="_blank"` and `rel="noopener"`: 18 links for the nine numbered figures
-  plus the Chapter 3 opening-sketch link. The current links use
-  workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **143 pages**, a
-  432 × 648 pt page box (6 × 9 in), seven outline entries, Chapter 4 starting at
-  page 68, and Chapter 12 at page 90. The Chapter 4 answers are in Appendix G at
-  page 107. Generated files are ignored.
+- **HTML link check.** All 23 generated figure-experiment links have
+  `target="_blank"` and `rel="noopener"`: 22 links for the eleven numbered figures
+  plus the Chapter 3 opening-sketch link. The banner is unlinked and has no
+  figure-lab entry. The current links use workspace-relative paths;
+  `publicBaseUrl` remains `null`.
+- **Build check.** `python tools/build.py` passed with **167 pages**, a
+  432 × 648 pt page box (6 × 9 in), eight outline entries, Chapter 4 starting at
+  page 68, Chapter 5 at page 90, and Chapter 12 at page 108. The Chapter 4 answers
+  are in Appendix G at page 125. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
-  test command now name five chapter pilots and nine figure experiments.
+  test command now name six chapter pilots and eleven figure experiments.
 
 ## Study
 
@@ -152,7 +157,20 @@ contradiction in the tank/heater examples and no failed lab or build check.
 **Known production note.** Figure 4.1 starts at the top of page 69, leaving
 unused space at the foot of page 68. This is a pilot layout artifact, not a
 content error; a later production pass may move or resize the figure. The
-Chapter 3 opening sketch and the nine numbered figures remain in place.
+Chapter 3 opening sketch, the eleven numbered figures, and the rate-sign banner
+remain in place. The banner follows the definition of $dh/dt$ and starts at the
+top of page 73 after the definition paragraph at the foot of page 72; it is an
+unnumbered explanatory banner, not a linked figure experiment.
+
+**Post-review enhancement — rate-sign banner.** At the book owner's request after
+this review, an unnumbered two-panel SVG banner was added immediately after the
+paragraph that defines $dh/dt$ as the instantaneous slope. The banner shows a
+rising curve with $dh/dt>0$ on the left and a falling curve with $dh/dt<0$ on the
+right; both have a marked point and dashed tangent. The image has alt text and a
+caption, and the chapter brief records it as an original asset. It is not a
+numbered figure, does not link to a lab, and does not change the two-experiment
+scope. The build remains 167 pages with no change to chapter positions. No
+quality gate is marked passed by this addition.
 
 **Findings still open.**
 

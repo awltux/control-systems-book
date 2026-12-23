@@ -77,6 +77,11 @@ first-order response.
   response, showing thermal mass $C$, heater power $P$, ambient loss
   $k(T-T_{amb})$, and equilibrium $30\ ^\circ\text{C}$. It links to optional
   Experiment 4.2.
+- **Rate-sign banner (unnumbered):** an original two-panel h-versus-time banner
+  inserted beside the definition of $dh/dt$. It marks a positive tangent slope
+  on the left and a negative tangent slope on the right, with the labels
+  $dh/dt>0$ and $dh/dt<0$. It is a static explanatory graphic, not a numbered
+  figure or a scored experiment.
 - **Figure experiments:** 04.1 varies tank area, inflow, leak coefficient, initial
   level, and a time marker; 04.2 varies heater power, loss coefficient, thermal
   mass, initial temperature, and a time marker. Both are deterministic, offline,
@@ -128,10 +133,10 @@ first-order response.
   temperature; a model that is linear in a deviation is linear in absolute
   temperature; area under any graph has the same units; and a small time step makes
   a simulation exact.
-- **Accessibility:** figures use text labels as well as colour and have alt text;
-  the labs use keyboard controls, visible readouts, live text summaries, and
-  pin/unpin buttons with `aria-pressed`. Equations are accompanied by word
-  balances and unit checks.
+- **Accessibility:** figures and the rate-sign banner use text labels as well as
+  colour and have alt text; the labs use keyboard controls, visible readouts,
+  live text summaries, and pin/unpin buttons with `aria-pressed`. Equations are
+  accompanied by word balances and unit checks.
 
 ## Sources and risks
 
@@ -144,9 +149,9 @@ first-order response.
 - **Supplementary sources:** none needed for this draft. The linear leak and
   lumped thermal capacity are deliberately simplified local models; real
   hydraulic and thermal examples are revisited in later plant-modelling chapters.
-- **Originality:** the tank and heater examples, the two figures, the two labs,
-  the exercises, the AI audit, and the explanations are original. No source
-  figure, table, wording, or exercise is copied.
+- **Originality:** the tank and heater examples, the two figures, the rate-sign
+  banner, the two labs, the exercises, the AI audit, and the explanations are
+  original. No source figure, table, wording, or exercise is copied.
 - **Technical risk:** a tank leak is often nonlinear and a real heater has
   distributed, radiative, and delayed effects. The chapter uses a linear leak as
   a local model and states the limit; it does not claim the model is universally
@@ -168,6 +173,7 @@ first-order response.
 |---|---|
 | Figure 4.1 — tank balance and default response | Original drawing for this project; no source tracing, crop, or restyling. |
 | Figure 4.2 — heater balance and default response | Original drawing for this project; no source tracing, crop, or restyling. |
+| Rate-sign banner (unnumbered) | Original drawing for this project; no source tracing, crop, or restyling. |
 | Balance equations, examples, exercises, and constructed AI audit | Original wording and organization; source concepts cited in the chapter. |
 | Labs 04.1 and 04.2 | Original deterministic models, SVG diagrams, interfaces, and tests. |
 
