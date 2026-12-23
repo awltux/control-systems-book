@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="ff-title ff-desc">
+  <title id="ff-title">Feedback and feedforward in the greenhouse</title>
+  <desc id="ff-desc">A greenhouse temperature loop has a temperature sensor feeding back to a comparator. A separate door sensor measures the door state and sends a feedforward signal through a door model to a summing junction before the heater. The door opening remains a disturbance at the plant. The comparison is in degrees Celsius; heater-command and feedforward units are not chosen.</desc>
+
+  <defs>
+    <marker id="ff-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5a5142"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="480" fill="#fffdf8"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <!-- Feedforward path -->
+    <text x="24" y="58" font-size="22" fill="#39424d">door</text>
+    <line x1="76" y1="50" x2="124" y2="50" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <rect x="128" y="18" width="140" height="64" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+    <text x="198" y="56" text-anchor="middle" font-size="22" font-weight="700" fill="#0d4d45">door sensor</text>
+    <line x1="268" y1="50" x2="288" y2="50" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <rect x="292" y="18" width="150" height="64" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+    <text x="367" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="#0d4d45">feedforward</text>
+    <text x="367" y="67" text-anchor="middle" font-size="18" fill="#596371">door model</text>
+    <line x1="367" y1="82" x2="367" y2="122" stroke="#0d7067" stroke-width="2" marker-end="url(#ff-arrow)"/>
+
+    <!-- Reference and feedback comparison -->
+    <text x="24" y="130" font-size="22" fill="#39424d">ref.</text>
+    <text x="24" y="154" font-size="22" fill="#39424d">20 °C</text>
+    <line x1="104" y1="144" x2="132" y2="144" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <circle cx="160" cy="144" r="20" fill="#fffdf8" stroke="#0d7067" stroke-width="2"/>
+    <text x="149" y="132" font-size="24" fill="#0d4d45">+</text>
+    <text x="165" y="166" font-size="24" fill="#0d4d45">−</text>
+    <line x1="180" y1="144" x2="198" y2="144" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <text x="188" y="172" text-anchor="middle" font-size="20" fill="#0b6258">e</text>
+
+    <!-- Controller, feedforward sum, actuator -->
+    <rect x="200" y="104" width="120" height="80" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+    <text x="260" y="148" text-anchor="middle" font-size="22" font-weight="700" fill="#0d4d45">controller</text>
+    <line x1="320" y1="144" x2="343" y2="144" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <circle cx="365" cy="144" r="20" fill="#fffdf8" stroke="#0d7067" stroke-width="2"/>
+    <text x="354" y="132" font-size="22" fill="#0d4d45">+</text>
+    <text x="379" y="116" font-size="18" fill="#0d4d45">+</text>
+    <line x1="385" y1="144" x2="413" y2="144" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+
+    <rect x="415" y="104" width="130" height="80" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+    <text x="480" y="138" text-anchor="middle" font-size="22" font-weight="700" fill="#0d4d45">heater</text>
+    <text x="480" y="162" text-anchor="middle" font-size="18" fill="#596371">actuator</text>
+    <line x1="545" y1="144" x2="578" y2="144" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+
+    <rect x="580" y="104" width="160" height="80" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+    <text x="660" y="138" text-anchor="middle" font-size="22" font-weight="700" fill="#0d4d45">greenhouse</text>
+    <text x="660" y="162" text-anchor="middle" font-size="18" fill="#596371">plant</text>
+    <line x1="740" y1="144" x2="878" y2="144" stroke="#5a5142" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <circle cx="830" cy="144" r="4" fill="#5a5142"/>
+    <text x="890" y="131" text-anchor="middle" font-size="22" fill="#39424d">output y</text>
+    <text x="890" y="155" text-anchor="middle" font-size="20" fill="#39424d">crop-zone</text>
+    <text x="890" y="177" text-anchor="middle" font-size="20" fill="#39424d">temperature</text>
+
+    <!-- Door disturbance -->
+    <text x="660" y="34" text-anchor="middle" font-size="20" fill="#8a5410">door opening disturbance d</text>
+    <line x1="660" y1="42" x2="660" y2="102" stroke="#b06b12" stroke-width="2" marker-end="url(#ff-arrow)"/>
+
+    <!-- Temperature feedback -->
+    <path d="M 830 148 L 830 300 L 822 300" fill="none" stroke="#0d7067" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <rect x="660" y="260" width="160" height="80" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+    <text x="740" y="288" text-anchor="middle" font-size="22" font-weight="700" fill="#0d4d45">temperature</text>
+    <text x="740" y="314" text-anchor="middle" font-size="22" fill="#0d4d45">sensor</text>
+    <path d="M 660 300 L 160 300 L 160 166" fill="none" stroke="#0d7067" stroke-width="2" marker-end="url(#ff-arrow)"/>
+    <text x="440" y="287" text-anchor="middle" font-size="20" fill="#0b6258">measurement m (°C)</text>
+
+    <!-- Notes -->
+    <line x1="24" y1="366" x2="936" y2="366" stroke="#e5ddcd" stroke-width="1"/>
+    <text x="24" y="396" font-size="20" fill="#39424d">Feedforward uses door state and a model; it acts before the temperature error develops.</text>
+    <text x="24" y="420" font-size="18" fill="#596371">Unity comparison: reference, measurement, and error are in °C.</text>
+    <text x="24" y="444" font-size="18" fill="#596371">Command and feedforward units are not chosen. The temperature sensor still closes the feedback loop.</text>
+    <text x="24" y="468" font-size="18" fill="#596371">Feedforward does not replace feedback or handle unmeasured disturbances.</text>
+  </g>
+</svg>

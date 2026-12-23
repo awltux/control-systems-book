@@ -39,6 +39,24 @@
       "image": "chapters/02-the-control-design-cycle/figures/requirement-ladder.svg"
     },
     {
+      "chapter": 3,
+      "figure": "3.1",
+      "modelId": "fig-3.1",
+      "modelPath": "figure-labs/03.1-loop-signals/index.html",
+      "title": "Motor loop signals",
+      "defaultState": "figure",
+      "image": "chapters/03-systems-signals-and-feedback/figures/motor-loop-signals.svg"
+    },
+    {
+      "chapter": 3,
+      "figure": "3.2",
+      "modelId": "fig-3.2",
+      "modelPath": "figure-labs/03.2-feedforward/index.html",
+      "title": "Feedback and feedforward",
+      "defaultState": "figure",
+      "image": "chapters/03-systems-signals-and-feedback/figures/feedback-with-feedforward.svg"
+    },
+    {
       "chapter": 12,
       "figure": "12.1",
       "modelId": "fig-12.1",

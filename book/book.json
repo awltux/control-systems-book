@@ -6,7 +6,7 @@
   "year": 2026,
   "author": "",
   "publisher": "",
-  "scope": "Chapters 1, 2, and 12 only",
+  "scope": "Chapters 1, 2, 3, and 12 only",
   "status": "Internal pilot build — not for distribution",
   "rights": "No public licence has been chosen for this project. Do not redistribute this draft until the book owner sets the licence.",
   "isbn": "To be assigned at print",
@@ -34,6 +34,13 @@
           "heading": "2. The Control Design Cycle",
           "toc": "2. The Control Design Cycle",
           "file": "../chapters/02-the-control-design-cycle/chapter.md"
+        },
+        {
+          "number": "3",
+          "title": "Systems, Signals, and Feedback",
+          "heading": "3. Systems, Signals, and Feedback",
+          "toc": "3. Systems, Signals, and Feedback",
+          "file": "../chapters/03-systems-signals-and-feedback/chapter.md"
         }
       ]
     },
@@ -64,6 +71,10 @@
         {
           "file": "../chapters/02-the-control-design-cycle/answers.md",
           "heading": "Answers — Chapter 2 The Control Design Cycle"
+        },
+        {
+          "file": "../chapters/03-systems-signals-and-feedback/answers.md",
+          "heading": "Answers — Chapter 3 Systems, Signals, and Feedback"
         },
         {
           "file": "../chapters/12-first-order-dynamics/answers.md",
