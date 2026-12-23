@@ -102,6 +102,12 @@ AI is **not** the source of truth. Every AI claim, calculation, generated exampl
 
 AI in the controller itself is a separate subject. Chapter 35 surveys intelligent and data-driven control; an AI that helps a reader learn is not the same thing as an AI inside a control loop, and the book keeps the two ideas distinct.
 
+### Linked figure experiments and pinned views
+
+Selected figures may be paired with a small, static, offline experiment that rebuilds the figure from a model. The printed figure remains the primary explanation and must be complete without the experiment.
+
+While adjusting an experiment's controls, the reader must be able to watch the figure update. Each linked experiment therefore provides a visible pin control that holds the live image at the top of the viewport while the controls are scrolled beneath it. The live image and the pin/unpin control must remain visible, and enough of the controls must remain operable, including on narrow screens. Unpinning returns the image to its normal place. The experiment and its link must work without network access or a reading-time AI service.
+
 ### Visually and mathematically explicit
 
 Equations and figures are part of the teaching, not decoration. Diagrams must make a mechanism or relationship easier to see; plots must have labelled axes, units, and a stated purpose. Every symbol is defined at first use. Source figures, tables, and exercises are not copied. New figures are drawn to teach the idea, not to reproduce a publisher's layout.
@@ -144,6 +150,7 @@ The book is successful when:
 7. No chapter depends on a proprietary tool, a specific AI vendor, or a figure that cannot be legally reused.
 8. The reader finishes with a habit of testing models and designs rather than trusting formulas or fluent-sounding AI answers.
 9. Fixed practice apps run without AI, are versioned with their mentor packs, and any AI-generated variant admitted to an edition is tested, reviewed, and frozen before release.
+10. Where a figure links to a live experiment, the reader can pin the image to the top of the viewport and adjust the controls while watching it update, without AI or a network connection.
 
 ## Source and rights policy
 

@@ -13,14 +13,14 @@ This is the authoring repository for *Control Systems: From Beginner to Expert*.
 
 The foundation documents and five reference summaries are in place. Two chapter pilots are now started:
 
-- [Chapter 1 — Why Control Matters](chapters/01-why-control-matters/chapter.md): pilot draft with linked experimental models for both figures; no independent review or reader testing yet.
+- [Chapter 1 — Why Control Matters](chapters/01-why-control-matters/chapter.md): pilot draft with linked, pinnable experimental models for both figures; no independent review or reader testing yet.
 - [Chapter 12 — First-Order Dynamics](chapters/12-first-order-dynamics/chapter.md): pilot draft with independent technical review confirmed; reader testing pending.
 
 Chapter 1 is the no-prerequisite entry point. Chapter 12 formally requires Chapters 5 and 8, which in turn build from Chapters 1–4. Starting Chapter 1 is necessary but not sufficient to make Chapter 12 ready for its place in the sequence; the remaining prerequisite chapters are not yet drafted.
 
 The first learner-facing practice application is maintained separately. The shared outer workspace README explains how to reach it and which `AGENTS.md` applies.
 
-Chapter 1's two figures link to optional offline **figure experiments** in the learner workspace. Their stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
+Chapter 1's two figures link to optional offline **figure experiments** in the learner workspace. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. Their stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
 
 ## Chapter package layout
 

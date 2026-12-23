@@ -38,7 +38,7 @@ No app, browser, or AI service is required for the core protocol. If the partici
 4. **Classification (10 min).** Use the four examples from Exercise 2: thermostat, fixed-time sprinklers, driver steering, timed sign. Ask for the measurement/comparison/action test on each.
 5. **Trace and failure (10 min).** Use Exercise 3 or 6: trace a sensor reading, then a stuck sensor, then an undersized heater.
 6. **Design (10 min).** Ask the reader to choose feedback or an open-loop schedule for the greenhouse in Exercise 5, specify sensor, actuator, and two disturbances, and name a condition under which the other choice is better.
-7. **Optional experiments (5 min, only if a browser is available).** Open Experiment 1.1 from the Figure 1.1 link, try one preset, and ask what changed. Then open Experiment 1.2, switch to “Timer”, and ask whether the lower loop is still feedback. Record whether the experiment clarified, distracted, or was unavailable.
+7. **Optional experiments (5 min, only if a browser is available).** Open Experiment 1.1 from the Figure 1.1 link, pin the image, try one preset, and ask what changed while the image stays at the top. Then open Experiment 1.2, switch to “Timer”, and ask whether the lower loop is still feedback. Record whether pinning and the experiments clarified, distracted, or were unavailable.
 8. **Debrief (5 min).** Ask which term or idea is still unclear and what the reader would change.
 
 ## What to record

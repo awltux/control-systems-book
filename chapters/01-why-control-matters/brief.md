@@ -41,7 +41,7 @@ This chapter prepares the reader for the design cycle in Chapter 2 and the signa
 - **Concept sequence:** everyday feedback; the parts of a loop; measurement, comparison, and correction; open-loop schedules; closed-loop feedback; regulator versus servo; failure when the disturbance changes the plant.
 - **Mathematical on-ramp:** none. The chapter uses only comparisons, simple inequalities, and graph reading. The signal and equation language is introduced later.
 - **Visuals:** an original constructed comparison chart and an original open-loop/closed-loop block diagram. The chart is explicitly labelled as illustrative, not measured data. Both figures link to optional offline experiments that let the reader vary the heater, disturbance, and loop structure.
-- **Figure experiments:** Figure 1.1 links to a thermal model experiment; Figure 1.2 links to a signal-path experiment. The pages are supplemental, deterministic, no-AI experiments, not scored practice items.
+- **Figure experiments:** Figure 1.1 links to a thermal model experiment; Figure 1.2 links to a signal-path experiment. Both pages provide a pin-image control that keeps the live image at the top of the viewport while the reader scrolls through and adjusts the controls. They are supplemental, deterministic, no-AI experiments, not scored practice items.
 - **Worked example:** the greenhouse loop, including sensor placement and a trace through a door-opening disturbance.
 - **Applied work:** label the conveyor-motor loop (or compare it with the greenhouse loop) and compare a timetable with feedback. The Part I project turns this into a recorded comparison.
 - **Part Project link:** Part I Project — The first loop. This chapter supplies the vocabulary and the architecture comparison the project needs.
@@ -54,7 +54,7 @@ This chapter prepares the reader for the design cycle in Chapter 2 and the signa
 - **Answers:** in [`answers.md`](answers.md), including the conveyor-motor label and the activity check.
 - **Success evidence:** target readers correctly label the greenhouse loop; separate a fixed sequence from feedback; trace a missing-measurement fault; and justify one architecture with a named disturbance. The planned five-reader protocol is in [`reader-test.md`](reader-test.md). No reader test has been run. Optional browser evidence will record whether the linked experiments clarify or distract.
 - **Likely misconceptions:** a sensor alone makes feedback; a timer or programme is automatically feedback; feedback always improves performance; a controller must be electronic; the controller measures the disturbance directly; feedback can overcome an undersized heater or achieve an impossible target.
-- **Accessibility:** every symbol and term is defined; the block diagram uses text labels as well as colour; the chart has a clear legend and a caption that identifies it as constructed.
+- **Accessibility:** every symbol and term is defined; the block diagram uses text labels as well as colour; the chart has a clear legend and a caption that identifies it as constructed. The linked experiments expose their pin/unpin state and keep the image visible while controls are adjusted.
 
 ## Sources and risks
 

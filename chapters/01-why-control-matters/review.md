@@ -40,6 +40,7 @@ Built:
 - [`figure-links.json`](../../figure-links.json), the stable figure-to-experiment registry with `publicBaseUrl` still unset;
 - [Figure lab 1.1](../../../control-systems-lab/figure-labs/01.1-schedule-vs-thermostat/spec.md), the offline schedule-versus-thermostat experiment;
 - [Figure lab 1.2](../../../control-systems-lab/figure-labs/01.2-open-vs-feedback/spec.md), the offline signal-path experiment;
+- pin/unpin controls that keep each live image at the top of the viewport while the controls scroll;
 - visible “Experiment 1.1” and “Experiment 1.2” links under the two figure captions.
 
 Checks performed:
@@ -49,7 +50,8 @@ Checks performed:
 - The component roles and the sensor/actuator failure examples were read against the chapter definitions.
 - Figure 1.1 is explicitly labelled constructed. For reproducibility, it was produced with a simple lumped heat model: heat capacity 0.25 kWh/°C, loss coefficient 0.04 kW/°C, heater 2.0 kW, outside temperature 5 °C, an extra 1.0 kW loss during 14:00–15:00, a timetable with 18 min of heating in every 60 min, and a thermostat switching on below 19 °C and off above 21 °C. These parameters are not presented as a real greenhouse.
 - The two figure labs are deterministic, offline pages. Their model tests pass and their pages were checked in a browser at desktop and narrow widths; the pages make no network or AI calls.
-- On 2026-12-23, `npm test` in `control-systems-lab/` ran 29 tests, all passing, including 15 new figure-lab checks. A headless Edge 159 session opened both pages from `file://`, exercised the controls and presets, and recorded zero console errors. Device-emulation checks at 390 and 320 CSS px reported no horizontal overflow.
+- The pinned-view requirement is recorded in [`GOAL.md`](../../GOAL.md). Both labs now place the live image before the controls on narrow screens and provide a keyboard-operable pin/unpin toggle.
+- On 2026-12-23, `npm test` in `control-systems-lab/` ran 31 tests, all passing, including 17 new figure-lab checks. A headless Edge 159 session opened both pages from `file://`, exercised the controls and presets, and verified pin/unpin at 1240 px and 390 px: the same live image stayed at the top while the controls scrolled, and the unpin control remained visible. It recorded zero console errors. Device-emulation checks at 390 and 320 CSS px reported no horizontal overflow.
 - No scored practice app or mentor pack exists for this chapter, so no practice-app session export applies. The figure labs are exploratory models, not scored practice items.
 
 ## Study
