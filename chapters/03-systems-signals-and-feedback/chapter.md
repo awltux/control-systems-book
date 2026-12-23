@@ -96,7 +96,7 @@ The conveyor motor from Chapter 1 is a useful concrete case because its sensor h
 
 *Figure 3.1. A motor speed loop with a non-unity tachometer. At the instant shown, the 1000 rpm reference is scaled to 10.0 V and the 900 rpm output produces 9.0 V, so the controller receives a 1.0 V error. That error represents a physical shortfall of 100 rpm. The controller block has no chosen rule or gain; this is a signal model, not a controller design.*
 
-**Experiment 3.1 (optional):** [Open the loop-signals model](../../../control-systems-lab/figure-labs/03.1-loop-signals/index.html). Compare the error in volts and in rpm, remove the feedback path, and select each fault. Where does the fault enter, and what can the controller actually observe? The page is a snapshot, not a time simulation.
+**Experiment 3.1 (optional):** [Open the loop-signals model](../../../control-systems-lab/figure-labs/03.1-loop-signals/index.html). Compare the error in volts and in rpm, remove the feedback path, and select each fault. Where does the fault enter, and what can the controller actually observe? The diagram is a snapshot; the page adds a separate, illustrative fixed-parameter time view below it. That time view starts from the same 900 rpm and injects the selected fault at t = 2.0 s; it is not a controller design.
 
 The diagram contains several distinct things that the word “temperature” would hide in the opening sketch:
 
@@ -107,7 +107,7 @@ The diagram contains several distinct things that the word “temperature” wou
 - The controller command and the actuator's motor drive are separate signals.
 - A load-torque disturbance enters the plant; a tachometer-noise signal enters the measurement path.
 
-The loop is not a time response. A controller may change the drive after receiving this error. What the diagram establishes is the meaning of the signals at the instant before that action is assessed. Its value is that a later test can be stated in the correct units: the controller is being asked to reduce a 1.0 V error that corresponds to 100 rpm, or a 100 rpm error that corresponds to 1.0 V, depending on the chosen comparison. The physical measurement and the controller signal must not be silently exchanged.
+This diagram is not a time response; the separate experiment time view is illustrative. A controller may change the drive after receiving this error. What the diagram establishes is the meaning of the signals at the instant before that action is assessed. Its value is that a later test can be stated in the correct units: the controller is being asked to reduce a 1.0 V error that corresponds to 100 rpm, or a 100 rpm error that corresponds to 1.0 V, depending on the chosen comparison. The physical measurement and the controller signal must not be silently exchanged.
 
 There is one more check. If the tachometer is biased, the 9.0 V reading may not correspond to 900 rpm. If the tachometer is noisy, a single reading may contain a temporary error. The controller sees the voltage and acts on its comparison; it cannot know whether the voltage came from the speed, the sensor, or the difference between them. This is the subject of the next section.
 
