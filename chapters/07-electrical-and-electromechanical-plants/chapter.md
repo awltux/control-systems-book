@@ -62,6 +62,23 @@ resistance; it is an algebraic element law in the complex-frequency variable $s$
 The reciprocal $Y(s)=1/Z(s)$ is the **admittance**. The value of an impedance may
 depend on $s$, and it can be complex.
 
+> **What is admittance?** Admittance is the reciprocal of impedance:
+>
+> $$ Y(s)=\frac{1}{Z(s)}=\frac{I(s)}{V(s)}. $$
+>
+> It measures how readily a branch carries current for a given voltage at the
+> complex frequency $s$. Its unit is the siemens (S), with $1\ \text{S}=1/\Omega$.
+> For the three elements,
+>
+> $$ Y_R=\frac{1}{R},\qquad Y_L=\frac{1}{Ls},\qquad Y_C=Cs. $$
+>
+> Parallel admittances add, while series impedances add; mixed networks use the
+> same reciprocal rules as resistive networks. A larger admittance means a larger
+> current for a given voltage. Admittance is a property of the element's
+> $s$-domain relation, not a material property such as conductivity, and it may be
+> complex. At $s=0$, the capacitor admittance is zero (open circuit) and the
+> inductor admittance is infinite (short circuit).
+
 The resistor is unchanged: $v_R=Ri_R$ becomes $V_R=RI_R$, so $Z_R=R$. The storage
 elements are different because their time-domain laws contain a derivative. For
 the inductor,
@@ -71,7 +88,7 @@ v_L=L\frac{di_L}{dt}
 \quad\Longrightarrow\quad
 V_L(s)=LsI_L(s)
 \quad\Longrightarrow\quad
-Z_L=Ls.
+Z_L=\frac{V_L(s)}{I_L(s)}=Ls.
 $$
 
 For the capacitor,
@@ -81,14 +98,17 @@ i_C=C\frac{dv_C}{dt}
 \quad\Longrightarrow\quad
 I_C(s)=CsV_C(s)
 \quad\Longrightarrow\quad
-Z_C=\frac{1}{Cs}.
+Z_C=\frac{V_C(s)}{I_C(s)}=\frac{1}{Cs}.
 $$
 
 The factor $s$ is the derivative operator in the zero-initial-condition transform:
-multiplying by $s$ represents differentiation in time, while dividing by $s$
-represents integration. The inductor voltage is proportional to the rate of change
+
+* Multiplying by $s$ represents **differentiation** in time
+* Dividing by $s$ represents **integration** in time. 
+
+The inductor voltage is proportional to the rate of change
 of current, so its impedance contains $Ls$. The capacitor voltage is the
-accumulated current, so its impedance contains $1/(Cs)$. In admittance form,
+accumulated current, so its impedance contains $1/(Cs)$. In **admittance** form,
 $Y_C=Cs$ and $Y_L=1/(Ls)$.
 
 | Element | Time-domain law | Zero-initial $s$-domain law | Impedance |
@@ -136,15 +156,72 @@ $$
 i=C\frac{dv_C}{dt}.
 $$
 
-Using the impedances and treating $v_C$ as the output gives
+These two time-domain laws do not yet form a transfer function. Transform them
+term by term under zero initial conditions. The input and capacitor voltage keep
+their names, while the current becomes $I(s)$. The inductor term transforms by the
+derivative rule:
+
+$$
+V_{in}(s)=R I(s)+L\left[sI(s)-i(0^{-})\right]+V_C(s).
+$$
+
+With $i(0^{-})=0$, this reduces to
+
+$$
+V_{in}(s)=R I(s)+LsI(s)+V_C(s).
+$$
+
+The capacitor law needs the same derivative rule. Since
+$i=C\,dv_C/dt$,
+
+$$
+I(s)=C\left[sV_C(s)-v_C(0^{-})\right].
+$$
+
+With $v_C(0^{-})=0$,
+
+$$
+I(s)=CsV_C(s).
+$$
+
+Now substitute that current into the transformed KVL equation:
+
+$$
+\begin{aligned}
+V_{in}(s)
+&=R(CsV_C(s))+Ls(CsV_C(s))+V_C(s)\\
+&=LCs^2V_C(s)+RCsV_C(s)+V_C(s)\\
+&=(LCs^2+RCs+1)V_C(s).
+\end{aligned}
+$$
+
+Dividing by the input transform gives the transfer function:
+
+$$
+\frac{V_C(s)}{V_{in}(s)}
+=\frac{1}{LCs^2+RCs+1}.
+$$
+
+The impedance divider gives the same result through the element impedances. With
+$Z_R=R$, $Z_L=Ls$, and $Z_C=1/(Cs)$,
 
 $$
 \frac{V_C(s)}{V_{in}(s)}
 =\frac{Z_C}{Z_R+Z_L+Z_C}
+=\frac{1/(Cs)}{R+Ls+1/(Cs)}
 =\frac{1}{LCs^2+RCs+1}.
 $$
 
-The denominator has two storage terms: $L$ and $C$. The resistance $R$ appears
+Multiplying the last complex fraction by $Cs$ produces the denominator
+$LCs^2+RCs+1$. In the time domain, eliminating the current first would give the
+second-order equation
+
+$$
+LC\frac{d^2v_C}{dt^2}+RC\frac{dv_C}{dt}+v_C=v_{in},
+$$
+
+and transforming that equation term by term gives the same transform. The
+denominator has two storage terms: $L$ and $C$. The resistance $R$ appears
 through the $s$ term. With a step input, the final capacitor voltage is the DC
 value at $s=0$, which is 1 times the input; the full time response is a
 second-order curve.

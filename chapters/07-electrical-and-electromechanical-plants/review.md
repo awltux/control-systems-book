@@ -60,10 +60,10 @@ table, wording, or exercise was copied.
 - New lab tests: **27 passed** (9 for Experiment 07.1, 8 for Experiment 07.2, and
   10 for Experiment 07.3).
 - Full learner suite: **230 tests passed**, **0 failed**.
-- Book build: `python tools/build.py` passed with **206 pages** and **10 outline
+- Book build: `python tools/build.py` passed with **207 pages** and **10 outline
   entries**. Chapter 7 starts at page 114, Figure 7.1 is on page 115, Table 7.1 is
-  on page 117, Figure 7.2 is on page 119, and Figure 7.3 is on page 122. Chapter 12
-  starts at page 130, and Appendix G starts at page 159.
+  on page 117, Figure 7.2 is on page 120, and Figure 7.3 is on page 123. Chapter 12
+  starts at page 131, and Appendix G starts at page 160.
 - Figure registry: **14 entries**; generated HTML contains **29 figure-experiment
   links** (two per numbered figure plus the Chapter 3 opening-sketch link).
 - Browser checks: all three experiments opened from `file://`; no console exceptions;
@@ -86,6 +86,13 @@ $Y(s)=1/Z(s)$, and derives $Z_L=Ls$ and $Z_C=1/(Cs)$ from the element laws. Tabl
 explains that $s$ acts as differentiation and $1/s$ as integration under zero
 initial conditions, states the DC and large-$|s|$ limits, and records that nonzero
 stored energy adds source terms rather than fitting the simple impedance relation.
+
+**Post-review derivation — RLC transform.** “A series RLC network” now transforms
+the KVL equation term by term, applies the derivative rule to the inductor and
+capacitor laws, substitutes $I(s)=CsV_C(s)$, and divides by $V_{in}(s)$. It also
+shows the impedance-divider algebra and the equivalent second-order time-domain
+equation as checks. This removes the former jump from the time-domain laws to the
+final transfer function.
 
 **Post-review explanation — admittance.** The first definition of admittance now
 has a box explaining $Y(s)=1/Z(s)=I(s)/V(s)$, its siemens unit, the three element
