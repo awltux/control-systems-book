@@ -87,6 +87,11 @@ The residual values remain in the readout table so the check is still explicit
 without making the main panel look like a set of zeros. Static Figure 7.1 was
 regenerated, and the caption now describes the nonzero sides.
 
+**Post-review notation — subscripts.** In Figure 7.1 and Experiment 7.1, the
+resistor labels are now $R_1$, $R_2$, and $R_3$, and the resistor-voltage
+variables are written as $V_{R1}$, $V_{R2}$, and $V_{R3}$ with $V_s$ for the
+source. The static figure and the lab controls/readouts use the same notation.
+
 ## Findings
 
 ### Critical
