@@ -4,7 +4,7 @@
 |---|---|
 | Status | Not yet run |
 | Chapter version | Pilot draft 0.1 |
-| Companion pages | Two optional figure experiments; no scored practice app or mentor pack |
+| Companion pages | Three optional figure experiments; no scored practice app or mentor pack |
 | Purpose | Gather evidence for the G2 learning gate |
 
 ## Participants
@@ -60,7 +60,7 @@ experiments can be offered after the core tasks if a browser is available.
    and one failure condition. Give no substantive hints. If the reader asks for
    help, give only a neutral clarification and record it; a substantive hint
    makes the central-task result assisted.
-9. **Optional experiments (5–10 min).** Use Experiments 7.1 and 7.2. Record whether
+9. **Optional experiments (5–10 min).** Use Experiments 7.1, 7.2, and 7.3. Record whether
    the reader can predict the effect of a parameter or load change before moving
    the control.
 10. **Debrief (5 min).** Ask which term or idea remains unclear.

@@ -5,7 +5,7 @@
 | Status | Pilot draft; internal consistency review recorded. Independent technical/learning review and target-reader testing not yet completed |
 | Chapter type | Core |
 | Prerequisites | Chapters 4–5 |
-| Companion pages | Two optional figure experiments (Figures 7.1 and 7.2); no scored practice app and no new mentor pack |
+| Companion pages | Three optional figure experiments (Figures 7.1–7.3); no scored practice app and no new mentor pack |
 | Source map | N 2.4, 2.7–2.8; O 3; D 2.2; B 2.5; S 6.1 |
 
 ## Reader and prerequisites
@@ -60,12 +60,15 @@ finite-step simulation comparison, assumptions, and one failure condition.
   `L di/dt + Ri + K_e omega = v` and
   `J d omega/dt + b omega = K_t i - T_L`. No new calculus rule is required beyond
   the derivative property already used in Chapter 5.
-- **Figure 7.1 — Series RLC network:** an original schematic and capacitor-voltage
-  step response. It links to optional Experiment 7.1.
-- **Figure 7.2 — DC motor:** an original electromechanical schematic and speed
+- **Figure 7.1 — KVL and KCL:** an original two-branch resistive-network schematic
+  with KVL/KCL balance cards. It links to optional Experiment 7.1.
+- **Figure 7.2 — Series RLC network:** an original schematic and capacitor-voltage
   step response. It links to optional Experiment 7.2.
-- **Figure experiments:** 07.1 varies resistance, inductance, and capacitance and
-  shows the capacitor-voltage response; 07.2 varies motor resistance, inductance,
+- **Figure 7.3 — DC motor:** an original electromechanical schematic and speed
+  step response. It links to optional Experiment 7.3.
+- **Figure experiments:** 07.1 varies a source and three resistances and shows the
+  KCL and KVL residuals; 07.2 varies resistance, inductance, and capacitance and
+  shows the capacitor-voltage response; 07.3 varies motor resistance, inductance,
   inertia, friction, voltage, and load torque and shows speed and measurement.
   Both are deterministic, offline, pinnable, accessible, and no-AI; neither is a
   scored practice surface.
@@ -89,7 +92,7 @@ finite-step simulation comparison, assumptions, and one failure condition.
   electrical and mechanical balance equations, transfer functions, time scales,
   measurement relation, validation data, and limits. Chapter 8's tank and
   thermal models are separate.
-- **Companion pages:** two optional figure experiments in
+- **Companion pages:** three optional figure experiments in
   `control-systems-lab/figure-labs/`. No scored practice app and no new mentor
   pack.
 - **Mentor use:** ask an AI assistant to critique a motor model that omits back
@@ -149,10 +152,11 @@ finite-step simulation comparison, assumptions, and one failure condition.
 
 | Asset | Origin and rights |
 |---|---|
-| Figure 7.1 — series RLC network | Original drawing for this project; no source tracing, crop, or restyling. |
-| Figure 7.2 — DC motor | Original drawing for this project; no source tracing, crop, or restyling. |
+| Figure 7.1 — KVL and KCL | Original drawing for this project; no source tracing, crop, or restyling. |
+| Figure 7.2 — series RLC network | Original drawing for this project; no source tracing, crop, or restyling. |
+| Figure 7.3 — DC motor | Original drawing for this project; no source tracing, crop, or restyling. |
 | RLC and motor derivations, exercises, and constructed AI audit | Original wording and organization; source concepts cited in the chapter. |
-| Labs 07.1 and 07.2 | Original deterministic models, SVG diagrams, interfaces, and tests. |
+| Labs 07.1, 07.2, and 07.3 | Original deterministic models, SVG diagrams, interfaces, and tests. |
 
 ## Boundaries
 

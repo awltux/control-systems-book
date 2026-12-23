@@ -29,6 +29,22 @@ around a closed loop sum to zero. Use **Kirchhoff's current law (KCL)**: the sig
 currents entering a node sum to zero. The sign convention must be chosen before
 the equations are written.
 
+A resistive network makes the two laws visible. A source drives a series resistor
+and two parallel branches. The same current enters the shared node from the series
+path and leaves through the two branches; each closed loop has matching voltage
+drops. Figure 7.1 is a DC special case, but the same two laws hold after each
+element is replaced by its Laplace impedance.
+
+[![A DC source feeding a series resistor and two parallel branches, with current directions and KVL/KCL residual cards.](figures/kvl-kcl.svg)](../../../control-systems-lab/figure-labs/07.1-kvl-kcl/index.html)
+
+*Figure 7.1. A two-branch resistive network. The source current divides at node
+A; the KCL residual and the two loop KVL residuals are zero. The default is
+$V_s=12\ \text{V}$, $R_1=2\ \Omega$, and $R_2=R_3=4\ \Omega$; the node is at 6 V
+and the currents are 3 A, 1.5 A, and 1.5 A. This is an illustrative circuit, not
+a measurement.*
+
+**Experiment 7.1:** [Open the KVL and KCL experiment](../../../control-systems-lab/figure-labs/07.1-kvl-kcl/index.html) and vary the source and three resistances. Watch the junction current balance and both loop-voltage balances remain zero.
+
 Under zero initial conditions, the Laplace-domain element relations are
 
 $$
@@ -76,14 +92,14 @@ through the $s$ term. With a step input, the final capacitor voltage is the DC
 value at $s=0$, which is 1 times the input; the full time response is a
 second-order curve.
 
-[![A series RLC circuit with input voltage, resistor, inductor, and capacitor, and the capacitor voltage response.](figures/series-rlc-network.svg)](../../../control-systems-lab/figure-labs/07.1-series-rlc-network/index.html)
+[![A series RLC circuit with input voltage, resistor, inductor, and capacitor, and the capacitor voltage response.](figures/series-rlc-network.svg)](../../../control-systems-lab/figure-labs/07.2-series-rlc-network/index.html)
 
-*Figure 7.1. A series RLC network with the capacitor voltage as output. The
+*Figure 7.2. A series RLC network with the capacitor voltage as output. The
 default is $R=2\ \Omega$, $L=0.5\ \text{H}$, $C=0.01\ \text{F}$, and a 1 V step;
 the transfer function is $1/(0.005s^2+0.02s+1)$. The curve is a finite-step
 illustration, not a measurement.*
 
-**Experiment 7.1:** [Open the series-RLC experiment](../../../control-systems-lab/figure-labs/07.1-series-rlc-network/index.html) and vary resistance, inductance, and capacitance. Watch the capacitor voltage and compare the final value with the transfer function.
+**Experiment 7.2:** [Open the series-RLC experiment](../../../control-systems-lab/figure-labs/07.2-series-rlc-network/index.html) and vary resistance, inductance, and capacitance. Watch the capacitor voltage and compare the final value with the transfer function.
 
 ## From voltage to torque and speed
 
@@ -152,16 +168,16 @@ The load torque enters with a negative sign: a positive opposing load reduces th
 speed. The inductance $L$ appears in the numerator of the load transfer function,
 while it enters the voltage path through the denominator.
 
-[![A DC motor schematic with applied voltage, resistance, inductance, back emf, current, torque, inertia, damping, load torque, speed, and a tachometer, beside the speed step response.](figures/dc-motor.svg)](../../../control-systems-lab/figure-labs/07.2-dc-motor/index.html)
+[![A DC motor schematic with applied voltage, resistance, inductance, back emf, current, torque, inertia, damping, load torque, speed, and a tachometer, beside the speed step response.](figures/dc-motor.svg)](../../../control-systems-lab/figure-labs/07.3-dc-motor/index.html)
 
-*Figure 7.2. A DC motor with electrical and mechanical ports. The default is
+*Figure 7.3. A DC motor with electrical and mechanical ports. The default is
 $R=2\ \Omega$, $L=0.5\ \text{H}$, $J=0.02\ \text{kg·m}^2$,
 $b=0.02\ \text{N·m·s/rad}$, $K_t=0.1\ \text{N·m/A}$,
 $K_e=0.1\ \text{V·s/rad}$, and a 12 V step. The denominator is
 $0.01s^2+0.05s+0.05$; the steady speed is 24 rad/s. The curve is a finite-step
 illustration, not a measurement.*
 
-**Experiment 7.2:** [Open the DC-motor experiment](../../../control-systems-lab/figure-labs/07.2-dc-motor/index.html) and vary resistance, inductance, inertia, friction, voltage, and load torque. Compare the speed response and the steady-speed prediction.
+**Experiment 7.3:** [Open the DC-motor experiment](../../../control-systems-lab/figure-labs/07.3-dc-motor/index.html) and vary resistance, inductance, inertia, friction, voltage, and load torque. Compare the speed response and the steady-speed prediction.
 
 ## Electrical and mechanical time constants
 

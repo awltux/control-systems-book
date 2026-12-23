@@ -25,7 +25,7 @@ Chapter 1 is the no-prerequisite entry point, Chapter 2 requires Chapter 1, Chap
 
 The first learner-facing practice application is maintained separately. The shared outer workspace README explains how to reach it and which `AGENTS.md` applies.
 
-The thirteen numbered figures in Chapters 1, 2, 3, 4, 5, 7, and 12 link to optional offline **figure experiments** in the learner workspace; the Chapter 3 opening sketch also links to Experiment 3.1. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. In the HTML edition, the link on each figure opens the experiment in a new tab; each numbered figure also has its own Experiment instruction. The numbered figures' stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
+The fourteen numbered figures in Chapters 1, 2, 3, 4, 5, 7, and 12 link to optional offline **figure experiments** in the learner workspace; the Chapter 3 opening sketch also links to Experiment 3.1. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. In the HTML edition, the link on each figure opens the experiment in a new tab; each numbered figure also has its own Experiment instruction. The numbered figures' stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
 
 ## Build stage
 

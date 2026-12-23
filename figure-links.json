@@ -96,16 +96,25 @@
       "chapter": 7,
       "figure": "7.1",
       "modelId": "fig-7.1",
-      "modelPath": "figure-labs/07.1-series-rlc-network/index.html",
+      "modelPath": "figure-labs/07.1-kvl-kcl/index.html",
+      "title": "KVL and KCL",
+      "defaultState": "figure",
+      "image": "chapters/07-electrical-and-electromechanical-plants/figures/kvl-kcl.svg"
+    },
+    {
+      "chapter": 7,
+      "figure": "7.2",
+      "modelId": "fig-7.2",
+      "modelPath": "figure-labs/07.2-series-rlc-network/index.html",
       "title": "Series RLC network",
       "defaultState": "figure",
       "image": "chapters/07-electrical-and-electromechanical-plants/figures/series-rlc-network.svg"
     },
     {
       "chapter": 7,
-      "figure": "7.2",
-      "modelId": "fig-7.2",
-      "modelPath": "figure-labs/07.2-dc-motor/index.html",
+      "figure": "7.3",
+      "modelId": "fig-7.3",
+      "modelPath": "figure-labs/07.3-dc-motor/index.html",
       "title": "DC motor",
       "defaultState": "figure",
       "image": "chapters/07-electrical-and-electromechanical-plants/figures/dc-motor.svg"

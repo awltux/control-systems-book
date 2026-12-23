@@ -23,9 +23,10 @@ table, wording, or exercise was copied.
 ## Planned and built
 
 - Chapter package: `brief.md`, `chapter.md`, `answers.md`, `reader-test.md`, this
-  review, and two original SVG figures.
-- Figure 7.1 — series RLC network, with Experiment 07.1.
-- Figure 7.2 — DC motor, with Experiment 07.2.
+  review, and three original SVG figures.
+- Figure 7.1 — KVL and KCL, with Experiment 07.1.
+- Figure 7.2 — series RLC network, with Experiment 07.2.
+- Figure 7.3 — DC motor, with Experiment 07.3.
 - Nine exercises spanning concept, calculate, diagnose, design, and applied work.
 - Part II manifest entry, draft answers appendix entry, figure-registry entries,
   and reader-facing counts.
@@ -56,14 +57,16 @@ table, wording, or exercise was copied.
 
 ## Checks performed
 
-- New lab tests: **18 passed** (8 for Experiment 07.1 and 10 for Experiment 07.2).
-- Full learner suite: **221 tests passed**, **0 failed**.
+- New lab tests: **27 passed** (9 for Experiment 07.1, 8 for Experiment 07.2, and
+  10 for Experiment 07.3).
+- Full learner suite: **230 tests passed**, **0 failed**.
 - Book build: `python tools/build.py` passed with **203 pages** and **10 outline
-  entries**. Chapter 7 starts at page 114, Figure 7.1 is on page 116, Figure 7.2
-  is on page 119, Chapter 12 starts at page 127, and Appendix G starts at page 156.
-- Figure registry: **13 entries**; generated HTML contains **27 figure-experiment
+  entries**. Chapter 7 starts at page 114, Figure 7.1 is on page 115, Figure 7.2
+  is on page 117, and Figure 7.3 is on page 119. Chapter 12 starts at page 127,
+  and Appendix G starts at page 156.
+- Figure registry: **14 entries**; generated HTML contains **29 figure-experiment
   links** (two per numbered figure plus the Chapter 3 opening-sketch link).
-- Browser checks: both experiments opened from `file://`; no console exceptions;
+- Browser checks: all three experiments opened from `file://`; no console exceptions;
   no horizontal overflow at 320, 360, or 390 CSS px; readouts and pin controls
   present; the pinned-panel layout is present.
 - Visual checks: both figures and lab panels were rendered and inspected. The
@@ -95,7 +98,7 @@ remain open; this record cannot substitute for them.
   noise, backlash, actuator limits, and controller action. These are stated
   limits, not omissions to repair in this pilot.
 - The motor's load torque and voltage are both applied as steps from rest in
-  Experiment 07.2. The page labels this as a two-input step test; the voltage
+  Experiment 07.3. The page labels this as a two-input step test; the voltage
   case can be isolated by setting load torque to zero.
 
 ### Opportunity
@@ -115,7 +118,7 @@ remain open; this record cannot substitute for them.
   schematic, the capture of `K_t`/`K_e`, and the transition from Chapter 5.
 - Target-reader test: run `reader-test.md` with at least five readers and record
   unaided and assisted results. No reader test has been run.
-- Book owner: decide whether the two figure labs remain unnumbered exploratory
+- Book owner: decide whether the three figure labs remain unnumbered exploratory
   experiments or later gain a companion module. No decision is assumed here.
 - Chapter 6 remains unimplemented. Chapter 7 is valid at its stated prerequisites;
   Chapter 12 still lacks Chapter 8.
@@ -139,7 +142,7 @@ remain open; this record cannot substitute for them.
 KVL/KCL, impedance, RLC and motor transfer functions, load and measurement
 scaling, without turning into a controller or second-order performance chapter.
 
-**Do.** Built the Chapter 7 package, two labs, and integration. Ran the model,
+**Do.** Built the Chapter 7 package, three labs, and integration. Ran the model,
 page, full-suite, build, figure-link, and narrow-viewport checks.
 
 **Study.** All implemented checks passed. The main content risk remains the
@@ -154,6 +157,6 @@ this internal record.
 
 ## Reader-facing disclosure
 
-Chapter 7 is a pilot draft. It uses one optional mentor prompt and two optional
+Chapter 7 is a pilot draft. It uses one optional mentor prompt and three optional
 offline experiments, not a scored practice app. The chapter's static text,
 answers, and figures work without AI or a network connection.
