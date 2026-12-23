@@ -22,7 +22,7 @@ Chapter 1 is the no-prerequisite entry point, Chapter 2 requires Chapter 1, and 
 
 The first learner-facing practice application is maintained separately. The shared outer workspace README explains how to reach it and which `AGENTS.md` applies.
 
-The seven figures in Chapters 1, 2, 3, and 12 link to optional offline **figure experiments** in the learner workspace. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. In the HTML edition, the link on each figure and its experiment instruction opens the experiment in a new tab. Their stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
+The seven numbered figures in Chapters 1, 2, 3, and 12 link to optional offline **figure experiments** in the learner workspace; the Chapter 3 opening sketch also links to Experiment 3.1. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. In the HTML edition, the link on each figure opens the experiment in a new tab; each numbered figure also has its own Experiment instruction. The numbered figures' stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
 
 ## Build stage
 
@@ -62,7 +62,7 @@ Chapter pilots live under `chapters/NN-slug/`:
 - `reader-test.md` — the target-reader test protocol and any recorded results.
 - `figures/` — original figures for the chapter.
 
-The book root also contains [`figure-links.json`](figure-links.json), which maps figures to their optional experiments and records the future public base URL. Chapters 1, 2, 3, and 12 are the current pilots for that pattern.
+The book root also contains [`figure-links.json`](figure-links.json), which maps the numbered figures to their optional experiments and records the future public base URL. Chapters 1, 2, 3, and 12 are the current pilots for that pattern.
 
 The current pilots are [Chapter 1](chapters/01-why-control-matters/), [Chapter 2](chapters/02-the-control-design-cycle/), [Chapter 3](chapters/03-systems-signals-and-feedback/), and [Chapter 12](chapters/12-first-order-dynamics/).
 

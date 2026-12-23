@@ -61,6 +61,7 @@ This chapter prepares the reader for Chapter 4's treatment of change and accumul
 
 | Asset | Origin and rights |
 |---|---|
+| Opening sketch — “too many temperatures” | Original diagnostic drawing for this project; no source tracing, crop, or restyling. |
 | Figure 3.1 — motor loop and signals | Original drawing for this project; no source tracing, crop, or restyling. |
 | Figure 3.2 — feedback and feedforward | Original drawing for this project; no source tracing, crop, or restyling. |
 | Signal-role and fault tables | Original wording and organization; source concepts cited in the chapter. |

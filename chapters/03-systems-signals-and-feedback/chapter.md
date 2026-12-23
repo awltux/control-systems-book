@@ -6,7 +6,11 @@
 
 ## The diagram with too many temperatures
 
-A greenhouse team has drawn the loop from Chapter 1. The crop-zone air goes to a temperature sensor; the sensor goes to a thermostat; the thermostat drives a heater; the heater warms the greenhouse; a temperature reading goes back to the thermostat. Every arrow in the sketch is labelled “temperature.”
+A greenhouse team has drawn the loop from Chapter 1; the result is the opening sketch below. The crop-zone air goes to a temperature sensor; the sensor goes to a thermostat; the thermostat drives a heater; the heater warms the greenhouse; a temperature reading goes back to the thermostat. Every arrow in the sketch is labelled “temperature.”
+
+[![Opening sketch: a four-box greenhouse loop from air to sensor to thermostat to heater and back, with every arrow labelled temperature.](figures/opening-sketch-too-many-temperatures.svg)](../../../control-systems-lab/figure-labs/03.1-loop-signals/index.html)
+
+*Opening sketch. The team's redrawing of the Chapter 1 loop labels every arrow “temperature.” It cannot show which quantity is the physical output, which is the measurement, what is compared, or where a command, disturbance, noise, or actuator fault enters. Compare it with the labelled motor loop and the fault and time views in Experiment 3.1.*
 
 The picture contains the right boxes, but it cannot answer the questions that matter. Is the sensor reading the same quantity as the crop-zone air? What is the controller comparing? Where does a door opening enter? Where does electrical noise enter? Why does a thermostat with a biased sensor behave differently from one with a noisy sensor? The diagram has mixed a physical variable, a measurement, a command, and a disturbance into one word.
 
