@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" font-family="Segoe UI, Arial, sans-serif" role="img" aria-labelledby="accumulation-banner-title accumulation-banner-desc">
+  <title id="accumulation-banner-title">The rectangle area is the volume change for a net flow</title>
+  <desc id="accumulation-banner-desc">Two small graphs of net flow q net against time. On the left, a positive net flow is shown as a rectangle above the zero line; its height is q net, its width is delta t, and its area is a positive volume added. On the right, a negative net flow is shown as a rectangle below the zero line; its height is q net, its width is delta t, and its area is a negative volume removed. Each rectangle area approximates delta V equals q net times delta t, treating net flow as constant over the interval.</desc>
+  <rect x="0" y="0" width="900" height="240" fill="#fffdf8"/>
+  <text x="24" y="28" font-size="26" font-weight="700" fill="#0d4d45">The rectangle area is ΔV ≈ q_net Δt</text>
+
+  <text x="50" y="55" font-size="21" font-weight="700" fill="#0d7067">q_net &gt; 0: volume added</text>
+  <rect x="40" y="64" width="390" height="126" fill="#fffdf8" stroke="#d9d0be" stroke-width="1.2"/>
+  <line x1="40" y1="130" x2="430" y2="130" stroke="#8a7d65" stroke-width="1.1"/>
+  <line x1="40" y1="64" x2="40" y2="190" stroke="#8a7d65" stroke-width="1.2"/>
+  <text x="28" y="80" font-size="18" fill="#39424d">q_net</text>
+  <text x="420" y="122" font-size="18" text-anchor="end" fill="#39424d">t</text>
+  <rect x="140" y="85" width="140" height="45" fill="#e2f1ed" stroke="#0d7067" stroke-width="1.8"/>
+  <text x="210" y="113" font-size="20" font-weight="700" text-anchor="middle" fill="#0d7067">q_net</text>
+  <line x1="140" y1="150" x2="280" y2="150" stroke="#0d7067" stroke-width="1.4"/>
+  <line x1="140" y1="145" x2="140" y2="155" stroke="#0d7067" stroke-width="1.4"/>
+  <line x1="280" y1="145" x2="280" y2="155" stroke="#0d7067" stroke-width="1.4"/>
+  <text x="210" y="172" font-size="20" font-weight="700" text-anchor="middle" fill="#0d7067">Δt</text>
+
+  <text x="480" y="55" font-size="21" font-weight="700" fill="#b6492e">q_net &lt; 0: volume removed</text>
+  <rect x="470" y="64" width="390" height="126" fill="#fffdf8" stroke="#d9d0be" stroke-width="1.2"/>
+  <line x1="470" y1="130" x2="860" y2="130" stroke="#8a7d65" stroke-width="1.1"/>
+  <line x1="470" y1="64" x2="470" y2="190" stroke="#8a7d65" stroke-width="1.2"/>
+  <text x="458" y="80" font-size="18" fill="#39424d">q_net</text>
+  <text x="850" y="122" font-size="18" text-anchor="end" fill="#39424d">t</text>
+  <rect x="570" y="130" width="140" height="45" fill="#fbe9e2" stroke="#b6492e" stroke-width="1.8"/>
+  <text x="640" y="158" font-size="20" font-weight="700" text-anchor="middle" fill="#b6492e">q_net</text>
+  <line x1="570" y1="110" x2="710" y2="110" stroke="#b6492e" stroke-width="1.4"/>
+  <line x1="570" y1="105" x2="570" y2="115" stroke="#b6492e" stroke-width="1.4"/>
+  <line x1="710" y1="105" x2="710" y2="115" stroke="#b6492e" stroke-width="1.4"/>
+  <text x="640" y="100" font-size="20" font-weight="700" text-anchor="middle" fill="#b6492e">Δt</text>
+</svg>

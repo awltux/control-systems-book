@@ -66,8 +66,9 @@ rather than resolving it.
 - `brief.md`, `chapter.md`, `answers.md`, this review record, and
   `reader-test.md`.
 - Two original numbered SVG figures: Figure 4.1 (tank balance and default
-  response) and Figure 4.2 (heater balance and default response). An unnumbered
-  rate-sign banner was added later beside the definition of $dh/dt$.
+  response) and Figure 4.2 (heater balance and default response). Two unnumbered
+  banners were added later: the rate-sign banner beside the definition of
+  $dh/dt$, and the accumulation-rectangle banner beside the area explanation.
 - `figure-labs/04.1-tank-balance/` and
   `figure-labs/04.2-heater-balance/`: deterministic UMD models, shared-UI
   interfaces, specifications, and Node tests.
@@ -85,11 +86,13 @@ rather than resolving it.
   2.2–2.3, and Sundaram's ECE 380 notes chapter 1 were used for the variable,
   parameter, state, input, output, balance, and linear-system vocabulary. No
   source figure, table, wording, or exercise was copied. The tank and heater
-  examples, figures, banner, labs, exercises, and AI audit are original.
+  examples, figures, banners, labs, exercises, and AI audit are original.
 - **Prerequisite and scope check.** No calculus rule, Laplace transform,
   transfer function, exponential solution, time constant, or controller/tuning
   method is used. The chapter introduces rate notation as a slope, uses finite
-  differences and a 0.5 s Euler step, and forward-links to Chapters 5 and 12.
+  differences and a 0.5 s Euler step, and forward-links to Chapters 5 and 12. An
+  optional note identifies the accumulation as an integral, but no integration
+  rule is required to use the rectangle, sign, or units.
 - **Arithmetic and unit check.** The tank balance has m³/s on both sides; the
   heater balance has W on both sides. The opening tank numbers give
   $q_{out}=2\ \text{L/s}$, net $6\ \text{L/s}$, rate $3\ \text{mm/s}$, and
@@ -117,13 +120,16 @@ rather than resolving it.
 - **Figure check.** Both numbered figures were rendered from the default lab
   models and inspected at native size and in the 6 × 9 in build. Text was enlarged
   to the book's figure scale, labels were checked for overlaps, and the PDF pages
-  were inspected. Figure 4.1 is on page 69, the rate-sign banner on page 73, and
-  Figure 4.2 on page 78. The figures and banner use `<title>`, `<desc>`, and alt
-  text. The banner shows a positive tangent slope on the left and a negative
-  tangent slope on the right; it is a static explanatory graphic, not a new
-  numbered figure or a measured response. The tank/heater graphics and time plots
-  are illustrative model output, not measured data. A final print proof remains a
-  production check.
+  were inspected. Figure 4.1 is on page 69, the rate-sign banner on page 73, the
+  accumulation-rectangle banner on page 74, and Figure 4.2 on page 79. The
+  figures and banners use `<title>`, `<desc>`, and alt text. The rate-sign banner
+  shows a positive tangent slope on the left and a negative tangent slope on the
+  right. The accumulation banner shows a positive rectangle above the zero line
+  for volume added and a negative rectangle below it for volume removed, with the
+  height $q_{net}$ and width $\Delta t$ labelled. Both are static explanatory
+  graphics, not new numbered figures or measured responses. The tank/heater
+  graphics and time plots are illustrative model output, not measured data. A
+  final print proof remains a production check.
 - **Lab tests.** The two Chapter 4 model test files passed **13 + 14 = 27**
   checks. The full learner-workspace suite passed **201 tests**. The tests cover model
   identity/defaults, equilibrium, rate and net-flow signs, area-related initial
@@ -139,10 +145,10 @@ rather than resolving it.
   plus the Chapter 3 opening-sketch link. The banner is unlinked and has no
   figure-lab entry. The current links use workspace-relative paths;
   `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **167 pages**, a
+- **Build check.** `python tools/build.py` passed with **168 pages**, a
   432 × 648 pt page box (6 × 9 in), eight outline entries, Chapter 4 starting at
-  page 68, Chapter 5 at page 90, and Chapter 12 at page 108. The Chapter 4 answers
-  are in Appendix G at page 125. Generated files are ignored.
+  page 68, Chapter 5 at page 91, and Chapter 12 at page 109. The Chapter 4 answers
+  are in Appendix G at page 126. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -157,10 +163,12 @@ contradiction in the tank/heater examples and no failed lab or build check.
 **Known production note.** Figure 4.1 starts at the top of page 69, leaving
 unused space at the foot of page 68. This is a pilot layout artifact, not a
 content error; a later production pass may move or resize the figure. The
-Chapter 3 opening sketch, the eleven numbered figures, and the rate-sign banner
-remain in place. The banner follows the definition of $dh/dt$ and starts at the
-top of page 73 after the definition paragraph at the foot of page 72; it is an
-unnumbered explanatory banner, not a linked figure experiment.
+Chapter 3 opening sketch, the eleven numbered figures, and both unnumbered
+banners remain in place. The rate-sign banner follows the definition of $dh/dt$
+and starts at the top of page 73 after the definition paragraph at the foot of
+page 72. The accumulation banner starts at the top of page 74 beside the area
+explanation and immediately before the optional integral-form note. Neither
+banner is a linked figure experiment.
 
 **Post-review enhancement — rate-sign banner.** At the book owner's request after
 this review, an unnumbered two-panel SVG banner was added immediately after the
@@ -169,8 +177,22 @@ rising curve with $dh/dt>0$ on the left and a falling curve with $dh/dt<0$ on th
 right; both have a marked point and dashed tangent. The image has alt text and a
 caption, and the chapter brief records it as an original asset. It is not a
 numbered figure, does not link to a lab, and does not change the two-experiment
-scope. The build remains 167 pages with no change to chapter positions. No
-quality gate is marked passed by this addition.
+scope. At the time of the rate-sign addition the build remained 167 pages with no
+change to chapter positions; the later accumulation banner produced the current
+168-page build. No quality gate is marked passed by this addition.
+
+**Post-review enhancement — accumulation-rectangle banner.** At the book owner's
+request after the rate-sign banner, an unnumbered two-panel SVG banner was added
+beside the rectangle-area explanation. The left panel shows a positive net flow
+as a rectangle above the zero line and labels the volume added; the right shows a
+negative net flow below the line and labels the volume removed. Both panels
+label the rectangle height $q_{net}$ and width $\Delta t$. The adjacent text now
+also states that the accumulation is an integration formula,
+$dV=q_{net}\,dt$ and $\Delta V=\int q_{net}\,dt$, with the rectangle as the
+small-interval approximation. The chapter brief records the banner as an original
+asset. It is not a numbered figure, does not link to a lab, and does not change
+the two-experiment scope. The build is 168 pages; no quality gate is marked
+passed by this addition.
 
 **Findings still open.**
 

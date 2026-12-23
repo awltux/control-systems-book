@@ -69,7 +69,9 @@ first-order response.
 - **Mathematical on-ramp:** rate notation $dh/dt$ is introduced as “the slope of
   $h$ against time at an instant.” A step uses
   $h_{next}=h+\Delta t(q_{in}-k h)/A$. No symbolic differentiation, exponential
-  solution, Laplace transform, or time constant is required.
+  solution, Laplace transform, or time constant is required. An optional note
+  identifies the accumulation as the integral of net flow; no integration rule
+  is required to use the rectangle, sign, or units.
 - **Figure 4.1 — Tank balance:** an original two-panel schematic and default
   response, showing the linear leak, initial slope, and equilibrium $0.40\ \text{m}$.
   It links to optional Experiment 4.1.
@@ -82,6 +84,12 @@ first-order response.
   on the left and a negative tangent slope on the right, with the labels
   $dh/dt>0$ and $dh/dt<0$. It is a static explanatory graphic, not a numbered
   figure or a scored experiment.
+- **Accumulation banner (unnumbered):** an original two-panel q-net-versus-time
+  banner inserted beside the rectangle-area explanation. It shows the rectangle
+  height $q_{net}$ and width $\Delta t$ above and below the zero line, with a
+  positive area for volume added and a negative area for volume removed. The
+  adjacent note identifies the same accumulation as an integration formula. It
+  is a static explanatory graphic, not a numbered figure or a scored experiment.
 - **Figure experiments:** 04.1 varies tank area, inflow, leak coefficient, initial
   level, and a time marker; 04.2 varies heater power, loss coefficient, thermal
   mass, initial temperature, and a time marker. Both are deterministic, offline,
@@ -133,8 +141,8 @@ first-order response.
   temperature; a model that is linear in a deviation is linear in absolute
   temperature; area under any graph has the same units; and a small time step makes
   a simulation exact.
-- **Accessibility:** figures and the rate-sign banner use text labels as well as
-  colour and have alt text; the labs use keyboard controls, visible readouts,
+- **Accessibility:** figures and the two unnumbered banners use text labels as
+  well as colour and have alt text; the labs use keyboard controls, visible readouts,
   live text summaries, and pin/unpin buttons with `aria-pressed`. Equations are
   accompanied by word balances and unit checks.
 
@@ -149,9 +157,10 @@ first-order response.
 - **Supplementary sources:** none needed for this draft. The linear leak and
   lumped thermal capacity are deliberately simplified local models; real
   hydraulic and thermal examples are revisited in later plant-modelling chapters.
-- **Originality:** the tank and heater examples, the two figures, the rate-sign
-  banner, the two labs, the exercises, the AI audit, and the explanations are
-  original. No source figure, table, wording, or exercise is copied.
+- **Originality:** the tank and heater examples, the two figures, the two
+  unnumbered banners, the two labs, the exercises, the AI audit, and the
+  explanations are original. No source figure, table, wording, or exercise is
+  copied.
 - **Technical risk:** a tank leak is often nonlinear and a real heater has
   distributed, radiative, and delayed effects. The chapter uses a linear leak as
   a local model and states the limit; it does not claim the model is universally
@@ -174,6 +183,7 @@ first-order response.
 | Figure 4.1 — tank balance and default response | Original drawing for this project; no source tracing, crop, or restyling. |
 | Figure 4.2 — heater balance and default response | Original drawing for this project; no source tracing, crop, or restyling. |
 | Rate-sign banner (unnumbered) | Original drawing for this project; no source tracing, crop, or restyling. |
+| Accumulation-rectangle banner (unnumbered) | Original drawing for this project; no source tracing, crop, or restyling. |
 | Balance equations, examples, exercises, and constructed AI audit | Original wording and organization; source concepts cited in the chapter. |
 | Labs 04.1 and 04.2 | Original deterministic models, SVG diagrams, interfaces, and tests. |
 
