@@ -16,7 +16,7 @@
 <line x1="171.93333333334" y1="118.3333333334" x2="171.93333333334" y2="199.0" stroke="#596371" stroke-width="1" stroke-dasharray="3 4"/>
 <line x1="171.93333333334" y1="118.3333333334" x2="180" y2="118.3333333334" stroke="#596371" stroke-width="1" stroke-dasharray="3 4"/>
 <circle cx="171.93333333334" cy="118.3333333334" r="5" fill="#08524b"/>
-<text x="180.93333333334" y="110.3333333334" font-size="18" font-weight="700" text-anchor="start" fill="#08524b">s</text>
+<text x="180.93333333334" y="143.3333333334" font-size="18" font-weight="700" text-anchor="start" fill="#08524b">s</text>
 <text x="165.93333333334" y="219.0" font-size="14" font-weight="400" text-anchor="end" fill="#39424d">σ = −0.2</text>
 <text x="170" y="109.0" font-size="14" font-weight="400" text-anchor="end" fill="#39424d">ω = 2.0</text>
 <text x="110" y="310" font-size="13" font-weight="700" text-anchor="start" fill="#08524b">σ &lt; 0: decay</text>
