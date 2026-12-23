@@ -133,9 +133,9 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 26 links for the thirteen numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **189 pages**, a
-  432 × 648 pt page box (6 × 9 in), nine outline entries, Chapter 5 starting at
-  page 92, Chapter 12 at page 125, and Appendix G at page 142. Figure 5.1 is on
+- **Build check.** `python tools/build.py` passed with **201 pages**, a
+  432 × 648 pt page box (6 × 9 in), ten outline entries, Chapter 5 starting at
+  page 92, Chapter 12 at page 125, and Appendix G at page 154. Figure 5.1 is on
   page 93 and Figure 5.2 on page 104. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
@@ -216,12 +216,12 @@ by $s$, initial conditions become separate terms, and a table of standard pairs
 supplies the transform results without evaluating the defining integral. The
 chapter brief records this motivation. No quality gate is marked passed.
 
-**Post-review clarification — linearity box.** At the owner's request, the
-linearity rule was placed in a boxed aside. The box now states that $a$ and $b$
-are constants that do not depend on time or $s$, that $f(t)$ and $g(t)$ are two
-time-domain signals with transforms $F(s)$ and $G(s)$, and that $g(t)$ need not be
-related to $f(t)$. It explains that the rule lets known table entries be added
-and scaled. No quality gate is marked passed.
+**Owner revision — linearity presentation.** The current working draft presents
+the linearity rule as an ordinary bold paragraph rather than a boxed aside. It
+still states that $a$ and $b$ are constants that do not depend on time or $s$,
+that $f(t)$ and $g(t)$ are two time-domain signals with transforms $F(s)$ and
+$G(s)$, and that $g(t)$ need not be related to $f(t)$. This owner edit is
+preserved. No quality gate is marked passed.
 
 **Post-review transformation step — derivative example.** At the owner's request,
 the worked example after “transforming both sides gives” now shows the direct

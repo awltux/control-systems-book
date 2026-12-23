@@ -29,7 +29,7 @@ The thirteen numbered figures in Chapters 1, 2, 3, 4, 5, 7, and 12 link to optio
 
 ## Build stage
 
-The pilot edition can be built as one HTML file and one PDF from the chapter packages. The build is configured by [book/book.json](book/book.json) and the pilot note in [book/front/pilot-note.md](book/front/pilot-note.md). It contains only Chapters 1, 2, 3, 4, 5, 7, and 12; it is not the complete 37-chapter book.
+The pilot edition can be built as one HTML file and one PDF from the chapter packages. The build is configured by [book/book.json](book/book.json) and the pilot note in [book/front/pilot-note.md](book/front/pilot-note.md). It contains only Chapters 1, 2, 3, 4, 5, 7, and 12, Appendix B (Laplace and z-transform tables), and Appendix G (draft answers); it is not the complete 37-chapter book.
 
 Requirements:
 
@@ -50,7 +50,7 @@ The stage writes:
 - `book.html` — the static HTML edition with rendered MathML, contents, and reading links;
 - `book.pdf` — a 6 × 9 in PDF with contents page numbers, page folios from the Contents onward, and a chapter-level outline.
 
-The build reads `chapter.md` and the configured answers appendix from the chapter packages. It deliberately excludes chapter briefs, reviews, reader-test records, source PDFs, and source summaries. The generated files are build artifacts and are ignored by Git. The final KDP no-links interior and index pass is not part of this pilot build.
+The build reads `chapter.md`, the configured appendices, and the configured answers sources from the chapter packages. It deliberately excludes chapter briefs, reviews, reader-test records, source PDFs, and source summaries. The generated files are build artifacts and are ignored by Git. The final KDP no-links interior and index pass is not part of this pilot build.
 
 The manifest records no author or publisher because none has been supplied; those fields are omitted rather than invented. The ISBN is “To be assigned at print” and the draft trim is 6 × 9 in. The manifest's `trim` field drives the print page size; the current layout uses 0.75 in margins.
 

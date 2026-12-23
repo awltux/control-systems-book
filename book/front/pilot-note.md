@@ -14,7 +14,7 @@ This is not the complete 37-chapter book; the remaining chapters and planned app
 
 Chapters 1, 2, 3, 4, 5, and 7 still need independent technical/learning review and reader testing; Chapter 12 has independent technical review confirmed but reader testing pending. Treat this build as a review copy, not as a finished edition.
 
-Draft answers are in Appendix G; authoring records, reference PDFs, and source summaries are excluded.
+Laplace and z-transform tables are in Appendix B; draft answers are in Appendix G. Authoring records, reference PDFs, and source summaries are excluded.
 
 The figure experiments for Chapters 1, 2, 3, 4, 5, 7, and 12 run in the companion learner workspace; their links use a shared path, while public URLs and QR codes are pending. The book works without them or AI.
 

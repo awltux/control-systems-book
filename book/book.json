@@ -85,6 +85,18 @@
   ],
   "appendices": [
     {
+      "letter": "B",
+      "title": "Laplace and z-transform tables",
+      "heading": "Appendix B. Laplace and z-transform tables",
+      "toc": "B. Laplace and z-transform tables",
+      "sources": [
+        {
+          "file": "appendices/laplace-z-tables.md",
+          "heading": "Using the tables"
+        }
+      ]
+    },
+    {
       "letter": "G",
       "title": "Answers to the pilot chapters",
       "heading": "Appendix G. Answers to the pilot chapters",
