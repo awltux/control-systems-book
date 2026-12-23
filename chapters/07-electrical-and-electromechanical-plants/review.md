@@ -91,6 +91,9 @@ regenerated, and the caption now describes the nonzero sides.
 resistor labels are now $R_1$, $R_2$, and $R_3$, and the resistor-voltage
 variables are written as $V_{R1}$, $V_{R2}$, and $V_{R3}$ with $V_s$ for the
 source. The static figure and the lab controls/readouts use the same notation.
+The SVG subscript implementation was then changed from accumulated `dy` offsets to
+`baseline-shift`, so each subscript returns to the baseline and later variables no
+longer drift downward. The static figure was regenerated after that correction.
 
 ## Findings
 
