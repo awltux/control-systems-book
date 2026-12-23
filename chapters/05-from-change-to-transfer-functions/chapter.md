@@ -402,6 +402,21 @@ A transfer function is **proper** when the degree of its numerator is no greater
 than the degree of its denominator. It is **strictly proper** when the numerator
 degree is smaller. It is **improper** when the numerator degree is larger.
 
+Examples make the degree comparison concrete:
+
+| Class | Example transfer function | Degree check |
+|---|---|---|
+| Proper but not strictly proper | $G(s)=\dfrac{s+3}{s+2}$ | $\deg(N)=1$, $\deg(D)=1$ |
+| Strictly proper | $G(s)=\dfrac{1}{s+1}$ | $\deg(N)=0$, $\deg(D)=1$ |
+| Improper | $G(s)=\dfrac{s^{2}+2}{s+1}$ | $\deg(N)=2$, $\deg(D)=1$ |
+
+The first example is proper because the numerator degree is not greater than the
+denominator degree, but it is not strictly proper because the degrees are equal.
+The second is strictly proper because its numerator degree is smaller. The third
+is improper because its numerator degree is larger. An improper example can also
+be a polynomial such as $G(s)=s+1$, which is a differentiator plus a gain; the
+table uses a ratio with unequal degrees to make the comparison visible.
+
 The tank and RC transfer functions are strictly proper because their numerators
 are constants and their denominators are linear in $s$. An improper transfer
 function can describe a differentiator or an algebraic feedthrough, but it is

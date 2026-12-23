@@ -245,6 +245,13 @@ new one, and notes that this numerator is a nonzero constant, so the transfer
 function has no finite zero. The later derivation refers back to the definition.
 No quality gate is marked passed.
 
+**Post-review examples — properness.** The proper/strictly-proper/improper section
+now has a three-row example table: $(s+3)/(s+2)$ for proper but not strictly
+proper, $1/(s+1)$ for strictly proper, and $(s^{2}+2)/(s+1)$ for improper. Each
+row states the numerator and denominator degrees. The following paragraph explains
+the degree comparison and also gives the polynomial example $s+1$ as an improper
+differentiator-plus-gain. No quality gate is marked passed.
+
 **Findings still open.**
 
 - No independent human technical or learning review.
