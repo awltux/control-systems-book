@@ -77,10 +77,11 @@ $$
 \phi=\arg z.
 $$
 
-Here **arg** is short for *argument*. The notation $\arg z$ means “the
-argument of $z$”: the angle from the positive Re axis to the vector, measured
-with counterclockwise as positive. It is a function value, not a product of the
-letters $a$, $r$, and $g$. For example, $\arg(3+2j)\approx33.7^\circ$.
+> Here **arg** is short for *argument*. The notation
+> $\arg z$ means “the argument of $z$”: the angle from the positive Re axis to
+> the vector, measured with counterclockwise as positive. It is a function
+> value, not a product of the letters $a$, $r$, and $g$. For example,
+> $\arg(3+2j)\approx33.7^\circ$.
 
 The same number can be written in **polar form** as
 

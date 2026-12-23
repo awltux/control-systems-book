@@ -175,7 +175,8 @@ interaction behaviour changed, and no quality gate is marked passed by this
 enhancement.
 
 **Post-review clarification — arg notation.** At the owner's request, the
-complex-plane section now states that **arg** is short for *argument*, that
+complex-plane section now puts its explanation in a boxed aside and states that
+**arg** is short for *argument*, that
 $\arg z$ is the angle from the positive Re axis with counterclockwise positive,
 and that it is a function value rather than a product of the letters $a$, $r$,
 and $g$. The default example $\arg(3+2j)\approx33.7^\circ$ is included. No
