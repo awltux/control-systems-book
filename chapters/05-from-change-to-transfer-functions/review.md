@@ -181,6 +181,15 @@ and that it is a function value rather than a product of the letters $a$, $r$,
 and $g$. The default example $\arg(3+2j)\approx33.7^\circ$ is included. No
 mathematical result or quality-gate claim changed.
 
+**Post-review explanation — polar shorthand.** At the owner's request, a boxed
+aside was added after the polar/rectangular comparison. It gives Euler's formula
+$e^{j\phi}=\cos\phi+j\sin\phi$, identifies $e^{j\phi}$ as the unit vector at
+angle $\phi$, scales it by the positive real magnitude $|z|$, and concludes
+$z=|z|(\cos\phi+j\sin\phi)=|z|e^{j\phi}$. The box states that the exponential is
+compact notation for the same magnitude-and-phase pair, not a new physical
+quantity. The chapter brief now records the boxed on-ramp. No quality gate is
+marked passed.
+
 **Findings still open.**
 
 - No independent human technical or learning review.

@@ -61,9 +61,10 @@ first-order time-constant treatment.
   poles, zeros, DC gain, and units; impulse and step responses; direct
   simulation; limits.
 - **Mathematical on-ramp:** $j^2=-1$, rectangular/polar forms, magnitude and
-  phase; the table entries for an impulse, a step, and $e^{-at}$; the derivative
-  property with an initial condition; and simple first-order inversion. No
-  integration rules or general partial fractions are required.
+  phase, and a boxed explanation of why the polar form is written as
+  $|z|e^{j\phi}$; the table entries for an impulse, a step, and $e^{-at}$; the
+  derivative property with an initial condition; and simple first-order
+  inversion. No integration rules or general partial fractions are required.
 - **Figure 5.1 — Complex numbers: magnitude and phase:** an original complex-plane
   figure with a sample vector $z=3+2j$, dashed real/imaginary projections $a$ and
   $b$, length $|z|$, phase arc $\phi$, rotation $jz=-2+3j$, conjugate

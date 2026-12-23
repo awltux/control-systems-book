@@ -92,6 +92,15 @@ or as the shorthand $z=|z|e^{j\phi}$. The two forms contain the same
 information: rectangular form gives the horizontal and vertical components;
 polar form gives the size and angle.
 
+> **Why the shorthand works.** The polar form is
+> $z=|z|(\cos\phi+j\sin\phi)$. For an angle $\phi$, Euler's formula gives
+> $e^{j\phi}=\cos\phi+j\sin\phi$. The number $e^{j\phi}$ is the unit vector at
+> angle $\phi$: magnitude 1 and phase $\phi$. Multiplying it by the positive
+> real magnitude $|z|$ scales that vector to length $|z|$ without changing the
+> angle. Hence $z=|z|(\cos\phi+j\sin\phi)=|z|e^{j\phi}$. The exponential form
+> is compact notation for the same magnitude-and-phase pair, not an extra
+> physical quantity in this chapter.
+
 Multiplying by $j$,
 
 $$
