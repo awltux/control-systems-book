@@ -57,6 +57,24 @@
       "image": "chapters/03-systems-signals-and-feedback/figures/feedback-with-feedforward.svg"
     },
     {
+      "chapter": 4,
+      "figure": "4.1",
+      "modelId": "fig-4.1",
+      "modelPath": "figure-labs/04.1-tank-balance/index.html",
+      "title": "Tank balance",
+      "defaultState": "figure",
+      "image": "chapters/04-describing-change/figures/tank-balance.svg"
+    },
+    {
+      "chapter": 4,
+      "figure": "4.2",
+      "modelId": "fig-4.2",
+      "modelPath": "figure-labs/04.2-heater-balance/index.html",
+      "title": "Heater balance",
+      "defaultState": "figure",
+      "image": "chapters/04-describing-change/figures/heater-balance.svg"
+    },
+    {
       "chapter": 12,
       "figure": "12.1",
       "modelId": "fig-12.1",

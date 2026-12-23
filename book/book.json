@@ -6,7 +6,7 @@
   "year": 2026,
   "author": "",
   "publisher": "",
-  "scope": "Chapters 1, 2, 3, and 12 only",
+  "scope": "Chapters 1, 2, 3, 4, and 12 only",
   "status": "Internal pilot build — not for distribution",
   "rights": "No public licence has been chosen for this project. Do not redistribute this draft until the book owner sets the licence.",
   "isbn": "To be assigned at print",
@@ -41,6 +41,13 @@
           "heading": "3. Systems, Signals, and Feedback",
           "toc": "3. Systems, Signals, and Feedback",
           "file": "../chapters/03-systems-signals-and-feedback/chapter.md"
+        },
+        {
+          "number": "4",
+          "title": "Describing Change",
+          "heading": "4. Describing Change",
+          "toc": "4. Describing Change",
+          "file": "../chapters/04-describing-change/chapter.md"
         }
       ]
     },
@@ -75,6 +82,10 @@
         {
           "file": "../chapters/03-systems-signals-and-feedback/answers.md",
           "heading": "Answers — Chapter 3 Systems, Signals, and Feedback"
+        },
+        {
+          "file": "../chapters/04-describing-change/answers.md",
+          "heading": "Answers — Chapter 4 Describing Change"
         },
         {
           "file": "../chapters/12-first-order-dynamics/answers.md",
