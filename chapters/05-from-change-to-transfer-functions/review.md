@@ -216,6 +216,13 @@ by $s$, initial conditions become separate terms, and a table of standard pairs
 supplies the transform results without evaluating the defining integral. The
 chapter brief records this motivation. No quality gate is marked passed.
 
+**Post-review clarification — linearity box.** At the owner's request, the
+linearity rule was placed in a boxed aside. The box now states that $a$ and $b$
+are constants that do not depend on time or $s$, that $f(t)$ and $g(t)$ are two
+time-domain signals with transforms $F(s)$ and $G(s)$, and that $g(t)$ need not be
+related to $f(t)$. It explains that the rule lets known table entries be added
+and scaled. No quality gate is marked passed.
+
 **Findings still open.**
 
 - No independent human technical or learning review.

@@ -193,11 +193,17 @@ table and the rules for combining entries are the tools used below.
 | $e^{-at}u(t)$ | $1/(s+a)$ | a decaying exponential that starts at 1 |
 | constant $K$ for $t\ge0$ | $K/s$ | a constant input or output |
 
-The transform is **linear**: if $a$ and $b$ are constants,
-
-$$
-\mathcal{L}\{a f(t)+b g(t)\}=aF(s)+bG(s).
-$$
+> **Linearity of the transform.** The transform is **linear**: if $a$ and $b$ are
+> constants and $f(t)$ and $g(t)$ are two time-domain signals, then
+> $\mathcal{L}\{a f(t)+b g(t)\}=aF(s)+bG(s)$.
+>
+> Here $F(s)=\mathcal{L}\{f(t)\}$ and $G(s)=\mathcal{L}\{g(t)\}$. The constants
+> $a$ and $b$ are ordinary numbers that do not depend on time or $s$; they scale
+> the signals. The signal $g(t)$ is a second time-domain signal with its own
+> transform $G(s)$; it need not be related to $f(t)$. The rule says that the
+> transform of a weighted sum is the same weighted sum of the individual
+> transforms, so known table entries can be added and scaled rather than
+> transforming a whole expression from scratch.
 
 Differentiation has the operational property
 
