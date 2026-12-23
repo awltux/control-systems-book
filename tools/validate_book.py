@@ -24,6 +24,25 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_MANIFEST = ROOT / "book" / "book.json"
 
 
+def trim_dimensions(trim: str) -> tuple[float, float]:
+    """Return expected page dimensions in PDF points for a manifest trim."""
+    value = trim.strip().lower().replace("×", "x").replace(" ", "")
+    aliases = {
+        "a3": (297 / 25.4 * 72, 420 / 25.4 * 72),
+        "a4": (210 / 25.4 * 72, 297 / 25.4 * 72),
+        "a5": (148 / 25.4 * 72, 210 / 25.4 * 72),
+        "letter": (8.5 * 72, 11 * 72),
+        "legal": (8.5 * 72, 14 * 72),
+        "tabloid": (11 * 72, 17 * 72),
+    }
+    if value in aliases:
+        return aliases[value]
+    match = re.fullmatch(r"(\d+(?:\.\d+)?)x(\d+(?:\.\d+)?)", value)
+    if match:
+        return (float(match.group(1)) * 72, float(match.group(2)) * 72)
+    raise ValueError(f"unsupported trim value: {trim!r}")
+
+
 def slugify(text: str) -> str:
     text = re.sub(r"`([^`]*)`", r"\1", text)
     text = re.sub(r"!\[([^\]]*)\]\([^)]*\)", r"\1", text)
@@ -117,12 +136,39 @@ def main(argv: list[str] | None = None) -> int:
         if doc is not None:
             if doc.page_count < 1:
                 problems.append("PDF has no pages")
-            pdf_text = "".join(page.get_text() for page in doc)
+            trim = str(manifest.get("trim") or "")
+            if trim:
+                try:
+                    expected_width, expected_height = trim_dimensions(trim)
+                except ValueError:
+                    problems.append(f"manifest trim is not supported: {trim!r}")
+                else:
+                    sizes = {
+                        (round(page.rect.width, 2), round(page.rect.height, 2))
+                        for page in doc
+                    }
+                    wrong_sizes = [
+                        (width, height)
+                        for width, height in sizes
+                        if abs(width - expected_width) > 1
+                        or abs(height - expected_height) > 1
+                    ]
+                    if wrong_sizes:
+                        problems.append(
+                            f"PDF page size {sorted(wrong_sizes)} pt does not match "
+                            f"manifest trim {trim!r} "
+                            f"({expected_width:.2f} x {expected_height:.2f} pt)"
+                        )
+            pdf_text = re.sub(
+                r"\s+",
+                " ",
+                " ".join(page.get_text() for page in doc),
+            )
             title = str(manifest.get("title", ""))
             if title and title not in pdf_text:
                 problems.append("PDF text does not contain the book title")
             for heading in headings:
-                if heading not in pdf_text:
+                if re.sub(r"\s+", " ", heading) not in pdf_text:
                     problems.append(f"PDF text missing heading: {heading}")
             outline = doc.get_toc()
             if not outline:

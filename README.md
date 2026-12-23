@@ -43,11 +43,11 @@ The stage writes:
 
 - `book.md` — the compiled single-file Markdown, with LaTeX math preserved;
 - `book.html` — the static HTML edition with rendered MathML, contents, and reading links;
-- `book.pdf` — an A4 PDF with contents page numbers, page folios from the Contents onward, and a chapter-level outline.
+- `book.pdf` — a 6 × 9 in PDF with contents page numbers, page folios from the Contents onward, and a chapter-level outline.
 
 The build reads `chapter.md` and the configured answers appendix from the chapter packages. It deliberately excludes chapter briefs, reviews, reader-test records, source PDFs, and source summaries. The generated files are build artifacts and are ignored by Git. The final KDP no-links interior and index pass is not part of this pilot build.
 
-The manifest records no author or publisher because none has been supplied; those fields are omitted rather than invented. The ISBN is “To be assigned at print” and the draft page size is A4.
+The manifest records no author or publisher because none has been supplied; those fields are omitted rather than invented. The ISBN is “To be assigned at print” and the draft trim is 6 × 9 in. The manifest's `trim` field drives the print page size; the current layout uses 0.75 in margins.
 
 ## Chapter package layout
 

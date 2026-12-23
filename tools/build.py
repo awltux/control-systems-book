@@ -36,6 +36,7 @@ def main(argv: list[str] | None = None) -> int:
     output = str(manifest.get("output") or "book")
     title = str(manifest.get("title") or "Book")
     subtitle = str(manifest.get("subtitle") or "")
+    trim = str(manifest.get("trim") or "A4")
     if shutil.which("node") is None:
         print("error: Node.js is required to prepare static math rendering.", file=sys.stderr)
         return 1
@@ -75,6 +76,8 @@ def main(argv: list[str] | None = None) -> int:
         "book/book.css",
         "--math-map",
         str(math_map),
+        "--trim",
+        trim,
         "--verbose",
     ]
     if args.browser:

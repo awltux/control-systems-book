@@ -42,6 +42,35 @@ DEFAULT_HTML = ROOT / "book.html"
 DEFAULT_PDF = ROOT / "book.pdf"
 
 
+def protect_inline_math_punctuation(rendered: str) -> str:
+    """Keep trailing punctuation attached to an inline MathML span on narrow pages."""
+    return re.sub(
+        r'(<span class="math-inline">(?:(?!<span class="math-inline">).)*?</span></span>)([,.;:!?])',
+        r'<span class="math-no-break">\1\2</span>',
+        rendered,
+        flags=re.DOTALL,
+    )
+
+
+def page_size_css(trim: str) -> str:
+    """Return a CSS page-size value for a manifest trim such as ``6x9``."""
+    value = trim.strip().lower().replace("×", "x").replace(" ", "")
+    aliases = {
+        "a3": "A3",
+        "a4": "A4",
+        "a5": "A5",
+        "letter": "Letter",
+        "legal": "Legal",
+        "tabloid": "Tabloid",
+    }
+    if value in aliases:
+        return aliases[value]
+    match = re.fullmatch(r"(\d+(?:\.\d+)?)x(\d+(?:\.\d+)?)", value)
+    if match:
+        return f"{match.group(1)}in {match.group(2)}in"
+    raise ValueError(f"unsupported trim value: {trim!r}")
+
+
 DEFAULT_CSS = r"""
 :root {
   --ink: #1f2328;
@@ -240,7 +269,7 @@ sup, sub { line-height: 0; }
 
 @media print {
   @page {
-    size: A4;
+    size: __PAGE_SIZE__;
     margin: 18mm 16mm 18mm;
   }
 
@@ -533,6 +562,7 @@ def build(
     verbose: bool,
     no_links: bool = False,
     math_map: Path | None = None,
+    trim: str = "A4",
 ) -> tuple[Path, Path | None]:
     markdown_text = input_path.read_text(encoding="utf-8")
     if not markdown_text.strip():
@@ -554,11 +584,12 @@ def build(
         replacements = json.loads(math_map.read_text(encoding="utf-8"))
         for token, replacement in replacements.get("tokens", {}).items():
             rendered = rendered.replace(token, replacement)
+        rendered = protect_inline_math_punctuation(rendered)
     if no_links:
         rendered = strip_links(rendered)
 
     doc_title = title or first_h1(markdown_text) or input_path.stem
-    css = DEFAULT_CSS
+    css = DEFAULT_CSS.replace("__PAGE_SIZE__", page_size_css(trim))
     if extra_css:
         css += "\n\n/* User CSS */\n" + Path(extra_css).read_text(encoding="utf-8")
 
@@ -605,6 +636,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--book-dir", type=Path, default=ROOT / "book", help="Chapter directory used to resolve internal links")
     parser.add_argument("--css", help="Extra CSS file appended to the built-in print stylesheet")
     parser.add_argument(
+        "--trim",
+        default="A4",
+        help="Print trim in CSS terms: A4, A5, Letter, or WxH inches (default: A4)",
+    )
+    parser.add_argument(
         "--math-map",
         type=Path,
         help="JSON token-to-html map produced by tools/prepare_math.mjs",
@@ -637,6 +673,7 @@ def main(argv: list[str] | None = None) -> int:
             verbose=args.verbose,
             no_links=args.no_links,
             math_map=args.math_map.expanduser().resolve() if args.math_map else None,
+            trim=args.trim,
         )
     except Exception as exc:  # noqa: BLE001 - CLI boundary
         print(f"error: {exc}", file=sys.stderr)

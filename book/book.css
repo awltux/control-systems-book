@@ -88,6 +88,14 @@
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  text-wrap: balance;
+}
+
+main.book h1,
+main.book h2,
+main.book h3,
+main.book h4 {
+  text-wrap: balance;
 }
 
 .toc .toc-list {
@@ -118,6 +126,10 @@ main.book img {
   display: inline;
 }
 
+.math-no-break {
+  white-space: nowrap;
+}
+
 .math-display {
   display: block;
   margin: 1.1em 0;
@@ -139,6 +151,10 @@ math {
 }
 
 @media print {
+  @page {
+    margin: 0.75in;
+  }
+
   .title-page {
     break-after: page;
     page-break-after: always;
