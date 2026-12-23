@@ -38,7 +38,8 @@ algebra to a direct simulation.
 
 [![A complex-plane diagram showing a vector for 3 plus 2j, its magnitude and phase, and the rotated vector j times it.](figures/complex-plane.svg)](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html)
 
-*Figure 5.1. A complex number as a vector. The example $z=3+2j$ has magnitude
+*Figure 5.1. A complex number as a vector. The horizontal axis is Re and the
+vertical axis is Im. The example $z=3+2j$ has magnitude
 $\sqrt{13}\approx3.61$ and phase about $33.7^\circ$. Multiplying by $j$ rotates
 the vector by $90^\circ$ to $-2+3j$ without changing its magnitude. The
 rectangular and polar forms are two views of the same point.*

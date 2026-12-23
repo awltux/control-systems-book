@@ -152,6 +152,15 @@ default scale, so the dashed direct trace is difficult to see in print. The
 caption and legend state that it is the direct simulation; a production layout
 pass may increase the dash contrast or add a residual panel.
 
+**Post-review correction — Figure 5.1 axis labels.** At the owner's request after
+this review, the complex-plane axes were relabelled at their positive ends as
+**Re** (horizontal) and **Im** (vertical), with arrowheads and an origin **0**.
+The old floating “Real axis” and “Imaginary axis” labels were removed. The
+static Figure 5.1 was regenerated from the live default; the caption, lab
+specification, accessible description, and the 05.1 page test were updated to
+match. No model or interaction behaviour changed, and no quality gate is marked
+passed by this correction.
+
 **Findings still open.**
 
 - No independent human technical or learning review.
