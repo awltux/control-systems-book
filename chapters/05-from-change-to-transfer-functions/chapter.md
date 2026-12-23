@@ -277,12 +277,18 @@ $$
 > **Why the split is allowed: partial fractions and linearity.** The step from
 > $b/[s(s+a)]$ to $(b/a)/s-(b/a)/(s+a)$ is not a new transform rule. It is algebra
 > that writes one rational function as a sum of simpler fractions whose inverse
-> transforms are in the table. Suppose
-> $b/[s(s+a)]=A/s+B/(s+a)$. Multiplying by $s(s+a)$ gives
-> $b=A(s+a)+Bs=(A+B)s+Aa$. Matching the constant and $s$ terms gives $Aa=b$ and
-> $A+B=0$, so $A=b/a$ and $B=-b/a$. The inverse step then uses linearity: the
-> inverse of a sum is the sum of the inverses, so
-> $y(t)=(b/a)-(b/a)e^{-at}$.
+> transforms are in the table. Write
+>
+> $$ \frac{b}{s(s+a)}=\frac{A}{s}+\frac{B}{s+a}. $$
+>
+> Multiplying by $s(s+a)$ gives
+>
+> $$ b=A(s+a)+Bs=(A+B)s+Aa. $$
+>
+> Matching the constant and $s$ terms gives $Aa=b$ and $A+B=0$, so $A=b/a$ and
+> $B=-b/a$. The inverse step uses linearity:
+>
+> $$ y(t)=\frac{b}{a}-\frac{b}{a}e^{-at}. $$
 
 The inverse transform is
 
