@@ -93,6 +93,24 @@
       "image": "chapters/05-from-change-to-transfer-functions/figures/first-order-transfer-function.svg"
     },
     {
+      "chapter": 7,
+      "figure": "7.1",
+      "modelId": "fig-7.1",
+      "modelPath": "figure-labs/07.1-series-rlc-network/index.html",
+      "title": "Series RLC network",
+      "defaultState": "figure",
+      "image": "chapters/07-electrical-and-electromechanical-plants/figures/series-rlc-network.svg"
+    },
+    {
+      "chapter": 7,
+      "figure": "7.2",
+      "modelId": "fig-7.2",
+      "modelPath": "figure-labs/07.2-dc-motor/index.html",
+      "title": "DC motor",
+      "defaultState": "figure",
+      "image": "chapters/07-electrical-and-electromechanical-plants/figures/dc-motor.svg"
+    },
+    {
       "chapter": 12,
       "figure": "12.1",
       "modelId": "fig-12.1",

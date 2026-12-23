@@ -6,7 +6,7 @@
   "year": 2026,
   "author": "",
   "publisher": "",
-  "scope": "Chapters 1, 2, 3, 4, 5, and 12 only",
+  "scope": "Chapters 1, 2, 3, 4, 5, 7, and 12 only",
   "status": "Internal pilot build — not for distribution",
   "rights": "No public licence has been chosen for this project. Do not redistribute this draft until the book owner sets the licence.",
   "isbn": "To be assigned at print",
@@ -59,6 +59,18 @@
       ]
     },
     {
+      "title": "Part II — Models of Real Plants",
+      "chapters": [
+        {
+          "number": "7",
+          "title": "Electrical and Electromechanical Plants",
+          "heading": "7. Electrical and Electromechanical Plants",
+          "toc": "7. Electrical and Electromechanical Plants",
+          "file": "../chapters/07-electrical-and-electromechanical-plants/chapter.md"
+        }
+      ]
+    },
+    {
       "title": "Part III — Dynamics, Stability, and Feedback",
       "chapters": [
         {
@@ -97,6 +109,10 @@
         {
           "file": "../chapters/05-from-change-to-transfer-functions/answers.md",
           "heading": "Answers — Chapter 5 From Change to Transfer Functions"
+        },
+        {
+          "file": "../chapters/07-electrical-and-electromechanical-plants/answers.md",
+          "heading": "Answers — Chapter 7 Electrical and Electromechanical Plants"
         },
         {
           "file": "../chapters/12-first-order-dynamics/answers.md",
