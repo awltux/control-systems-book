@@ -133,9 +133,9 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 26 links for the thirteen numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **201 pages**, a
+- **Build check.** `python tools/build.py` passed with **202 pages**, a
   432 × 648 pt page box (6 × 9 in), ten outline entries, Chapter 5 starting at
-  page 92, Chapter 12 at page 125, and Appendix G at page 154. Figure 5.1 is on
+  page 92, Chapter 12 at page 126, and Appendix G at page 155. Figure 5.1 is on
   page 93 and Figure 5.2 on page 104. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
@@ -228,6 +228,13 @@ the worked example after “transforming both sides gives” now shows the direc
 transform $T[sY(s)-y(0)]+Y(s)=KU(s)$, then the zero-initial-condition form
 $TsY(s)+Y(s)=KU(s)$, and only then the collected result $(Ts+1)Y(s)=KU(s)$. No
 new claim or approximation was added.
+
+**Post-review explanation — partial fractions.** At the owner's request, the
+unit-step calculation now has a box explaining the split
+$b/[s(s+a)]=(b/a)/s-(b/a)/(s+a)$. The box states that the split is algebra, not a
+new transform rule: it writes one rational function as a sum of simpler table
+entries, solves for the coefficients by matching the constant and $s$ terms, and
+then uses linearity to invert the sum. No quality gate is marked passed.
 
 **Findings still open.**
 

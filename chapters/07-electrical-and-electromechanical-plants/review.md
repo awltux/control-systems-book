@@ -58,9 +58,9 @@ table, wording, or exercise was copied.
 
 - New lab tests: **18 passed** (8 for Experiment 07.1 and 10 for Experiment 07.2).
 - Full learner suite: **221 tests passed**, **0 failed**.
-- Book build: `python tools/build.py` passed with **201 pages** and **10 outline
-  entries**. Chapter 7 starts at page 112, Figure 7.1 is on page 114, Figure 7.2
-  is on page 117, Chapter 12 starts at page 125, and Appendix G starts at page 154.
+- Book build: `python tools/build.py` passed with **202 pages** and **10 outline
+  entries**. Chapter 7 starts at page 113, Figure 7.1 is on page 115, Figure 7.2
+  is on page 118, Chapter 12 starts at page 126, and Appendix G starts at page 155.
 - Figure registry: **13 entries**; generated HTML contains **27 figure-experiment
   links** (two per numbered figure plus the Chapter 3 opening-sketch link).
 - Browser checks: both experiments opened from `file://`; no console exceptions;
