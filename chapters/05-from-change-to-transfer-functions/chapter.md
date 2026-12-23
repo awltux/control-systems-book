@@ -224,7 +224,19 @@ $$
 T\frac{dy}{dt}+y=Ku,
 $$
 
-with $y(0)=0$, transforming both sides gives
+transforming both sides gives
+
+$$
+T[sY(s)-y(0)]+Y(s)=KU(s).
+$$
+
+The initial condition is $y(0)=0$. Setting it to zero gives
+
+$$
+TsY(s)+Y(s)=KU(s),
+$$
+
+and collecting the $Y(s)$ terms gives
 
 $$
 (Ts+1)Y(s)=KU(s).

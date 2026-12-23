@@ -112,13 +112,13 @@ than resolving it.
 - **Figure check.** Figure 5.1 was rendered from the default complex-plane model
   and inspected at native size and in the 6 × 9 in build; Figure 5.2 was rendered
   from the default RC model and inspected similarly. Fonts were enlarged and
-  checked for overlap. Figure 5.1 is on page 92 and Figure 5.2 on page 102. The
+  checked for overlap. Figure 5.1 is on page 93 and Figure 5.2 on page 104. The
   direct simulation lies close to the inverse-Laplace curve in Figure 5.2, as
   expected; the caption and legend distinguish them. The figures use
   `<title>`, `<desc>`, and alt text. A final print proof remains a production
   check.
 - **Lab tests.** The two Chapter 5 model test files passed **14 + 11 = 25**
-  checks. The full learner-workspace suite passed **203 tests**. Tests cover the
+  checks. The full learner-workspace suite passed **221 tests**. Tests cover the
   complex plane, axis/origin cases, projections, formula map, conjugate, the
   RC/tank models, pole/zero/properness, DC gain, step/impulse responses,
   direct-simulation agreement, mode/view switching, presets, invalid-input
@@ -129,14 +129,14 @@ than resolving it.
   Chrome at 1280 and at 320, 360, and 390 CSS px. Defaults, mode/view switches,
   selected presets, pin/unpin, and the origin case were exercised; no runtime
   exceptions or horizontal overflow occurred.
-- **HTML link check.** All 23 generated links to figure experiments have
-  `target="_blank"` and `rel="noopener"`: 22 links for the eleven numbered figures
+- **HTML link check.** All 27 generated links to figure experiments have
+  `target="_blank"` and `rel="noopener"`: 26 links for the thirteen numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **170 pages**, a
-  432 × 648 pt page box (6 × 9 in), eight outline entries, Chapter 5 starting at
-  page 91, Chapter 12 at page 111, and Appendix G at page 128. Figure 5.1 is on
-  page 92 and Figure 5.2 on page 102. Generated files are ignored.
+- **Build check.** `python tools/build.py` passed with **189 pages**, a
+  432 × 648 pt page box (6 × 9 in), nine outline entries, Chapter 5 starting at
+  page 92, Chapter 12 at page 125, and Appendix G at page 142. Figure 5.1 is on
+  page 93 and Figure 5.2 on page 104. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -222,6 +222,12 @@ are constants that do not depend on time or $s$, that $f(t)$ and $g(t)$ are two
 time-domain signals with transforms $F(s)$ and $G(s)$, and that $g(t)$ need not be
 related to $f(t)$. It explains that the rule lets known table entries be added
 and scaled. No quality gate is marked passed.
+
+**Post-review transformation step — derivative example.** At the owner's request,
+the worked example after “transforming both sides gives” now shows the direct
+transform $T[sY(s)-y(0)]+Y(s)=KU(s)$, then the zero-initial-condition form
+$TsY(s)+Y(s)=KU(s)$, and only then the collected result $(Ts+1)Y(s)=KU(s)$. No
+new claim or approximation was added.
 
 **Findings still open.**
 
