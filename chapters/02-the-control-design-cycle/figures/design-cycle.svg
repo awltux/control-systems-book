@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" role="img" aria-labelledby="cycle-title cycle-desc">
+  <title id="cycle-title">The five-stage control design cycle</title>
+  <desc id="cycle-desc">Frame, Model, Design, Test, and Learn are connected in order. Each stage lists the evidence it produces. Return arrows show that a failed test can send the work back to Model or Design, and that a review can return it to Frame.</desc>
+
+  <defs>
+    <marker id="cycle-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5a5142"/>
+    </marker>
+  </defs>
+
+  <rect width="860" height="360" fill="#fffdf8"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <!-- Five stage cards -->
+    <g>
+      <rect x="20" y="38" width="144" height="150" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+      <text x="92" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#0d4d45">Frame</text>
+      <text x="92" y="108" text-anchor="middle" font-size="15" fill="#39424d">goal</text>
+      <text x="92" y="130" text-anchor="middle" font-size="15" fill="#39424d">measurable success</text>
+      <text x="92" y="152" text-anchor="middle" font-size="15" fill="#39424d">constraints</text>
+      <text x="92" y="174" text-anchor="middle" font-size="15" fill="#39424d">assumptions</text>
+    </g>
+
+    <g>
+      <rect x="189" y="38" width="144" height="150" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+      <text x="261" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#0d4d45">Model</text>
+      <text x="261" y="116" text-anchor="middle" font-size="15" fill="#39424d">purpose</text>
+      <text x="261" y="141" text-anchor="middle" font-size="15" fill="#39424d">assumptions</text>
+      <text x="261" y="166" text-anchor="middle" font-size="15" fill="#39424d">validation</text>
+    </g>
+
+    <g>
+      <rect x="358" y="38" width="144" height="150" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+      <text x="430" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#0d4d45">Design</text>
+      <text x="430" y="116" text-anchor="middle" font-size="15" fill="#39424d">candidates</text>
+      <text x="430" y="141" text-anchor="middle" font-size="15" fill="#39424d">trade-offs</text>
+      <text x="430" y="166" text-anchor="middle" font-size="15" fill="#39424d">rationale</text>
+    </g>
+
+    <g>
+      <rect x="527" y="38" width="144" height="150" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+      <text x="599" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#0d4d45">Test</text>
+      <text x="599" y="116" text-anchor="middle" font-size="15" fill="#39424d">protocol</text>
+      <text x="599" y="141" text-anchor="middle" font-size="15" fill="#39424d">records</text>
+      <text x="599" y="166" text-anchor="middle" font-size="15" fill="#39424d">acceptance</text>
+    </g>
+
+    <g>
+      <rect x="696" y="38" width="144" height="150" rx="10" fill="#f5f0e6" stroke="#766d5b" stroke-width="1.6"/>
+      <text x="768" y="76" text-anchor="middle" font-size="20" font-weight="700" fill="#0d4d45">Learn</text>
+      <text x="768" y="116" text-anchor="middle" font-size="15" fill="#39424d">comparison</text>
+      <text x="768" y="141" text-anchor="middle" font-size="15" fill="#39424d">decision</text>
+      <text x="768" y="166" text-anchor="middle" font-size="15" fill="#39424d">next test</text>
+    </g>
+
+    <!-- Forward arrows -->
+    <g stroke="#5a5142" stroke-width="2" marker-end="url(#cycle-arrow)" fill="none">
+      <line x1="166" y1="112" x2="184" y2="112"/>
+      <line x1="335" y1="112" x2="353" y2="112"/>
+      <line x1="504" y1="112" x2="522" y2="112"/>
+      <line x1="673" y1="112" x2="691" y2="112"/>
+    </g>
+
+    <!-- Return arrows: failed Test to Model or Design; Learn to Frame -->
+    <g fill="none" stroke="#0d7067" stroke-width="2.2" stroke-dasharray="7 5">
+      <path d="M 599 188 L 599 224 L 261 224"/>
+      <path d="M 261 224 L 261 192" marker-end="url(#cycle-arrow)"/>
+      <path d="M 430 224 L 430 192" marker-end="url(#cycle-arrow)"/>
+      <path d="M 768 188 L 768 274 L 92 274 L 92 192" marker-end="url(#cycle-arrow)"/>
+    </g>
+    <text x="430" y="246" text-anchor="middle" font-size="15" fill="#0b6258">a failed test can return to Model or Design</text>
+    <text x="430" y="304" text-anchor="middle" font-size="16" fill="#0b6258">a review can return to Frame</text>
+    <text x="430" y="330" text-anchor="middle" font-size="14" fill="#596371">agreement about the next action is part of the result</text>
+  </g>
+</svg>

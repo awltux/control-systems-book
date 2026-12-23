@@ -6,7 +6,7 @@
   "year": 2026,
   "author": "",
   "publisher": "",
-  "scope": "Chapters 1 and 12 only",
+  "scope": "Chapters 1, 2, and 12 only",
   "status": "Internal pilot build — not for distribution",
   "rights": "No public licence has been chosen for this project. Do not redistribute this draft until the book owner sets the licence.",
   "isbn": "To be assigned at print",
@@ -27,6 +27,13 @@
           "heading": "1. Why Control Matters",
           "toc": "1. Why Control Matters",
           "file": "../chapters/01-why-control-matters/chapter.md"
+        },
+        {
+          "number": "2",
+          "title": "The Control Design Cycle",
+          "heading": "2. The Control Design Cycle",
+          "toc": "2. The Control Design Cycle",
+          "file": "../chapters/02-the-control-design-cycle/chapter.md"
         }
       ]
     },
@@ -53,6 +60,10 @@
         {
           "file": "../chapters/01-why-control-matters/answers.md",
           "heading": "Answers — Chapter 1 Why Control Matters"
+        },
+        {
+          "file": "../chapters/02-the-control-design-cycle/answers.md",
+          "heading": "Answers — Chapter 2 The Control Design Cycle"
         },
         {
           "file": "../chapters/12-first-order-dynamics/answers.md",

@@ -19,6 +19,24 @@
       "title": "Open loop versus feedback",
       "defaultState": "figure",
       "image": "chapters/01-why-control-matters/figures/open-vs-feedback.svg"
+    },
+    {
+      "chapter": 2,
+      "figure": "2.1",
+      "modelId": "fig-2.1",
+      "modelPath": "figure-labs/02.1-design-cycle/index.html",
+      "title": "Design cycle and evidence",
+      "defaultState": "figure",
+      "image": "chapters/02-the-control-design-cycle/figures/design-cycle.svg"
+    },
+    {
+      "chapter": 2,
+      "figure": "2.2",
+      "modelId": "fig-2.2",
+      "modelPath": "figure-labs/02.2-specification-ladder/index.html",
+      "title": "Specification ladder",
+      "defaultState": "figure",
+      "image": "chapters/02-the-control-design-cycle/figures/requirement-ladder.svg"
     }
   ]
 }

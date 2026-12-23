@@ -426,6 +426,19 @@ def add_h1_ids(rendered: str) -> tuple[str, list[str]]:
     return re.sub(r"(?s)<h1>(.*?)</h1>", replace, rendered), ids
 
 
+def open_experiment_links_in_new_tab(fragment: str) -> str:
+    """Open links to the companion figure experiments in a new tab."""
+    def replace(match: re.Match[str]) -> str:
+        tag = match.group(0)
+        if "control-systems-lab/figure-labs/" not in tag:
+            return tag
+        if re.search(r"\s(?:target|rel)=", tag, flags=re.I):
+            return tag
+        return tag[:-1] + ' target="_blank" rel="noopener">'
+
+    return re.sub(r"<a\b[^>]*>", replace, fragment, flags=re.I)
+
+
 def strip_links(fragment: str) -> str:
     """Replace anchors with non-clickable spans, preserving their text."""
     return re.sub(r"<a\b[^>]*>(.*?)</a>", r'<span class="no-link">\1</span>', fragment, flags=re.S | re.I)
@@ -585,6 +598,7 @@ def build(
         for token, replacement in replacements.get("tokens", {}).items():
             rendered = rendered.replace(token, replacement)
         rendered = protect_inline_math_punctuation(rendered)
+    rendered = open_experiment_links_in_new_tab(rendered)
     if no_links:
         rendered = strip_links(rendered)
 

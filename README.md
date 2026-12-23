@@ -11,20 +11,21 @@ This is the authoring repository for *Control Systems: From Beginner to Expert*.
 
 ## Current state
 
-The foundation documents and five reference summaries are in place. Two chapter pilots are now started:
+The foundation documents and five reference summaries are in place. Three chapter pilots are now started:
 
 - [Chapter 1 — Why Control Matters](chapters/01-why-control-matters/chapter.md): pilot draft with linked, pinnable experimental models for both figures; no independent review or reader testing yet.
+- [Chapter 2 — The Control Design Cycle](chapters/02-the-control-design-cycle/chapter.md): pilot draft with linked, pinnable figure experiments; independent review and reader testing pending.
 - [Chapter 12 — First-Order Dynamics](chapters/12-first-order-dynamics/chapter.md): pilot draft with independent technical review confirmed; reader testing pending.
 
-Chapter 1 is the no-prerequisite entry point. Chapter 12 formally requires Chapters 5 and 8, which in turn build from Chapters 1–4. Starting Chapter 1 is necessary but not sufficient to make Chapter 12 ready for its place in the sequence; the remaining prerequisite chapters are not yet drafted.
+Chapter 1 is the no-prerequisite entry point and Chapter 2 requires Chapter 1. Chapter 12 formally requires Chapters 5 and 8, which in turn build from Chapters 1–4. Starting Chapter 1 and Chapter 2 is necessary but not sufficient to make Chapter 12 ready for its place in the sequence; the remaining prerequisite chapters are not yet drafted.
 
 The first learner-facing practice application is maintained separately. The shared outer workspace README explains how to reach it and which `AGENTS.md` applies.
 
-Chapter 1's two figures link to optional offline **figure experiments** in the learner workspace. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. Their stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
+The four figures in Chapters 1 and 2 link to optional offline **figure experiments** in the learner workspace. Each experiment can pin its live image to the top of the viewport while the controls are adjusted. In the HTML edition, the link on each figure and its experiment instruction opens the experiment in a new tab. Their stable mapping is in [`figure-links.json`](figure-links.json). The current links use workspace-relative paths; `publicBaseUrl` remains `null`, so print QR codes and public links are deferred until a host is chosen.
 
 ## Build stage
 
-The pilot edition can be built as one HTML file and one PDF from the chapter packages. The build is configured by [book/book.json](book/book.json) and the pilot note in [book/front/pilot-note.md](book/front/pilot-note.md). It contains only Chapter 1 and Chapter 12; it is not the complete 37-chapter book.
+The pilot edition can be built as one HTML file and one PDF from the chapter packages. The build is configured by [book/book.json](book/book.json) and the pilot note in [book/front/pilot-note.md](book/front/pilot-note.md). It contains only Chapters 1, 2, and 12; it is not the complete 37-chapter book.
 
 Requirements:
 
@@ -60,9 +61,9 @@ Chapter pilots live under `chapters/NN-slug/`:
 - `reader-test.md` — the target-reader test protocol and any recorded results.
 - `figures/` — original figures for the chapter.
 
-The book root also contains [`figure-links.json`](figure-links.json), which maps figures to their optional experiments and records the future public base URL. Chapter 1 is the current pilot for that pattern.
+The book root also contains [`figure-links.json`](figure-links.json), which maps figures to their optional experiments and records the future public base URL. Chapters 1 and 2 are the current pilots for that pattern.
 
-The current pilots are [Chapter 1](chapters/01-why-control-matters/) and [Chapter 12](chapters/12-first-order-dynamics/).
+The current pilots are [Chapter 1](chapters/01-why-control-matters/), [Chapter 2](chapters/02-the-control-design-cycle/), and [Chapter 12](chapters/12-first-order-dynamics/).
 
 ## Reference material
 
