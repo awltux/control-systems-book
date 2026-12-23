@@ -112,7 +112,7 @@ than resolving it.
 - **Figure check.** Figure 5.1 was rendered from the default complex-plane model
   and inspected at native size and in the 6 × 9 in build; Figure 5.2 was rendered
   from the default RC model and inspected similarly. Fonts were enlarged and
-  checked for overlap. Figure 5.1 is on page 93 and Figure 5.2 on page 105. The
+  checked for overlap. Figure 5.1 is on page 93 and Figure 5.2 on page 106. The
   direct simulation lies close to the inverse-Laplace curve in Figure 5.2, as
   expected; the caption and legend distinguish them. The figures use
   `<title>`, `<desc>`, and alt text. A final print proof remains a production
@@ -136,7 +136,7 @@ than resolving it.
 - **Build check.** `python tools/build.py` passed with **203 pages**, a
   432 × 648 pt page box (6 × 9 in), ten outline entries, Chapter 5 starting at
   page 92, Chapter 12 at page 127, and Appendix G at page 156. Figure 5.1 is on
-  page 93 and Figure 5.2 on page 105. Generated files are ignored.
+  page 93 and Figure 5.2 on page 106. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -251,6 +251,14 @@ proper, $1/(s+1)$ for strictly proper, and $(s^{2}+2)/(s+1)$ for improper. Each
 row states the numerator and denominator degrees. The following paragraph explains
 the degree comparison and also gives the polynomial example $s+1$ as an improper
 differentiator-plus-gain. No quality gate is marked passed.
+
+**Post-review figure lab — fixed axes.** Experiment 5.2 now fixes the response
+time axis at the mode maximum (5 s for the RC network, 1000 s for the tank) and
+fixes the pole-zero real axis at the mode maximum pole magnitude (100 s⁻¹ for the
+RC network, 0.05 s⁻¹ for the tank). The response window stays at 5/a and ends at
+a dashed marker when it is inside the fixed time axis. The static Figure 5.2 was
+regenerated from the new default; Figure 5.2 is now on page 106. No quality gate
+is marked passed.
 
 **Findings still open.**
 
