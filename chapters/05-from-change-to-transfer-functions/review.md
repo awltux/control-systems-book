@@ -112,18 +112,19 @@ than resolving it.
 - **Figure check.** Figure 5.1 was rendered from the default complex-plane model
   and inspected at native size and in the 6 × 9 in build; Figure 5.2 was rendered
   from the default RC model and inspected similarly. Fonts were enlarged and
-  checked for overlap. Figure 5.1 is on page 91 and Figure 5.2 on page 99. The
+  checked for overlap. Figure 5.1 is on page 92 and Figure 5.2 on page 100. The
   direct simulation lies close to the inverse-Laplace curve in Figure 5.2, as
   expected; the caption and legend distinguish them. The figures use
   `<title>`, `<desc>`, and alt text. A final print proof remains a production
   check.
-- **Lab tests.** The two new model test files passed **12 + 11 = 23** checks. The
-  full learner-workspace suite passed **199 tests**. Tests cover the complex
-  plane, axis/origin cases, the RC/tank models, pole/zero/properness, DC gain,
-  step/impulse responses, direct-simulation agreement, mode/view switching,
-  presets, invalid-input fallback, determinism/non-mutation, offline/no-network/
-  no-storage/no-AI rules, labelled controls, readouts, live regions, SVG
-  accessibility, pin controls, and responsive-layout coverage.
+- **Lab tests.** The two Chapter 5 model test files passed **14 + 11 = 25**
+  checks. The full learner-workspace suite passed **203 tests**. Tests cover the
+  complex plane, axis/origin cases, projections, formula map, conjugate, the
+  RC/tank models, pole/zero/properness, DC gain, step/impulse responses,
+  direct-simulation agreement, mode/view switching, presets, invalid-input
+  fallback, determinism/non-mutation, offline/no-network/no-storage/no-AI rules,
+  labelled controls, readouts, live regions, SVG accessibility, pin controls, and
+  responsive-layout coverage.
 - **Browser check.** Both Chapter 5 labs were loaded from `file://` in headless
   Chrome at 1280 and at 320, 360, and 390 CSS px. Defaults, mode/view switches,
   selected presets, pin/unpin, and the origin case were exercised; no runtime
@@ -132,10 +133,10 @@ than resolving it.
   `target="_blank"` and `rel="noopener"`: 22 links for the eleven numbered figures
   plus the Chapter 3 opening-sketch link. The current links use
   workspace-relative paths; `publicBaseUrl` remains `null`.
-- **Build check.** `python tools/build.py` passed with **167 pages**, a
+- **Build check.** `python tools/build.py` passed with **168 pages**, a
   432 × 648 pt page box (6 × 9 in), eight outline entries, Chapter 5 starting at
-  page 90, Chapter 12 at page 108, and Appendix G at page 125. Figure 5.1 is on
-  page 91 and Figure 5.2 on page 99. Generated files are ignored.
+  page 91, Chapter 12 at page 109, and Appendix G at page 126. Figure 5.1 is on
+  page 92 and Figure 5.2 on page 100. Generated files are ignored.
 - **Documentation check.** The manifest, figure registry, pilot note, book and
   root READMEs, learner README, figure-lab README, shared UI comment, and package
   test command now name six chapter pilots and eleven figure experiments.
@@ -160,6 +161,17 @@ static Figure 5.1 was regenerated from the live default; the caption, lab
 specification, accessible description, and the 05.1 page test were updated to
 match. No model or interaction behaviour changed, and no quality gate is marked
 passed by this correction.
+
+**Post-review enhancement — Figure 5.1 formula map.** At the owner's request after
+the axis correction, Figure 5.1 was extended to map the section's formulas onto
+the plane. The graph now marks the dashed projections `a` and `b`, labels the
+vector length `|z|` and arc `φ`, draws the conjugate vector `z̄`, and includes a
+side **Formula map** for the rectangular, magnitude, phase, polar, rotation,
+conjugate, and product relations. The live page now reports the conjugate in its
+readout table. The static figure, caption, lab specification, accessible
+description, tests, and a new formula-map test were updated. No model physics or
+interaction behaviour changed, and no quality gate is marked passed by this
+enhancement.
 
 **Findings still open.**
 

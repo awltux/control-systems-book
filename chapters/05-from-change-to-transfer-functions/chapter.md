@@ -36,25 +36,28 @@ function as the ratio of an output transform to an input transform for a linear
 system starting from rest. It then uses the tank and RC network to connect the
 algebra to a direct simulation.
 
-[![A complex-plane diagram showing a vector for 3 plus 2j, its magnitude and phase, and the rotated vector j times it.](figures/complex-plane.svg)](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html)
+[![A complex-plane formula map: a vector z = a + jb with dashed a and b projections, length |z|, phase phi, rotated jz, and reflected conjugate z-bar; a side key lists the rectangular, magnitude, phase, polar, rotation, conjugate, and product formulas.](figures/complex-plane.svg)](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html)
 
 *Figure 5.1. A complex number as a vector. The horizontal axis is Re and the
-vertical axis is Im. The example $z=3+2j$ has magnitude
+vertical axis is Im. The dashed projections mark the real part $a$ and imaginary
+part $b$; the vector length is $|z|$ and the arc is the phase $\phi$. The
+formula map shows how the rectangular, magnitude, phase, polar, rotation, and
+conjugate expressions use the same symbols. The example $z=3+2j$ has magnitude
 $\sqrt{13}\approx3.61$ and phase about $33.7^\circ$. Multiplying by $j$ rotates
-the vector by $90^\circ$ to $-2+3j$ without changing its magnitude. The
-rectangular and polar forms are two views of the same point.*
+the vector by $90^\circ$ to $-2+3j$ without changing its magnitude, and the
+conjugate is reflected across the real axis.*
 
-**Experiment 5.1:** [Open the complex-plane experiment](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html) and vary the real and imaginary parts. Check the magnitude, phase, quadrant, and rotation by $j$.
+**Experiment 5.1:** [Open the complex-plane experiment](../../../control-systems-lab/figure-labs/05.1-complex-plane/index.html) and vary the real and imaginary parts. Check the projections, magnitude, phase, quadrant, rotation by $j$, and conjugate reflection.
 
 ## Complex numbers and the complex plane
 
-A **complex number** has a real part and an imaginary part:
+A **complex number** is a shorthand way to describe a point on a flat plane. The terminology used for the complex plane axis are real and imaginary:
 
 $$
 z=a+jb,
 $$
 
-where $a$ and $b$ are real numbers and $j$ satisfies
+where $a$ and $b$ are real numbers and $j$ (sometimes $i$ is used) satisfies
 
 $$
 j^2=-1.

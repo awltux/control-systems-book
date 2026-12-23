@@ -65,14 +65,18 @@ first-order time-constant treatment.
   property with an initial condition; and simple first-order inversion. No
   integration rules or general partial fractions are required.
 - **Figure 5.1 — Complex numbers: magnitude and phase:** an original complex-plane
-  figure with a sample vector $z=3+2j$ and its rotation $jz=-2+3j$. It links to
-  optional Experiment 5.1.
+  figure with a sample vector $z=3+2j$, dashed real/imaginary projections $a$ and
+  $b$, length $|z|$, phase arc $\phi$, rotation $jz=-2+3j$, conjugate
+  $\bar z=3-2j$, and a **Formula map** for the rectangular, magnitude, phase,
+  polar, rotation, conjugate, and product relations. It links to optional
+  Experiment 5.1.
 - **Figure 5.2 — First-order transfer function, pole, and response:** an original
   two-panel figure showing the pole-zero map for $G(s)=1/(s+1)$ and the step
   response with inverse-Laplace and direct-simulation curves. It links to
   optional Experiment 5.2.
 - **Figure experiments:** 05.1 varies the real and imaginary parts of a complex
-  number and shows magnitude, phase, quadrant, polar form, and $jz$; 05.2 switches
+  number and shows the projections, magnitude, phase, quadrant, polar form, $jz$,
+  and conjugate $\bar z$; 05.2 switches
   between RC and tank first-order models, varies their parameters, and switches
   between step and impulse views to compare inverse-Laplace and direct
   predictions. Both are deterministic, offline, pinnable, accessible, and no-AI;
@@ -119,8 +123,8 @@ first-order time-constant treatment.
   root of the denominator; improper means unstable; DC gain is the same as final
   value for every input; a transfer function applies to any initial condition or
   nonlinear plant; and $j$ changes a real number without changing magnitude.
-- **Accessibility:** complex-plane and response figures use text labels and
-  colour plus distinct styles; the labs use keyboard controls, visible readouts,
+- **Accessibility:** complex-plane, formula-map, and response figures use text
+  labels and colour plus distinct styles; the labs use keyboard controls, visible readouts,
   accessible titles/descriptions, and pin/unpin buttons. Equations are paired
   with word descriptions and units.
 
